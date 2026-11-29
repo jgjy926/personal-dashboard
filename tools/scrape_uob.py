@@ -10,16 +10,16 @@ scrape_uob.py — UOB Malaysia card promotions, as two feeds:
                                     Shopping / Travel / Lifestyle / Others pages,
                                     a few hundred of them.
 
-The deal pages show six cards and page in the rest from
+Each deal page now loads its deals client-side from a static JSON file
 
-    GET https://www.uob.com.my/revamp/personal/ajax-category-page-filter.page
-        ?categoryName=Dining Deals&dctInfo=page/category-page-filter
-        &MaximumNumberOfBlocks=<n>&start=0
+    GET https://www.uob.com.my/web-resources/json/prod/personal/<slug>.json
+        (diningdeals, shoppingdeals, traveldeals, lifestyledeals, otherdeals)
 
-which returns every card of a category in one HTML fragment when n is large.
-Each card carries the offer text itself, including "Offer period: …" and a link
-to that deal's terms page, so deals need no AI step: the bank's own words become
-tnc_summary (summary_source "bank") and the period gives end_date.
+listing every deal of the category. Each object's `description` is the same HTML
+the old deal cards carried — the offer text, "Offer period: …" and a link to the
+deal's terms page — so deals still need no AI step: the bank's own words become
+tnc_summary (summary_source "bank") and the period gives end_date. The file also
+lists expired deals, so we drop any whose expiryDate has passed, as the site does.
 
 Usage:
   pip install requests beautifulsoup4
@@ -46,14 +46,14 @@ from promo_feed import BANKS, HEADERS, draft_path, find_period, guess_category, 
 
 BASE = "https://www.uob.com.my"
 LANDING = f"{BASE}/personal/promotions/index.page"
-DEALS_API = f"{BASE}/revamp/personal/ajax-category-page-filter.page"
-# (categoryName the endpoint wants, the label the tab shows, the public page)
+DEALS_JSON = f"{BASE}/web-resources/json/prod/personal"   # /<slug>.json per category
+# (the category's JSON slug, the label the tab shows, the public page)
 DEAL_CATEGORIES = [
-    ("Dining Deals", "Dining", f"{BASE}/personal/promotions/dining-deals.page"),
-    ("Shopping Deals", "Shopping", f"{BASE}/personal/promotions/shopping-deals.page"),
-    ("Travel Deals", "Travel", f"{BASE}/personal/promotions/travel-deals.page"),
-    ("Lifestyle Deals", "Lifestyle", f"{BASE}/personal/promotions/lifestyle-deals.page"),
-    ("Other Deals", "Others", f"{BASE}/personal/promotions/other-deals.page"),
+    ("diningdeals", "Dining", f"{BASE}/personal/promotions/dining-deals.page"),
+    ("shoppingdeals", "Shopping", f"{BASE}/personal/promotions/shopping-deals.page"),
+    ("traveldeals", "Travel", f"{BASE}/personal/promotions/travel-deals.page"),
+    ("lifestyledeals", "Lifestyle", f"{BASE}/personal/promotions/lifestyle-deals.page"),
+    ("otherdeals", "Others", f"{BASE}/personal/promotions/other-deals.page"),
 ]
 # Site-wide PDFs every UOB page links in its chrome; never a campaign's T&C.
 _CHROME_PDF = re.compile(r"cctips|stc-governing|service-guide|privacy|pn-web-cookies", re.I)
@@ -67,6 +67,12 @@ def _get(session, url, **kw) -> str:
     r.raise_for_status()
     r.encoding = "utf-8"   # the server omits the charset; requests would guess Latin-1
     return r.text
+
+
+def _get_json(session, url, **kw):
+    r = session.get(url, headers=HEADERS, timeout=60, **kw)
+    r.raise_for_status()
+    return r.json()
 
 
 # ── featured campaigns ──────────────────────────────────────────────────────
@@ -184,25 +190,53 @@ def parse_offer(desc_html: str) -> tuple[str, str, str]:
     return " · ".join(offer), period, link
 
 
-def parse_deals(fragment: str, label: str, page: str) -> list[dict]:
-    soup = BeautifulSoup(fragment, "html.parser")
+def deal_key(link: str, title: str) -> str:
+    """A deal's stable id across categories: the slug of its own T&C page
+    (…/promotions/<slug>.page), or the lower-cased heading when it links to none.
+    The old feed keyed on the card's hidden id, which the JSON no longer carries;
+    first_seen is instead carried over by T&C link in scrape_deals."""
+    if link:
+        slug = re.sub(r"\.page$", "", link.split("?")[0].rstrip("/").rsplit("/", 1)[-1], flags=re.I)
+        if slug:
+            return slug
+    return title.lower()
+
+
+def _root_list(data: dict) -> list:
+    """The deals list in a category file: its one key other than totalCount."""
+    for k, v in (data or {}).items():
+        if k != "totalCount" and isinstance(v, list):
+            return v
+    return []
+
+
+def _live(items: list[dict], today_slash: str) -> list[dict]:
+    """Drop deals whose expiryDate has passed, exactly as the site's
+    category-page-filter.js does (keep when no expiryDate, or expiryDate >= today).
+    The JSON file lists every deal ever published, long-expired ones included."""
+    return [it for it in items
+            if not (it.get("expiryDate") or "").strip()
+            or (it.get("expiryDate") or "").strip() >= today_slash]
+
+
+def parse_deals(items: list[dict], label: str, page: str) -> list[dict]:
+    """One category's deal objects (already expiry-filtered) -> deal dicts. Each
+    object's `description` is the same HTML the old deal cards carried, so
+    parse_offer still turns it into the offer text, period and T&C link."""
     out = []
-    for it in soup.select(".category-item"):
-        title_el = it.select_one(".card-title")
-        if not title_el:
+    for it in items:
+        title = " ".join((it.get("heading") or "").split())
+        if not title:
             continue
-        key_el = it.select_one(".card-id")
-        sub_el = it.select_one(".card-subtitle")
-        img = it.find("img")
-        desc = it.select_one("input.fullDesc")
-        offer, period, link = parse_offer(desc["value"] if desc else "")
-        title = " ".join(title_el.get_text(" ").split())
+        offer, period, link = parse_offer(it.get("description", ""))
+        subs = [s.strip() for s in (it.get("subCategory") or []) if s and s.strip()]
+        img = it.get("image") or ""
         out.append({
-            "key": (key_el.get_text(strip=True) if key_el else "") or title.lower(),
+            "key": deal_key(link, title),
             "title": title,
-            "subcategory": (sub_el.get_text(" ", strip=True).title() if sub_el else ""),
+            "subcategory": ", ".join(subs).title(),
             "category": label,
-            "image": urljoin(BASE, img.get("data-src") or img.get("src") or "") if img else "",
+            "image": urljoin(BASE, img) if img else "",
             "offer": offer, "period": period,
             "link": link or page, "tnc_link": link,
         })
@@ -211,21 +245,25 @@ def parse_deals(fragment: str, label: str, page: str) -> list[dict]:
 
 def scrape_deals(session, today: str) -> list[dict]:
     prior = prior_promos("uob-deals")
+    by_link = {p["tnc_link"]: p for p in prior.values() if p.get("tnc_link")}
+    today_slash = today.replace("-", "/")
     promos, seen = [], set()
-    for name, label, page in DEAL_CATEGORIES:
-        frag = _get(session, DEALS_API, params={"categoryName": name, "dctInfo": "page/category-page-filter",
-                                                "MaximumNumberOfBlocks": "1000", "start": "0"})
-        deals = parse_deals(frag, label, page)
+    for slug, label, page in DEAL_CATEGORIES:
+        items = _live(_root_list(_get_json(session, f"{DEALS_JSON}/{slug}.json")), today_slash)
+        deals = parse_deals(items, label, page)
         print(f"   • {label}: {len(deals)} deals")
         for d in deals:
             if d["key"] in seen:   # listed under two categories: keep the first
                 continue
             seen.add(d["key"])
             pid = promo_id(f"uob-deal|{d['key']}")
+            # Join on the id, then fall back to the T&C link so a deal keeps its
+            # first_seen across the 2026-11 move from card ids to page-slug keys.
+            earlier = prior.get(pid) or by_link.get(d["tnc_link"]) or {}
             promos.append({
                 "id": pid, "bank": "uob", "title": d["title"], "link": d["link"], "image": d["image"],
                 "category": label, "subcategory": d["subcategory"], "period": d["period"],
-                "first_seen": (prior.get(pid) or {}).get("first_seen") or today,
+                "first_seen": earlier.get("first_seen") or today,
                 "tnc_link": d["tnc_link"], "tnc_summary": d["offer"], "summary_source": "bank",
             })
     return promos

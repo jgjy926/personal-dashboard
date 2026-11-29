@@ -4,43 +4,13 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-11-26T00:00:00+00:00",
-    "today": "2026-11-26",
-    "new_today": 0,
+    "generated_at": "2026-11-29T00:00:00+00:00",
+    "today": "2026-11-29",
+    "new_today": 16,
     "count": 326,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
-    {
-      "id": "c39258fa50",
-      "bank": "uob",
-      "title": "Din Tai Fung Group",
-      "link": "https://www.uob.com.my/personal/promotions/din-tai-fung.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/din-tai-fung/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 December 2026 to 31 March 2027",
-      "first_seen": "2026-11-24",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/din-tai-fung.page",
-      "tnc_summary": "Complimentary Assorted Rice Ball In Red Bean Soup with a min. spend of RM150",
-      "summary_source": "bank",
-      "end_date": "2027-03-31"
-    },
-    {
-      "id": "95d6de4cf1",
-      "bank": "uob",
-      "title": "Oriental Kopi",
-      "link": "https://www.uob.com.my/personal/promotions/oriental-kopi.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/oriental-kopi/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 December 2026 to 31 March 2027",
-      "first_seen": "2026-11-24",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/oriental-kopi.page",
-      "tnc_summary": "Complimentary a box of white coffee/tea with a min. spend of RM120",
-      "summary_source": "bank",
-      "end_date": "2027-03-31"
-    },
     {
       "id": "cc0e63f3fd",
       "bank": "uob",
@@ -57,7 +27,22 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "166399d989",
+      "id": "3d1c35ae5f",
+      "bank": "uob",
+      "title": "Din Tai Fung Group",
+      "link": "https://www.uob.com.my/personal/promotions/din-tai-fung.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/din-tai-fung/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "1 December 2026 to 31 March 2027",
+      "first_seen": "2026-11-24",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/din-tai-fung.page",
+      "tnc_summary": "Complimentary Assorted Rice Ball In Red Bean Soup with a min. spend of RM150",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "675ff51c6c",
       "bank": "uob",
       "title": "Dragon-i Group",
       "link": "https://www.uob.com.my/personal/promotions/dragon-i-group.page",
@@ -72,7 +57,7 @@
       "end_date": "2027-02-20"
     },
     {
-      "id": "c627097db2",
+      "id": "61a8b1e5ee",
       "bank": "uob",
       "title": "Dragon-i Dragon-i Peking Duck",
       "link": "https://www.uob.com.my/personal/promotions/dragon-i-pecking-duck.page",
@@ -87,7 +72,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "b8b8fce662",
+      "id": "a6fa2a6004",
       "bank": "uob",
       "title": "Hai Kah Lang",
       "link": "https://www.uob.com.my/personal/promotions/hai-kah-lang.page",
@@ -102,7 +87,22 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "e7bb96b6b1",
+      "id": "7f9afdb70c",
+      "bank": "uob",
+      "title": "Oriental Kopi",
+      "link": "https://www.uob.com.my/personal/promotions/oriental-kopi.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/oriental-kopi/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "1 December 2026 to 31 March 2027",
+      "first_seen": "2026-11-24",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/oriental-kopi.page",
+      "tnc_summary": "Complimentary a box of white coffee/tea with a min. spend of RM120",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "5c1d221ab7",
       "bank": "uob",
       "title": "Baan Thai Family Recipe",
       "link": "https://www.uob.com.my/personal/promotions/baan-thai.page",
@@ -117,7 +117,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "54aa3974d0",
+      "id": "d59aca5f24",
       "bank": "uob",
       "title": "Bukit Kemuning Golf & Country Resort",
       "link": "https://www.uob.com.my/personal/promotions/bukit-kemuning-golf-dining.page",
@@ -132,7 +132,7 @@
       "end_date": "2027-06-30"
     },
     {
-      "id": "ba697bcdb9",
+      "id": "a135907d31",
       "bank": "uob",
       "title": "Amverton Cove Golf & Island Resort",
       "link": "https://www.uob.com.my/personal/promotions/amverton-cove-dining.page",
@@ -147,22 +147,7 @@
       "end_date": "2027-06-30"
     },
     {
-      "id": "54036332ef",
-      "bank": "uob",
-      "title": "Stoked Charcoal Grill Restaurant",
-      "link": "https://www.uob.com.my/personal/promotions/stoked-charcoal-grill.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/stoked-charcoal-grill/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "15 November 2026 to 31 March 2027",
-      "first_seen": "2026-11-12",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/stoked-charcoal-grill.page",
-      "tnc_summary": "Complimentary one Triple Cooked Fries with a min spend of RM200 on food bill",
-      "summary_source": "bank",
-      "end_date": "2027-03-31"
-    },
-    {
-      "id": "84964570cf",
+      "id": "0dec08533a",
       "bank": "uob",
       "title": "Osteria Emilia",
       "link": "https://www.uob.com.my/personal/promotions/osteria-emilia.page",
@@ -177,7 +162,22 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "81e928ceee",
+      "id": "47c02df1e3",
+      "bank": "uob",
+      "title": "Stoked Charcoal Grill Restaurant",
+      "link": "https://www.uob.com.my/personal/promotions/stoked-charcoal-grill.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/stoked-charcoal-grill/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "15 November 2026 to 31 March 2027",
+      "first_seen": "2026-11-12",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/stoked-charcoal-grill.page",
+      "tnc_summary": "Complimentary one Triple Cooked Fries with a min spend of RM200 on food bill",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "362c44c8f1",
       "bank": "uob",
       "title": "Tucker & Co",
       "link": "https://www.uob.com.my/personal/promotions/tucker-co.page",
@@ -192,7 +192,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "59a2f77f32",
+      "id": "f800f65f5a",
       "bank": "uob",
       "title": "Smith Breads & Café",
       "link": "https://www.uob.com.my/personal/promotions/smith-breads-cafe.page",
@@ -203,6 +203,21 @@
       "first_seen": "2026-11-10",
       "tnc_link": "https://www.uob.com.my/personal/promotions/smith-breads-cafe.page",
       "tnc_summary": "Complimentary one Shio Pan with a min spend of RM50 on total bill",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "825826da28",
+      "bank": "uob",
+      "title": "The Public House",
+      "link": "https://www.uob.com.my/personal/promotions/the-public-house.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-public-house/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "15 November 2026 to 31 March 2027",
+      "first_seen": "2026-11-12",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/the-public-house.page",
+      "tnc_summary": "Complimentary one Hokkien Mee with a min spend of RM150 on food bill",
       "summary_source": "bank",
       "end_date": "2027-03-31"
     },
@@ -222,22 +237,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "54a2bc91ce",
-      "bank": "uob",
-      "title": "The Public House",
-      "link": "https://www.uob.com.my/personal/promotions/the-public-house.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-public-house/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "15 November 2026 to 31 March 2027",
-      "first_seen": "2026-11-12",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/the-public-house.page",
-      "tnc_summary": "Complimentary one Hokkien Mee with a min spend of RM150 on food bill",
-      "summary_source": "bank",
-      "end_date": "2027-03-31"
-    },
-    {
-      "id": "1d97301248",
+      "id": "e29225a5ad",
       "bank": "uob",
       "title": "Mazi Mediterranean",
       "link": "https://www.uob.com.my/personal/promotions/mazi-mediterranean.page",
@@ -252,7 +252,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "7d3706f867",
+      "id": "718a74cd7f",
       "bank": "uob",
       "title": "Proof Pizza",
       "link": "https://www.uob.com.my/personal/promotions/proof-pizza.page",
@@ -267,7 +267,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "e7c7f34ea3",
+      "id": "b48a3573a7",
       "bank": "uob",
       "title": "Cha FOR TEA",
       "link": "https://www.uob.com.my/personal/promotions/cha-for-tea.page",
@@ -280,21 +280,6 @@
       "tnc_summary": "Visa Exclusive · 5% off with min spend of TWD 1,000 or more",
       "summary_source": "bank",
       "end_date": "2026-10-31"
-    },
-    {
-      "id": "205965534e",
-      "bank": "uob",
-      "title": "Salad Atelier",
-      "link": "https://www.uob.com.my/personal/promotions/salad-atelier.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/salad-atelier/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Western",
-      "period": "1 November 2026 to 30 April 2027",
-      "first_seen": "2026-10-28",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/salad-atelier.page",
-      "tnc_summary": "10% off total bill with no minimum spend",
-      "summary_source": "bank",
-      "end_date": "2027-04-30"
     },
     {
       "id": "562dedc5f0",
@@ -312,7 +297,22 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "77e31aafae",
+      "id": "2feed3d9d6",
+      "bank": "uob",
+      "title": "Salad Atelier",
+      "link": "https://www.uob.com.my/personal/promotions/salad-atelier.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/salad-atelier/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "1 November 2026 to 30 April 2027",
+      "first_seen": "2026-10-28",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/salad-atelier.page",
+      "tnc_summary": "10% off total bill with no minimum spend",
+      "summary_source": "bank",
+      "end_date": "2027-04-30"
+    },
+    {
+      "id": "8f77a5e921",
       "bank": "uob",
       "title": "TRIPODKING INC.",
       "link": "https://www.uob.com.my/personal/promotions/tripodking-inc.page",
@@ -327,7 +327,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "d1c4e8c887",
+      "id": "0d35a001f5",
       "bank": "uob",
       "title": "Battered Fish & Chip Co.",
       "link": "https://www.uob.com.my/personal/promotions/battered-fish-chip-co.page",
@@ -342,7 +342,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "af1dc1254a",
+      "id": "2ba5c74089",
       "bank": "uob",
       "title": "B de LIGHT Creations",
       "link": "https://www.uob.com.my/personal/promotions/b-de-light-creations.page",
@@ -357,7 +357,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "a93cf9ce9d",
+      "id": "4cfa511b41",
       "bank": "uob",
       "title": "Sand Wish",
       "link": "https://www.uob.com.my/personal/promotions/sand-wish.page",
@@ -372,7 +372,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "cd6089aef9",
+      "id": "817eab1813",
       "bank": "uob",
       "title": "Toji Yakitori Bar",
       "link": "https://www.uob.com.my/personal/promotions/toji-yakitori-bar.page",
@@ -402,7 +402,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "36d93fee39",
+      "id": "f75d633d41",
       "bank": "uob",
       "title": "Empire Sushi",
       "link": "https://www.uob.com.my/personal/promotions/empire-sushi.page",
@@ -417,7 +417,7 @@
       "end_date": "2027-01-14"
     },
     {
-      "id": "15ac9efb65",
+      "id": "1b8071fdf9",
       "bank": "uob",
       "title": "KissA Koyotei Café",
       "link": "https://www.uob.com.my/personal/promotions/kissa.page",
@@ -432,7 +432,7 @@
       "end_date": "2027-01-15"
     },
     {
-      "id": "03ce0ee42f",
+      "id": "0ba863a439",
       "bank": "uob",
       "title": "CHINA HOUSE, HYATT Regency Kuala Lumpur at Midtown",
       "link": "https://www.uob.com.my/personal/promotions/china-house2.page",
@@ -447,7 +447,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "5c698ef577",
+      "id": "5dab338e61",
       "bank": "uob",
       "title": "Anya Authentic Thai Cuisine",
       "link": "https://www.uob.com.my/personal/promotions/anya-thai-cuisine.page",
@@ -458,6 +458,81 @@
       "first_seen": "2026-10-11",
       "tnc_link": "https://www.uob.com.my/personal/promotions/anya-thai-cuisine.page",
       "tnc_summary": "Visa Exclusive · 10% off on food only when spending THB1,000 or more per sales slip · Terms and Conditions apply.",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "4994bdadcc",
+      "bank": "uob",
+      "title": "ENSO IZAKAYA & BAR, HYATT Regency Kuala Lumpur at Midtown",
+      "link": "https://www.uob.com.my/personal/promotions/enso-izakaya.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/enso-izakaya/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 October 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/enso-izakaya.page",
+      "tnc_summary": "Complimentary 1 pax with a purchase of 3 pax of brunch",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "291f69719b",
+      "bank": "uob",
+      "title": "Kind Kones",
+      "link": "https://www.uob.com.my/personal/promotions/kind-kones.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kind-kones/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Cafe/Dessert",
+      "period": "1 September 2026 to 31 December 2026.",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/kind-kones.page",
+      "tnc_summary": "15% off storewide with no minimum spend",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "a049e88fd7",
+      "bank": "uob",
+      "title": "Tous Les Jours",
+      "link": "https://www.uob.com.my/personal/promotions/tous-les-jours.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tous-les-jours/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Cafe/Dessert",
+      "period": "1 September 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/tous-les-jours.page",
+      "tnc_summary": "15% off storewide with no minimum spend",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "773f57bc05",
+      "bank": "uob",
+      "title": "Bo.lan Essentially Thai",
+      "link": "https://www.uob.com.my/personal/promotions/visa-bo-lan.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/visa-bo-lan/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "Now to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/visa-bo-lan.page",
+      "tnc_summary": "Visa Exclusive · Get a complimentary \"Bo.lan gift set\" valued THB1,200 when dining on Bo.lan Feast · Terms and Conditions apply.",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "e66ab8de83",
+      "bank": "uob",
+      "title": "Err Urban Rustic Thai",
+      "link": "https://www.uob.com.my/personal/promotions/visa-err-urban.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/visa-err-urban/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "Now to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/visa-err-urban.page",
+      "tnc_summary": "Visa Exclusive · Get a complimentary \"Gai Fuu\" when spending THB1,800 or more · Terms and Conditions apply.",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -477,79 +552,19 @@
       "end_date": "2026-11-30"
     },
     {
-      "id": "eb7e24faa9",
+      "id": "e553c351d7",
       "bank": "uob",
-      "title": "Tous Les Jours",
-      "link": "https://www.uob.com.my/personal/promotions/tous-les-jours.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tous-les-jours/360x240.gif",
+      "title": "Mimosa Artisan Kitchen & Bar",
+      "link": "https://www.uob.com.my/personal/promotions/mimosa.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/mimosa/360x240.jpg",
       "category": "Dining",
-      "subcategory": "Cafe/Dessert",
-      "period": "1 September 2026 to 31 December 2026",
+      "subcategory": "Asian",
+      "period": "15 October 2026 to 30 April 2027",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/tous-les-jours.page",
-      "tnc_summary": "15% off storewide with no minimum spend",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/mimosa.page",
+      "tnc_summary": "10% off total bill with a minimum spend of RM100",
       "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "1105b2c553",
-      "bank": "uob",
-      "title": "Kind Kones",
-      "link": "https://www.uob.com.my/personal/promotions/kind-kones.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kind-kones/360x240.gif",
-      "category": "Dining",
-      "subcategory": "Cafe/Dessert",
-      "period": "1 September 2026 to 31 December 2026.",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/kind-kones.page",
-      "tnc_summary": "15% off storewide with no minimum spend",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "8bfe8214b6",
-      "bank": "uob",
-      "title": "Bo.lan Essentially Thai",
-      "link": "https://www.uob.com.my/personal/promotions/visa-bo-lan.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/visa-bo-lan/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Western",
-      "period": "Now to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/visa-bo-lan.page",
-      "tnc_summary": "Visa Exclusive · Get a complimentary \"Bo.lan gift set\" valued THB1,200 when dining on Bo.lan Feast · Terms and Conditions apply.",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "6137fcc86b",
-      "bank": "uob",
-      "title": "ENSO IZAKAYA & BAR, HYATT Regency Kuala Lumpur at Midtown",
-      "link": "https://www.uob.com.my/personal/promotions/enso-izakaya.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/enso-izakaya/360x240.gif",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 October 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/enso-izakaya.page",
-      "tnc_summary": "Complimentary 1 pax with a purchase of 3 pax of brunch",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "de08a1a190",
-      "bank": "uob",
-      "title": "Err Urban Rustic Thai",
-      "link": "https://www.uob.com.my/personal/promotions/visa-err-urban.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/visa-err-urban/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Western",
-      "period": "Now to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/visa-err-urban.page",
-      "tnc_summary": "Visa Exclusive · Get a complimentary \"Gai Fuu\" when spending THB1,800 or more · Terms and Conditions apply.",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
+      "end_date": "2027-04-30"
     },
     {
       "id": "4517076109",
@@ -567,7 +582,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "91b2453086",
+      "id": "03b0f7b113",
       "bank": "uob",
       "title": "Nishiki Shokudo",
       "link": "https://www.uob.com.my/personal/promotions/nishiki-shokudo.page",
@@ -582,22 +597,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "cc5e083c82",
-      "bank": "uob",
-      "title": "Mimosa Artisan Kitchen & Bar",
-      "link": "https://www.uob.com.my/personal/promotions/mimosa.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/mimosa/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "15 October 2026 to 30 April 2027",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/mimosa.page",
-      "tnc_summary": "10% off total bill with a minimum spend of RM100",
-      "summary_source": "bank",
-      "end_date": "2027-04-30"
-    },
-    {
-      "id": "399f90ab2f",
+      "id": "ceacb88508",
       "bank": "uob",
       "title": "Half Acre Restaurant",
       "link": "https://www.uob.com.my/personal/promotions/half-acre-restaurant.page",
@@ -612,7 +612,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "5767156f73",
+      "id": "1e61919d32",
       "bank": "uob",
       "title": "Robataya Izakaya",
       "link": "https://www.uob.com.my/personal/promotions/robataya-izakaya.page",
@@ -627,7 +627,7 @@
       "end_date": "2027-01-14"
     },
     {
-      "id": "7c1f91b9a5",
+      "id": "76170ea255",
       "bank": "uob",
       "title": "Halla Holla",
       "link": "https://www.uob.com.my/personal/promotions/halla-holla-carnival.page",
@@ -642,7 +642,7 @@
       "end_date": "2026-10-18"
     },
     {
-      "id": "3d2254898b",
+      "id": "0c79d91846",
       "bank": "uob",
       "title": "Rock Salt Restaurant",
       "link": "https://www.uob.com.my/personal/promotions/rock-salt-restaurant.page",
@@ -657,7 +657,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "cb0660a84d",
+      "id": "f5667f7709",
       "bank": "uob",
       "title": "Sifu Nyonya Cuisine",
       "link": "https://www.uob.com.my/personal/promotions/sifu-nyonya-cuisine.page",
@@ -672,7 +672,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "3f533ad2ff",
+      "id": "478e916cc8",
       "bank": "uob",
       "title": "Coast by Kayra",
       "link": "https://www.uob.com.my/personal/promotions/cost-by-kayra.page",
@@ -687,7 +687,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "fc93e44893",
+      "id": "b222dc7b39",
       "bank": "uob",
       "title": "AIR – Albatross Island Restaurant",
       "link": "https://www.uob.com.my/personal/promotions/albatross-island-resort.page",
@@ -702,7 +702,7 @@
       "end_date": "2027-08-31"
     },
     {
-      "id": "f1748f5657",
+      "id": "d73c5f5891",
       "bank": "uob",
       "title": "WhatSaeb Boat Noodles",
       "link": "https://www.uob.com.my/personal/promotions/whatsaeb-boat-noodles.page",
@@ -717,7 +717,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "e6e771b5d1",
+      "id": "6cf18a56b4",
       "bank": "uob",
       "title": "D'Tandoor",
       "link": "https://www.uob.com.my/personal/promotions/d-tandoor.page",
@@ -747,7 +747,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "c80b944f60",
+      "id": "2731a1fdc7",
       "bank": "uob",
       "title": "The Forest by The Sky",
       "link": "https://www.uob.com.my/personal/promotions/the-forest-by-the-sky.page",
@@ -762,22 +762,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "864af624f7",
-      "bank": "uob",
-      "title": "Kenangan Coffee",
-      "link": "https://www.uob.com.my/personal/promotions/kenangan-coffee.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kenangan-coffee/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Cafe/Dessert",
-      "period": "15 September 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/kenangan-coffee.page",
-      "tnc_summary": "10% off all handcrafted drinks",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "4cb5fe1263",
+      "id": "5293c6a169",
       "bank": "uob",
       "title": "A&W Malaysia",
       "link": "https://www.uob.com.my/personal/promotions/a-n-w.page",
@@ -792,7 +777,22 @@
       "end_date": "2027-02-28"
     },
     {
-      "id": "ff610b2305",
+      "id": "a5d04fa836",
+      "bank": "uob",
+      "title": "Kenangan Coffee",
+      "link": "https://www.uob.com.my/personal/promotions/kenangan-coffee.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kenangan-coffee/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Cafe/Dessert",
+      "period": "15 September 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/kenangan-coffee.page",
+      "tnc_summary": "10% off all handcrafted drinks",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "d5b599ed3d",
       "bank": "uob",
       "title": "PLOY Asian Bistro",
       "link": "https://www.uob.com.my/personal/promotions/ploy-asian-bistro.page",
@@ -805,21 +805,6 @@
       "tnc_summary": "Walk-in: 10% discount on à la carte menu with no minimum spend. · UOB TMRW Coupon: Enjoy an additional 5% discount on top of the walk-in offer.",
       "summary_source": "bank",
       "end_date": "2027-02-28"
-    },
-    {
-      "id": "09bd9de7ed",
-      "bank": "uob",
-      "title": "Tea Garden",
-      "link": "https://www.uob.com.my/personal/promotions/tea-garden.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tea-garden/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "15 September 2026 to 14 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/tea-garden.page",
-      "tnc_summary": "Complimentary Siew Mai with a min. spend of RM80",
-      "summary_source": "bank",
-      "end_date": "2026-12-14"
     },
     {
       "id": "89cc20e19e",
@@ -837,7 +822,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "55d09079a4",
+      "id": "5399dd3199",
+      "bank": "uob",
+      "title": "Tea Garden",
+      "link": "https://www.uob.com.my/personal/promotions/tea-garden.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tea-garden/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "15 September 2026 to 14 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/tea-garden.page",
+      "tnc_summary": "Complimentary Siew Mai with a min. spend of RM80",
+      "summary_source": "bank",
+      "end_date": "2026-12-14"
+    },
+    {
+      "id": "baaadfdcfa",
       "bank": "uob",
       "title": "D'Laksa",
       "link": "https://www.uob.com.my/personal/promotions/dlaksa.page",
@@ -852,7 +852,7 @@
       "end_date": "2027-02-28"
     },
     {
-      "id": "3e0d9203e0",
+      "id": "f56de8624d",
       "bank": "uob",
       "title": "Fei Fei Crab",
       "link": "https://www.uob.com.my/personal/promotions/fei-fei-crab-promo.page",
@@ -867,7 +867,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "40291d0059",
+      "id": "ad6224417e",
       "bank": "uob",
       "title": "Two Pesos",
       "link": "https://www.uob.com.my/personal/promotions/two-pesos.page",
@@ -882,22 +882,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "44aa9a04ef",
-      "bank": "uob",
-      "title": "Mugin Yoruya",
-      "link": "https://www.uob.com.my/personal/promotions/mugin-yoruya.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/mugin-yoruya/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "15 August 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/mugin-yoruya.page",
-      "tnc_summary": "10% off total bill with a minimum spend of RM250",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "5973a2093f",
+      "id": "9e91de7090",
       "bank": "uob",
       "title": "Kuroshio Sushi",
       "link": "https://www.uob.com.my/personal/promotions/kuroshio-sushi.page",
@@ -912,7 +897,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "1fb61af0bd",
+      "id": "b578eef4db",
+      "bank": "uob",
+      "title": "Mugin Yoruya",
+      "link": "https://www.uob.com.my/personal/promotions/mugin-yoruya.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/mugin-yoruya/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "15 August 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/mugin-yoruya.page",
+      "tnc_summary": "10% off total bill with a minimum spend of RM250",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "d8571505b3",
       "bank": "uob",
       "title": "Cloof Caffe & Bar , Wyndham Ion Majestic Genting Highlands",
       "link": "https://www.uob.com.my/personal/promotions/cloof-cafe-and-bar.page",
@@ -927,7 +927,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "6fcf9571ee",
+      "id": "173e376a7f",
       "bank": "uob",
       "title": "Saujana KL",
       "link": "https://www.uob.com.my/personal/promotions/the-saujana-hotel-kl.page",
@@ -942,7 +942,7 @@
       "end_date": "2027-07-31"
     },
     {
-      "id": "687aa8a9a0",
+      "id": "db4d5ef120",
       "bank": "uob",
       "title": "Hard Rock Café",
       "link": "https://www.uob.com.my/personal/promotions/hardrock-cafe.page",
@@ -972,37 +972,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "01a688a99f",
-      "bank": "uob",
-      "title": "The Majestic Pizza",
-      "link": "https://www.uob.com.my/personal/promotions/the-majestic-pizza.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-majestic-pizza/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 August 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/the-majestic-pizza.page",
-      "tnc_summary": "15% off total food bill",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "b0cf9a808b",
-      "bank": "uob",
-      "title": "Souper Hot, Wyndham Ion Majestic Genting Highlands",
-      "link": "https://www.uob.com.my/personal/promotions/souper-hot.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/souper-hot/360x240.gif",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 August 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/souper-hot.page",
-      "tnc_summary": "15% off total bill",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "88fc7c52f8",
+      "id": "64c7fde331",
       "bank": "uob",
       "title": "Lai Ching Yuen",
       "link": "https://www.uob.com.my/personal/promotions/lai-ching-yuen.page",
@@ -1017,7 +987,37 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "47561e57a6",
+      "id": "2f48ff5fb3",
+      "bank": "uob",
+      "title": "Souper Hot, Wyndham Ion Majestic Genting Highlands",
+      "link": "https://www.uob.com.my/personal/promotions/souper-hot.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/souper-hot/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 August 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/souper-hot.page",
+      "tnc_summary": "15% off total bill",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "0e1b906d20",
+      "bank": "uob",
+      "title": "The Majestic Pizza",
+      "link": "https://www.uob.com.my/personal/promotions/the-majestic-pizza.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-majestic-pizza/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 August 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/the-majestic-pizza.page",
+      "tnc_summary": "15% off total food bill",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "276b78b9e6",
       "bank": "uob",
       "title": "The RuMa Hotel and Residences",
       "link": "https://www.uob.com.my/personal/promotions/the-ruma-hotel-n-residences.page",
@@ -1032,7 +1032,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "69a224801a",
+      "id": "bead159fce",
       "bank": "uob",
       "title": "Sticks & Baron",
       "link": "https://www.uob.com.my/personal/promotions/sticks-and-baron.page",
@@ -1047,7 +1047,22 @@
       "end_date": "2026-12-30"
     },
     {
-      "id": "b2d93afb32",
+      "id": "204b4041cb",
+      "bank": "uob",
+      "title": "Saujana KL",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/saujana-hotel-kl/saujana-hotel-kl-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/saujana-hotel-kl/saujana-hotel-kl-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 August 2026 to 31 July 2027",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/saujana-hotel-kl/saujana-hotel-kl-tnc.pdf",
+      "tnc_summary": "Get 20% off dining bill",
+      "summary_source": "bank",
+      "end_date": "2027-07-31"
+    },
+    {
+      "id": "b350e09800",
       "bank": "uob",
       "title": "Three Plates Full",
       "link": "https://www.uob.com.my/personal/promotions/three-plates-full.page",
@@ -1062,22 +1077,7 @@
       "end_date": "2027-02-28"
     },
     {
-      "id": "5ed79b119c",
-      "bank": "uob",
-      "title": "Waroeng Sambal Pojok",
-      "link": "https://www.uob.com.my/personal/promotions/waroeng-sambal-pojok.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/waroeng-sambal-pojok/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "30 July 2026 – 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/waroeng-sambal-pojok.page",
-      "tnc_summary": "10% off on iga bakar",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "8ba1b9d579",
+      "id": "b55d309d92",
       "bank": "uob",
       "title": "Bendang KL",
       "link": "https://www.uob.com.my/personal/promotions/bendang.page",
@@ -1092,7 +1092,37 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "831c0f3e14",
+      "id": "e9c512d579",
+      "bank": "uob",
+      "title": "Black Salt Restaurant",
+      "link": "https://www.uob.com.my/personal/promotions/black-salt.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/black-salt/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "10 July 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/black-salt.page",
+      "tnc_summary": "20% off Mains with minimum spend of RM388",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "a2efe8bda9",
+      "bank": "uob",
+      "title": "Waroeng Sambal Pojok",
+      "link": "https://www.uob.com.my/personal/promotions/waroeng-sambal-pojok.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/waroeng-sambal-pojok/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "30 July 2026 – 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/waroeng-sambal-pojok.page",
+      "tnc_summary": "10% off on iga bakar",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "5b221206a1",
       "bank": "uob",
       "title": "Imperial Lexis Kuala Lumpur",
       "link": "https://www.uob.com.my/personal/promotions/imperial-lexis-kl-dining.page",
@@ -1122,21 +1152,6 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "09c539ea2b",
-      "bank": "uob",
-      "title": "Black Salt Restaurant",
-      "link": "https://www.uob.com.my/personal/promotions/black-salt.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/black-salt/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Western",
-      "period": "10 July 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/black-salt.page",
-      "tnc_summary": "20% off Mains with minimum spend of RM388",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
       "id": "c0b20cee33",
       "bank": "uob",
       "title": "ANTE",
@@ -1152,22 +1167,7 @@
       "end_date": "2027-02-28"
     },
     {
-      "id": "bf2a2cc089",
-      "bank": "uob",
-      "title": "Tingkap by Kampunglah",
-      "link": "https://www.uob.com.my/personal/promotions/tingkap-by-kampunglah.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tingkap-by-kampunglah/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "30 July 2026 – 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/tingkap-by-kampunglah.page",
-      "tnc_summary": "10% off total bill with no minimum spend",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "4340568217",
+      "id": "3c7ac2267d",
       "bank": "uob",
       "title": "Tapaulah by Kampunglah",
       "link": "https://www.uob.com.my/personal/promotions/tapaulah-by-kampunglah.page",
@@ -1182,7 +1182,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "18d9d16488",
+      "id": "3ef664beb5",
+      "bank": "uob",
+      "title": "Tingkap by Kampunglah",
+      "link": "https://www.uob.com.my/personal/promotions/tingkap-by-kampunglah.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tingkap-by-kampunglah/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "30 July 2026 – 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/tingkap-by-kampunglah.page",
+      "tnc_summary": "10% off total bill with no minimum spend",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "d50b1def31",
       "bank": "uob",
       "title": "Sun Thai Food",
       "link": "https://www.uob.com.my/personal/promotions/sun-thai-food.page",
@@ -1197,7 +1212,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "48df94f802",
+      "id": "a4af29df03",
       "bank": "uob",
       "title": "Pak Nik Burger",
       "link": "https://www.uob.com.my/personal/promotions/pak-nik-burger.page",
@@ -1212,7 +1227,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "2df4a433e9",
+      "id": "d16c03df56",
       "bank": "uob",
       "title": "Ichi-u Japanese Cuisine",
       "link": "https://www.uob.com.my/personal/promotions/ichi-u.page",
@@ -1227,22 +1242,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "41e9356774",
-      "bank": "uob",
-      "title": "China House",
-      "link": "https://www.uob.com.my/personal/promotions/china-house.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/china-house/animated.gif",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "15 July 2026 to 31 December 2026.",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/china-house.page",
-      "tnc_summary": "10% off total dining bill",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "e5d989b0c8",
+      "id": "7b0a1b4d34",
       "bank": "uob",
       "title": "Enso Izakaya & Bar Courtyard, Hyatt Regency",
       "link": "https://www.uob.com.my/personal/promotions/enso-izakaya-bar.page",
@@ -1257,7 +1257,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "4190688529",
+      "id": "ce733c2388",
       "bank": "uob",
       "title": "Hyatt Regency, Midtown Lounge",
       "link": "https://www.uob.com.my/personal/promotions/hyatt-midtown-lounge.page",
@@ -1272,7 +1272,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "dd0a1b67ec",
+      "id": "a58ce31bef",
+      "bank": "uob",
+      "title": "China House",
+      "link": "https://www.uob.com.my/personal/promotions/china-house.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/china-house/animated.gif",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "15 July 2026 to 31 December 2026.",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/china-house.page",
+      "tnc_summary": "10% off total dining bill",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "db81e0abde",
       "bank": "uob",
       "title": "Pasta Ohsem",
       "link": "https://www.uob.com.my/personal/promotions/pasta-ohsem.page",
@@ -1287,7 +1302,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "f421749e88",
+      "id": "15a4b3a479",
       "bank": "uob",
       "title": "Hyatt Regency, Midtown Brasserie",
       "link": "https://www.uob.com.my/personal/promotions/hyatt-midtown-brasserie.page",
@@ -1302,7 +1317,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "5ce4d6148e",
+      "id": "d91ab28ea5",
       "bank": "uob",
       "title": "Pizza Hut",
       "link": "https://www.uob.com.my/personal/promotions/pizza-hut.page",
@@ -1317,7 +1332,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "46bf98e708",
+      "id": "f9bd4200ad",
       "bank": "uob",
       "title": "Mika Coffee",
       "link": "https://www.uob.com.my/personal/promotions/mika-coffee.page",
@@ -1332,7 +1347,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "b600117d9b",
+      "id": "d78a519172",
       "bank": "uob",
       "title": "Pavilion Hotel Kuala Lumpur",
       "link": "https://www.uob.com.my/personal/promotions/pavilion-hotel-kuala-lumpur.page",
@@ -1347,7 +1362,7 @@
       "end_date": "2026-12-30"
     },
     {
-      "id": "4bc7bd99fe",
+      "id": "5e734265eb",
       "bank": "uob",
       "title": "InterContinental Kuala Lumpur",
       "link": "https://www.uob.com.my/personal/promotions/intercontinental-kl-fnb.page",
@@ -1362,7 +1377,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "09d33664d0",
+      "id": "51b7f95dca",
       "bank": "uob",
       "title": "Ming Ren Xuan",
       "link": "https://www.uob.com.my/personal/promotions/ming-ren-xuan-yearlong.page",
@@ -1377,7 +1392,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "5fabb3eaa0",
+      "id": "5ae0c92746",
       "bank": "uob",
       "title": "Miyabi Cakery",
       "link": "https://www.uob.com.my/personal/promotions/miyabi.page",
@@ -1392,7 +1407,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "ec8f901608",
+      "id": "b015473a63",
       "bank": "uob",
       "title": "Four Beans Soy Desserts",
       "link": "https://www.uob.com.my/personal/promotions/four-beans.page?i_cid=pfs:my:owned:onl:site:cards:menu:org:cc:events:na:na&vid=na",
@@ -1407,7 +1422,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "cfc3853e53",
+      "id": "b112491943",
       "bank": "uob",
       "title": "Restoran Pekin Group",
       "link": "https://www.uob.com.my/personal/promotions/chili-oil.page",
@@ -1422,7 +1437,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "ae325cfd96",
+      "id": "7bf3d10540",
       "bank": "uob",
       "title": "Tang Yuan Fang",
       "link": "https://www.uob.com.my/personal/promotions/tang-yuan-fang.page",
@@ -1437,37 +1452,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "25af58b274",
-      "bank": "uob",
-      "title": "Dunkin Donuts",
-      "link": "https://www.uob.com.my/personal/promotions/dunkin-donuts-birthday.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/dunkin-donuts-birthday/main-360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Cafe/Dessert",
-      "period": "1 July 2026 to 30 June 2027",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/dunkin-donuts-birthday.page",
-      "tnc_summary": "Enjoy a complimentary donut when you purchase 3 fancy donuts on your birthday month",
-      "summary_source": "bank",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "e08d320aad",
-      "bank": "uob",
-      "title": "Cha B",
-      "link": "https://www.uob.com.my/personal/promotions/cha-b.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/cha-b/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Cafe/Dessert",
-      "period": "1 July 2026 to 15 January 2027",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/cha-b.page",
-      "tnc_summary": "Enjoy 10% off handcrafted drinks",
-      "summary_source": "bank",
-      "end_date": "2027-01-15"
-    },
-    {
-      "id": "f5eab997fa",
+      "id": "3b32711c79",
       "bank": "uob",
       "title": "The Brick by Just Wine",
       "link": "https://www.uob.com.my/personal/promotions/the-brick-by-just-wine.page",
@@ -1482,7 +1467,37 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "29659d1e09",
+      "id": "195f8ce77a",
+      "bank": "uob",
+      "title": "Cha B",
+      "link": "https://www.uob.com.my/personal/promotions/cha-b.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/cha-b/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Cafe/Dessert",
+      "period": "1 July 2026 to 15 January 2027",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/cha-b.page",
+      "tnc_summary": "Enjoy 10% off handcrafted drinks",
+      "summary_source": "bank",
+      "end_date": "2027-01-15"
+    },
+    {
+      "id": "c5e0944b1c",
+      "bank": "uob",
+      "title": "Dunkin Donuts",
+      "link": "https://www.uob.com.my/personal/promotions/dunkin-donuts-birthday.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/dunkin-donuts-birthday/main-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Cafe/Dessert",
+      "period": "1 July 2026 to 30 June 2027",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/dunkin-donuts-birthday.page",
+      "tnc_summary": "Enjoy a complimentary donut when you purchase 3 fancy donuts on your birthday month",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "0cd14f81cf",
       "bank": "uob",
       "title": "CookieDoh",
       "link": "https://www.uob.com.my/personal/promotions/cookie-doh.page",
@@ -1497,7 +1512,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "d19df88d42",
+      "id": "184ae67570",
       "bank": "uob",
       "title": "The Pinn",
       "link": "https://www.uob.com.my/personal/promotions/the-pinn.page",
@@ -1512,7 +1527,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "c8fc5d4074",
+      "id": "2a766248f3",
       "bank": "uob",
       "title": "The Wine Poetry",
       "link": "https://www.uob.com.my/personal/promotions/the-wine-poetry.page",
@@ -1527,22 +1542,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "d6121b4880",
-      "bank": "uob",
-      "title": "Chi Hao",
-      "link": "https://uob.com.my/personal/promotions/chi-hao.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/chi-hao/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 July 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://uob.com.my/personal/promotions/chi-hao.page",
-      "tnc_summary": "10% off total à la carte bill (Card type: UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · 5% off total à la carte bill (Card type: All other UOB Credit and Debit Cards)",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "b864de1df2",
+      "id": "c512954849",
       "bank": "uob",
       "title": "Corks Out",
       "link": "https://uob.com.my/personal/promotions/corks-out.page",
@@ -1557,7 +1557,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "b6da91c662",
+      "id": "c76e17af3f",
+      "bank": "uob",
+      "title": "Chi Hao",
+      "link": "https://uob.com.my/personal/promotions/chi-hao.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/chi-hao/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "1 July 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://uob.com.my/personal/promotions/chi-hao.page",
+      "tnc_summary": "10% off total à la carte bill (Card type: UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · 5% off total à la carte bill (Card type: All other UOB Credit and Debit Cards)",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "f857d7f479",
       "bank": "uob",
       "title": "Baba House",
       "link": "https://www.uob.com.my/personal/promotions/baba-house.page",
@@ -1602,22 +1617,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "6d5827fa05",
-      "bank": "uob",
-      "title": "PARKROYAL Langkawi Resort",
-      "link": "https://www.uob.com.my/personal/promotions/parkroyal-langkawi-resort.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/parkroyal-langkawi-resort/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "15 May 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/parkroyal-langkawi-resort.page",
-      "tnc_summary": "F&B – 15% off total dining · CASSIA · Lancava · Ocean View Lounge · Spa - 20% off all Spa treatments · SUASANA Spa",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "65e3bfa149",
+      "id": "558c3057a9",
       "bank": "uob",
       "title": "Nucre Patisseries",
       "link": "https://uob.com.my/personal/promotions/nucre.page",
@@ -1632,7 +1632,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "29ae2cb731",
+      "id": "070848c7a6",
+      "bank": "uob",
+      "title": "PARKROYAL Langkawi Resort",
+      "link": "https://www.uob.com.my/personal/promotions/parkroyal-langkawi-resort.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/parkroyal-langkawi-resort/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "15 May 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/parkroyal-langkawi-resort.page",
+      "tnc_summary": "F&B – 15% off total dining · CASSIA · Lancava · Ocean View Lounge · Spa - 20% off all Spa treatments · SUASANA Spa",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "845834b75d",
       "bank": "uob",
       "title": "Sri Eurasian",
       "link": "https://www.uob.com.my/personal/promotions/sri-eurasian-cuisine.page",
@@ -1645,6 +1660,21 @@
       "tnc_summary": "10% off total bill with a minimum spend of RM100",
       "summary_source": "bank",
       "end_date": "2026-12-31"
+    },
+    {
+      "id": "d634d5be11",
+      "bank": "uob",
+      "title": "Robata Sushi & Grill",
+      "link": "https://www.uob.com.my/personal/promotions/robata-sushi-grill.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/robataya-sushi-grill/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "1 June 2026 to 30 November 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/robata-sushi-grill.page",
+      "tnc_summary": "Complimentary Ebi Cashewnut Maki with a minimum spend of RM200",
+      "summary_source": "bank",
+      "end_date": "2026-11-30"
     },
     {
       "id": "9c5080a4df",
@@ -1662,52 +1692,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "0c06095141",
+      "id": "868929d843",
       "bank": "uob",
-      "title": "Robata Sushi & Grill",
-      "link": "https://www.uob.com.my/personal/promotions/robata-sushi-grill.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/robataya-sushi-grill/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 June 2026 to 30 November 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/robata-sushi-grill.page",
-      "tnc_summary": "Complimentary Ebi Cashewnut Maki with a minimum spend of RM200",
-      "summary_source": "bank",
-      "end_date": "2026-11-30"
-    },
-    {
-      "id": "4fd8f31d52",
-      "bank": "uob",
-      "title": "AnCasa Resort Port Dickson",
-      "link": "https://www.uob.com.my/personal/promotions/ancasa-resort-pd.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/ancasa-resort-pd/animated.gif",
+      "title": "Kuala Terengganu Golf Resort",
+      "link": "https://www.uob.com.my/personal/promotions/kuala-terengganu-golf-resort.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kuala-terengganu-golf-resort/animated.gif",
       "category": "Dining",
       "subcategory": "Hotel Dining",
       "period": "1 April 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/ancasa-resort-pd.page",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/kuala-terengganu-golf-resort.page",
       "tnc_summary": "Up to 20% off spa treatments, food & beverages and special flat rates.",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
     {
-      "id": "7906581099",
-      "bank": "uob",
-      "title": "AnCasa Royale Pekan Pahang",
-      "link": "https://uob.com.my/personal/promotions/ancasa-royale-pekan-pahang.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/ancasa-royale-pekan-pahang/360x240.gif",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 April 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://uob.com.my/personal/promotions/ancasa-royale-pekan-pahang.page",
-      "tnc_summary": "10% off Best Available Rates and total dining bill",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "0a85685e23",
+      "id": "3bafab785b",
       "bank": "uob",
       "title": "AnCasa Hotel Kuala Lumpur",
       "link": "https://www.uob.com.my/personal/promotions/ancasa-hotel-kl.page",
@@ -1722,17 +1722,32 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "247f0c5ca4",
+      "id": "22e24388b3",
       "bank": "uob",
-      "title": "Kuala Terengganu Golf Resort",
-      "link": "https://www.uob.com.my/personal/promotions/kuala-terengganu-golf-resort.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kuala-terengganu-golf-resort/animated.gif",
+      "title": "AnCasa Resort Port Dickson",
+      "link": "https://www.uob.com.my/personal/promotions/ancasa-resort-pd.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/ancasa-resort-pd/animated.gif",
       "category": "Dining",
       "subcategory": "Hotel Dining",
       "period": "1 April 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/kuala-terengganu-golf-resort.page",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/ancasa-resort-pd.page",
       "tnc_summary": "Up to 20% off spa treatments, food & beverages and special flat rates.",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "db96ac5d2c",
+      "bank": "uob",
+      "title": "AnCasa Royale Pekan Pahang",
+      "link": "https://uob.com.my/personal/promotions/ancasa-royale-pekan-pahang.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/ancasa-royale-pekan-pahang/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 April 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://uob.com.my/personal/promotions/ancasa-royale-pekan-pahang.page",
+      "tnc_summary": "10% off Best Available Rates and total dining bill",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -1752,7 +1767,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "672e4e618a",
+      "id": "f8e7a00f1c",
       "bank": "uob",
       "title": "gēn",
       "link": "https://www.uob.com.my/personal/promotions/gen.page",
@@ -1767,7 +1782,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "5c6fb13d89",
+      "id": "c371789f05",
       "bank": "uob",
       "title": "Affluent Fine Dining",
       "link": "https://www.uob.com.my/personal/promotions/affluent-fine-dining.page",
@@ -1782,7 +1797,7 @@
       "end_date": "2027-02-28"
     },
     {
-      "id": "f6db1fd0a1",
+      "id": "1e505448ef",
       "bank": "uob",
       "title": "Feringgi Grill",
       "link": "https://www.uob.com.my/personal/promotions/feringgi-grill.page",
@@ -1797,37 +1812,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "aad351c42a",
-      "bank": "uob",
-      "title": "Rise & Grind",
-      "link": "https://www.uob.com.my/personal/promotions/rise-grind.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/rise-grind/360x240.gif",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 May 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/rise-grind.page",
-      "tnc_summary": "Offer 1 15% off total bill (Valid for UOB Zenith, Visa Infinite Metal, Privilege Banking Visa Infinite, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · Offer 2 10% off total bill (all other UOB Credit and Debit cards)",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "1fe212a29a",
-      "bank": "uob",
-      "title": "Tuai + Till, KIMPTON NALURIA KUALA LUMPUR",
-      "link": "https://www.uob.com.my/personal/promotions/tuai-till.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tuai-till/animated.gif",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 May 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/tuai-till.page",
-      "tnc_summary": "Offer 1 15% off total bill (Valid for UOB Zenith, Visa Infinite Metal, Privilege Banking Visa Infinite, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · Offer 2 10% off total bill (all other UOB Credit and Debit cards)",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "53f7565fab",
+      "id": "1252233667",
       "bank": "uob",
       "title": "Four Siblings",
       "link": "https://www.uob.com.my/personal/promotions/four-siblings.page",
@@ -1842,7 +1827,37 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "6cf02f99f7",
+      "id": "2f82049e45",
+      "bank": "uob",
+      "title": "Rise & Grind",
+      "link": "https://www.uob.com.my/personal/promotions/rise-grind.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/rise-grind/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "1 May 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/rise-grind.page",
+      "tnc_summary": "Offer 1 15% off total bill (Valid for UOB Zenith, Visa Infinite Metal, Privilege Banking Visa Infinite, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · Offer 2 10% off total bill (all other UOB Credit and Debit cards)",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "b45894f040",
+      "bank": "uob",
+      "title": "Tuai + Till, KIMPTON NALURIA KUALA LUMPUR",
+      "link": "https://www.uob.com.my/personal/promotions/tuai-till.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tuai-till/animated.gif",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "1 May 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/tuai-till.page",
+      "tnc_summary": "Offer 1 15% off total bill (Valid for UOB Zenith, Visa Infinite Metal, Privilege Banking Visa Infinite, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · Offer 2 10% off total bill (all other UOB Credit and Debit cards)",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "79f64e21e5",
       "bank": "uob",
       "title": "Sabato's, Kimpton Naluria Kuala Lumpur",
       "link": "https://www.uob.com.my/personal/promotions/sabatos.page",
@@ -1857,7 +1872,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "6e986d10ab",
+      "id": "3c24740871",
       "bank": "uob",
       "title": "Peninsula House",
       "link": "https://www.uob.com.my/personal/promotions/peninsula-house.page",
@@ -1872,7 +1887,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "a7c067e660",
+      "id": "612fee0d4e",
       "bank": "uob",
       "title": "Il Bacaro",
       "link": "https://www.uob.com.my/personal/promotions/il-bacaro.page",
@@ -1887,7 +1902,22 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "cc137b1e64",
+      "id": "fec63df60b",
+      "bank": "uob",
+      "title": "Pavilion Hotel Kuala Lumpur",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/pavilion-hotel-kl/tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/pavilion-hotel-kl/main-360x240.gif",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 April 2026 to 30 December 2026",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/pavilion-hotel-kl/tnc.pdf",
+      "tnc_summary": "Room 15% off Best Available Rate with daily breakfast for 2 persons · F&B 15% off dining · Jade Pavilion, Pavilion Hotel Kuala Lumpur · The Courtyard, Pavilion Hotel Kuala Lumpur · The Cove, Pavilion Hotel Kuala Lumpur · Gallery 15% off body care products, garments and ceramic ware",
+      "summary_source": "bank",
+      "end_date": "2026-12-30"
+    },
+    {
+      "id": "65927c125e",
       "bank": "uob",
       "title": "Banyan Tree",
       "link": "https://www.uob.com.my/personal/promotions/banyan-tree.page",
@@ -1917,37 +1947,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "cacc2dbe8e",
+      "id": "aa2479ca8f",
       "bank": "uob",
-      "title": "Starbucks",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/starbucks-airport/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/starbucks-airport/main-360x240.jpg",
+      "title": "Dunkin Donuts",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/dunkin-donuts/dunkin-donuts-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/dunkin-donuts/dunkin-donuts-360x240.jpg",
       "category": "Dining",
       "subcategory": "Cafe/Dessert",
-      "period": "1 March 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/starbucks-airport/tnc.pdf",
-      "tnc_summary": "Complimentary Tall-sized Caffè Americano or freshly brewed tea with a minimum spend of RM30 at Kuala Lumpur International Airport",
+      "period": "1 April 2026 to 31 December 2026.",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/dunkin-donuts/dunkin-donuts-tnc.pdf",
+      "tnc_summary": "Offer 1 RM22 for 6 pieces of assorted donuts (NP: RM24.80) · Offer 2 RM17.90 for 2 pieces of assorted donuts and a medium sized iced latte or iced chocolate (NP: RM20.80)",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
     {
-      "id": "0800aafd78",
-      "bank": "uob",
-      "title": "Nexus Resort & Spa Karambunai",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/nexus-resort/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/nexus-resort/360x240.gif",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 April 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/nexus-resort/tnc.pdf",
-      "tnc_summary": "Room · Special flat rate at the following: · Borneo Garden: RM300 nett per night · Borneo Seaview/Ocean Deluxe: RM350 nett per night · Ocean Premier: RM400 nett per night · Ocean Nexus Deluxe: RM450 nett per night (Promo code: UOB26) · F&B · 10% off total dining bill at the following: · The Noble House, · Sunset Bar & Grill, · Kingfisher · Horizon Lounge · Spa · 20% off all Spa treatments",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "c19ae397e6",
+      "id": "e421613c62",
       "bank": "uob",
       "title": "Communal Table by gēn",
       "link": "https://www.uob.com.my/personal/promotions/communal-table-by-gen.page",
@@ -1962,22 +1977,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "e5deac000a",
-      "bank": "uob",
-      "title": "Grand Imperial",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-imperial/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-imperial/main-360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 March 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-imperial/tnc.pdf",
-      "tnc_summary": "Complimentary RM50 dining voucher with a minimum spend of RM500",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "d6b2ed3009",
+      "id": "fab9a99656",
       "bank": "uob",
       "title": "Anak Baba",
       "link": "https://www.uob.com.my/personal/promotions/anak-baba.page",
@@ -1992,7 +1992,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "9689fdf2a0",
+      "id": "04fd764085",
       "bank": "uob",
       "title": "Pentos & Basil",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/pentos-basil/pentos-basil-tnc.pdf",
@@ -2007,7 +2007,7 @@
       "end_date": "2026-06-30"
     },
     {
-      "id": "b68ae4dd71",
+      "id": "a2d32abd4c",
       "bank": "uob",
       "title": "Heytea",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/heytea/heytea-tnc.pdf",
@@ -2022,7 +2022,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "bc2ec62274",
+      "id": "243bba662c",
       "bank": "uob",
       "title": "Italiannies",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/italiannies/italiannies-tnc.pdf",
@@ -2037,7 +2037,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "2b8ad42435",
+      "id": "40acc3eb7b",
+      "bank": "uob",
+      "title": "Starbucks",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/starbucks/starbucks-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/starbucks/starbucks-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Cafe/Dessert",
+      "period": "1 February 2026 to 31 December 2026",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/starbucks/starbucks-tnc.pdf",
+      "tnc_summary": "15% off fresh food and handcrafted beverages with a minimum spend of RM30",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "9d779cd5a3",
       "bank": "uob",
       "title": "Jo's Bar",
       "link": "https://www.uob.com.my/personal/promotions/dining-deals.page",
@@ -2045,114 +2060,24 @@
       "category": "Dining",
       "subcategory": "Hotel Dining",
       "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
+      "first_seen": "2026-11-29",
       "tnc_link": "",
       "tnc_summary": "10% off with a minimum spend of RM100",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
     {
-      "id": "83c044856d",
+      "id": "ae26d8cec7",
       "bank": "uob",
-      "title": "Glass Bar",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/glass-bar/glass-bar-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/glass-bar/glass-bar-360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/glass-bar/glass-bar-tnc.pdf",
-      "tnc_summary": "10% off with a minimum spend of RM100",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "f5bbea38a0",
-      "bank": "uob",
-      "title": "PARKROYAL COLLECTION Kuala Lumpur",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/parkroyal-collection-kl/parkroyal-collection-kl-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/parkroyal-collection-kl/parkroyal-collection-kl-360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/parkroyal-collection-kl/parkroyal-collection-kl-tnc.pdf",
-      "tnc_summary": "10% off all room type · 20% off spa treatment or packages with a minimum spend of RM400 · 25% off total dining bill",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "299291976a",
-      "bank": "uob",
-      "title": "Shin",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/shin/shin-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/shin/shin-360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/shin/shin-tnc.pdf",
-      "tnc_summary": "20% off total dining bill",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "6a0c3f20b1",
-      "bank": "uob",
-      "title": "The Pavilion By Citdadins Connect",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-pavilion/the-pavilion-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-pavilion/the-pavilion-360x240.jpg",
+      "title": "Purple Monkey",
+      "link": "https://www.uob.com.my/personal/promotions/purple-monkey.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/purple-monkey/purple-monkey-360x240.png",
       "category": "Dining",
       "subcategory": "Western",
-      "period": "1 January 2026 to 31 December 2026",
+      "period": "1 July 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-pavilion/the-pavilion-tnc.pdf",
-      "tnc_summary": "20% off total dining bill",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "f58b61009c",
-      "bank": "uob",
-      "title": "Timur Coffee House",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/timur-coffee/timur-coffee-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/timur-coffee/timur-coffee-360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/timur-coffee/timur-coffee-tnc.pdf",
-      "tnc_summary": "10% off with a minimum spend of RM100",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "0fd018ec5c",
-      "bank": "uob",
-      "title": "THYME, PARKROYAL COLLECTION Kuala Lumpur",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/thyme-parkroyal-collection-kl/thyme-parkroyal-collection-kl-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/thyme-parkroyal-collection-kl/thyme-parkroyal-collection-kl-360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/thyme-parkroyal-collection-kl/thyme-parkroyal-collection-kl-tnc.pdf",
-      "tnc_summary": "50% off weekend Hi-Tea Buffet",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "2a3d3fbd7f",
-      "bank": "uob",
-      "title": "THE BEAN",
-      "link": "https://www.uob.com.my/personal/promotions/the-bean.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-bean/the-bean-36x240.jpg",
-      "category": "Dining",
-      "subcategory": "Cafe/Dessert",
-      "period": "1 December 2025 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/the-bean.page",
-      "tnc_summary": "15% off selected beverages",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/purple-monkey.page",
+      "tnc_summary": "RM15 off Purple Monkey whole cakes (6-inch and 8-inch)",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -2172,37 +2097,112 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "bfcd1805be",
+      "id": "745c5312c1",
       "bank": "uob",
-      "title": "Purple Monkey",
-      "link": "https://www.uob.com.my/personal/promotions/purple-monkey.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/purple-monkey/purple-monkey-360x240.png",
+      "title": "THE BEAN",
+      "link": "https://www.uob.com.my/personal/promotions/the-bean.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-bean/the-bean-36x240.jpg",
       "category": "Dining",
-      "subcategory": "Western",
-      "period": "1 July 2026 to 31 December 2026",
+      "subcategory": "Cafe/Dessert",
+      "period": "1 December 2025 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/purple-monkey.page",
-      "tnc_summary": "RM15 off Purple Monkey whole cakes (6-inch and 8-inch)",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/the-bean.page",
+      "tnc_summary": "15% off selected beverages",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
     {
-      "id": "42a582677d",
+      "id": "b640b5c51c",
       "bank": "uob",
-      "title": "IOI Malls",
-      "link": "https://www.uob.com.my/personal/promotions/ioi-malls.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/ioi-malls/360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "20 November 2026 – 3 January 2027",
-      "first_seen": "2026-11-23",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/ioi-malls.page",
-      "tnc_summary": "Complimentary gifts and more when you spend with UOB Cards at IOI Malls",
+      "title": "Glass Bar",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/glass-bar/glass-bar-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/glass-bar/glass-bar-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 January 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/glass-bar/glass-bar-tnc.pdf",
+      "tnc_summary": "10% off with a minimum spend of RM100",
       "summary_source": "bank",
-      "end_date": "2027-01-03"
+      "end_date": "2026-12-31"
     },
     {
-      "id": "d8aea044c3",
+      "id": "958b57a4fe",
+      "bank": "uob",
+      "title": "PARKROYAL COLLECTION Kuala Lumpur",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/parkroyal-collection-kl/parkroyal-collection-kl-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/parkroyal-collection-kl/parkroyal-collection-kl-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 January 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/parkroyal-collection-kl/parkroyal-collection-kl-tnc.pdf",
+      "tnc_summary": "10% off all room type · 20% off spa treatment or packages with a minimum spend of RM400 · 25% off total dining bill",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "b67f0430b0",
+      "bank": "uob",
+      "title": "Shin",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/shin/shin-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/shin/shin-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 January 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/shin/shin-tnc.pdf",
+      "tnc_summary": "20% off total dining bill",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "15f715772e",
+      "bank": "uob",
+      "title": "The Pavilion By Citdadins Connect",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-pavilion/the-pavilion-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-pavilion/the-pavilion-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "1 January 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-pavilion/the-pavilion-tnc.pdf",
+      "tnc_summary": "20% off total dining bill",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "d629bfb318",
+      "bank": "uob",
+      "title": "THYME, PARKROYAL COLLECTION Kuala Lumpur",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/thyme-parkroyal-collection-kl/thyme-parkroyal-collection-kl-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/thyme-parkroyal-collection-kl/thyme-parkroyal-collection-kl-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 January 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/thyme-parkroyal-collection-kl/thyme-parkroyal-collection-kl-tnc.pdf",
+      "tnc_summary": "50% off weekend Hi-Tea Buffet",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "e1c34ff279",
+      "bank": "uob",
+      "title": "Timur Coffee House",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/timur-coffee/timur-coffee-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/timur-coffee/timur-coffee-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 January 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/timur-coffee/timur-coffee-tnc.pdf",
+      "tnc_summary": "10% off with a minimum spend of RM100",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "b88492ca40",
       "bank": "uob",
       "title": "AEON Malls",
       "link": "https://www.uob.com.my/personal/promotions/aeon-xmas.page",
@@ -2217,7 +2217,22 @@
       "end_date": "2027-01-03"
     },
     {
-      "id": "75737f4de8",
+      "id": "eaed6b2bbf",
+      "bank": "uob",
+      "title": "IOI Malls",
+      "link": "https://www.uob.com.my/personal/promotions/ioi-malls.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/ioi-malls/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "20 November 2026 – 3 January 2027",
+      "first_seen": "2026-11-23",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/ioi-malls.page",
+      "tnc_summary": "Complimentary gifts and more when you spend with UOB Cards at IOI Malls",
+      "summary_source": "bank",
+      "end_date": "2027-01-03"
+    },
+    {
+      "id": "48586cd6af",
       "bank": "uob",
       "title": "Sunway Malls",
       "link": "https://uob.com.my/personal/promotions/sunway-mall-xmas.page",
@@ -2232,22 +2247,7 @@
       "end_date": "2027-01-03"
     },
     {
-      "id": "b556474ffc",
-      "bank": "uob",
-      "title": "SOGO 118 Mall",
-      "link": "https://www.uob.com.my/personal/promotions/sogo-118-mall.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/sogo-118-mall/animated.gif",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "12 November 2026 to 31 December 2026",
-      "first_seen": "2026-11-12",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/sogo-118-mall.page",
-      "tnc_summary": "Enjoy complimentary gift vouchers with min. spend of RM300 during SOGO 118 Mall opening",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "8049b7332e",
+      "id": "0455fea472",
       "bank": "uob",
       "title": "TMT and vivo Malaysia",
       "link": "https://www.uob.com.my/personal/promotions/phone-models-offers.page",
@@ -2262,7 +2262,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "36912ddf08",
+      "id": "915407e30a",
+      "bank": "uob",
+      "title": "SOGO 118 Mall",
+      "link": "https://www.uob.com.my/personal/promotions/sogo-118-mall.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/sogo-118-mall/animated.gif",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "12 November 2026 to 31 December 2026",
+      "first_seen": "2026-11-12",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/sogo-118-mall.page",
+      "tnc_summary": "Enjoy complimentary gift vouchers with min. spend of RM300 during SOGO 118 Mall opening",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "727656aee2",
       "bank": "uob",
       "title": "SK-II",
       "link": "https://www.uob.com.my/personal/promotions/sk-II.page",
@@ -2277,7 +2292,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "75c35307ff",
+      "id": "cf701ea4b0",
       "bank": "uob",
       "title": "Temptations by Malaysia Airlines",
       "link": "https://www.uob.com.my/personal/promotions/temptations-malaysia-airlines.page",
@@ -2292,7 +2307,7 @@
       "end_date": "2026-11-30"
     },
     {
-      "id": "ebb87a10a8",
+      "id": "140d7e64cf",
       "bank": "uob",
       "title": "Pods & Petals' Giftlab",
       "link": "https://www.uob.com.my/personal/promotions/pos-petals-giftlab.page",
@@ -2307,7 +2322,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "415d472794",
+      "id": "9df6ac3833",
       "bank": "uob",
       "title": "Fitness Concept",
       "link": "https://uob.com.my/personal/promotions/fitness-concept.page",
@@ -2337,21 +2352,6 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "263a14c24e",
-      "bank": "uob",
-      "title": "SonicGear",
-      "link": "https://www.uob.com.my/personal/promotions/sonicgear.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/sonicgear/360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "Online",
-      "period": "1 November 2026 to 30 April 2027",
-      "first_seen": "2026-10-20",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/sonicgear.page",
-      "tnc_summary": "15% off with a minimum spend of RM100",
-      "summary_source": "bank",
-      "end_date": "2027-04-30"
-    },
-    {
       "id": "5767ff9564",
       "bank": "uob",
       "title": "Alcatroz",
@@ -2367,7 +2367,22 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "790d57aa63",
+      "id": "263a14c24e",
+      "bank": "uob",
+      "title": "SonicGear",
+      "link": "https://www.uob.com.my/personal/promotions/sonicgear.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/sonicgear/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "Online",
+      "period": "1 November 2026 to 30 April 2027",
+      "first_seen": "2026-10-20",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/sonicgear.page",
+      "tnc_summary": "15% off with a minimum spend of RM100",
+      "summary_source": "bank",
+      "end_date": "2027-04-30"
+    },
+    {
+      "id": "38d8fb53d1",
       "bank": "uob",
       "title": "Amaggeddon",
       "link": "https://www.uob.com.my/personal/promotions/armaggeddon.page",
@@ -2382,7 +2397,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "788e3b9464",
+      "id": "2c5b35941b",
       "bank": "uob",
       "title": "B.U.M Equipment",
       "link": "https://www.uob.com.my/personal/promotions/bum-equipment.page",
@@ -2397,7 +2412,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "0d20e40281",
+      "id": "c08287b9f1",
       "bank": "uob",
       "title": "One Bangkok",
       "link": "https://www.uob.com.my/personal/promotions/one-bangkok.page",
@@ -2412,7 +2427,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "baed45e57f",
+      "id": "b5eefdde8a",
       "bank": "uob",
       "title": "Siam Premium Outlets Bangkok",
       "link": "https://www.uob.com.my/personal/promotions/siam-premium-outlets-bangkok.page",
@@ -2427,7 +2442,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "676e14ec9f",
+      "id": "a7064274bd",
       "bank": "uob",
       "title": "OLIVE YOUNG",
       "link": "https://uob.com.my/personal/promotions/olive-young.page",
@@ -2442,7 +2457,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "375ea77d6d",
+      "id": "f6a5af8ea7",
       "bank": "uob",
       "title": "Central Phuket",
       "link": "https://www.uob.com.my/personal/promotions/mastercard-central-phuket.page",
@@ -2457,7 +2472,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "39630a519b",
+      "id": "7d828d1540",
       "bank": "uob",
       "title": "Central Pattana",
       "link": "https://www.uob.com.my/personal/promotions/mastercard-exclusive-central-pattana.page",
@@ -2472,7 +2487,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "10d9b9e744",
+      "id": "966f8635bd",
       "bank": "uob",
       "title": "One Siam",
       "link": "https://www.uob.com.my/personal/promotions/one-siam.page",
@@ -2487,22 +2502,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "6226ec408b",
-      "bank": "uob",
-      "title": "The Mall Group",
-      "link": "https://www.uob.com.my/personal/promotions/the-mall-group.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-mall-group/360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "1 March 2026 to 31 December 2026 For full terms and conditions, click here .",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/the-mall-group.page",
-      "tnc_summary": "Offer 1 Enjoy Complimentary Gifts · Get Welcome Coupon Package (worth of THB 10,000) · Get Elephant Keychain from THAI THAI (worth of THB 199) · Get Kanom Siam (Michelin Bib Gourmand) (worth of THB 60) · Offer 2 Spend and get Cash Coupons · Get THB 500 M Cash Coupon with minimum accumulated spending of THB 3,500 at Emporium, EmQuartier, EmSphere or Paragon Department Store · Get THB 1,000 Cash Coupon with minimum accumulated spending of THB 8,000 per day at Em District Shopping Complex",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "be49fd46eb",
+      "id": "95e455892f",
       "bank": "uob",
       "title": "King Power Duty Free",
       "link": "https://www.uob.com.my/personal/promotions/king-power-duty-free.page",
@@ -2517,7 +2517,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "69f808fd6f",
+      "id": "0b7dfec960",
+      "bank": "uob",
+      "title": "The Mall Group",
+      "link": "https://www.uob.com.my/personal/promotions/the-mall-group.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-mall-group/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 March 2026 to 31 December 2026 For full terms and conditions, click here .",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/the-mall-group.page",
+      "tnc_summary": "Offer 1 Enjoy Complimentary Gifts · Get Welcome Coupon Package (worth of THB 10,000) · Get Elephant Keychain from THAI THAI (worth of THB 199) · Get Kanom Siam (Michelin Bib Gourmand) (worth of THB 60) · Offer 2 Spend and get Cash Coupons · Get THB 500 M Cash Coupon with minimum accumulated spending of THB 3,500 at Emporium, EmQuartier, EmSphere or Paragon Department Store · Get THB 1,000 Cash Coupon with minimum accumulated spending of THB 8,000 per day at Em District Shopping Complex",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "bf3565a771",
       "bank": "uob",
       "title": "Sea Horse",
       "link": "https://www.uob.com.my/personal/promotions/sea-horse.page",
@@ -2532,7 +2547,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "43d85167f3",
+      "id": "b3267148fe",
       "bank": "uob",
       "title": "Mitsui Outlet Park",
       "link": "https://www.uob.com.my/personal/promotions/mitsui-outlet-park.page",
@@ -2547,7 +2562,7 @@
       "end_date": "2027-07-31"
     },
     {
-      "id": "dde4af866e",
+      "id": "fb1fce7c7b",
       "bank": "uob",
       "title": "Central Department Stores",
       "link": "https://www.uob.com.my/personal/promotions/central-department-store.page",
@@ -2558,6 +2573,21 @@
       "first_seen": "2026-10-11",
       "tnc_link": "https://www.uob.com.my/personal/promotions/central-department-store.page",
       "tnc_summary": "Offer 1 · Tier 1: Get Central Shopping Bag with minimum spend of THB 2,500 · Tier 2: Get THB 500 Cash Coupon and Central Shopping Bag with minimum spend of THB 5,000 · Offer 2 · Complimentary Gifts at Participating Central Department Stores",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "e2b81e826f",
+      "bank": "uob",
+      "title": "Central Pattana",
+      "link": "https://www.uob.com.my/personal/promotions/central-pattana.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/central-pattana/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 May 2026 to 31 December 2026",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/central-pattana.page",
+      "tnc_summary": "Offer 1 Up to 50% discount available at participating shops at Central Pattana · Offer 2 Get Premium Gift & Central Voucher Card worth THB 500 with a minimum spend of THB 5,000 · Total maximum of THB 500 per customer per day with T1 membership · Total maximum of 200 customers per month · Total maximum of 1,600 customers per campaign period",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -2577,7 +2607,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "0a1a140065",
+      "id": "79e93b1260",
       "bank": "uob",
       "title": "Mastercard Exclusive: Don Quijote",
       "link": "https://www.uob.com.my/personal/promotions/don-quijote.page",
@@ -2592,7 +2622,7 @@
       "end_date": ""
     },
     {
-      "id": "a7aa6ed66a",
+      "id": "298584afe4",
       "bank": "uob",
       "title": "Cellar Eighteen",
       "link": "https://www.uob.com.my/personal/promotions/cellar-eighteen.page",
@@ -2607,7 +2637,7 @@
       "end_date": "2027-02-28"
     },
     {
-      "id": "f27289f136",
+      "id": "4541fbe082",
       "bank": "uob",
       "title": "LAC Nutrition For Life",
       "link": "https://www.uob.com.my/personal/promotions/lac.page",
@@ -2637,7 +2667,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "8e637e5731",
+      "id": "6b874c249b",
       "bank": "uob",
       "title": "Montanic Adventure Store",
       "link": "https://www.uob.com.my/personal/promotions/montanic.page",
@@ -2652,7 +2682,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "b99da5703b",
+      "id": "498f001398",
       "bank": "uob",
       "title": "Rock Shop",
       "link": "https://www.uob.com.my/personal/promotions/rock-shop.page",
@@ -2697,37 +2727,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "5551f217ee",
+      "id": "f324323198",
       "bank": "uob",
-      "title": "Shu Uemura",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/shu-uemura/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/shu-uemura/340x240.png",
+      "title": "Mitsui Outlet Park",
+      "link": "https://www.uob.com.my/personal/promotions/mitsui-shopping-park.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/mitsui-shopping-park/360x240.jpg",
       "category": "Shopping",
       "subcategory": "In Store",
-      "period": "1 August 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/shu-uemura/tnc.pdf",
-      "tnc_summary": "Get complimentary signature hand spa & 2 complimentary gifts · Up to 15% off with any 2-item purchase plus 3 complimentary gifts",
+      "period": "Now to 30 November 2027",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/mitsui-shopping-park.page",
+      "tnc_summary": "Up to 10% savings on coupon booklet and more.",
       "summary_source": "bank",
-      "end_date": "2026-12-31"
+      "end_date": "2027-11-30"
     },
     {
-      "id": "85812519be",
-      "bank": "uob",
-      "title": "Lips Carpenter",
-      "link": "https://www.uob.com.my/personal/promotions/lips-carpenter.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/lips-carpenter/360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "Online",
-      "period": "1 August 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/lips-carpenter.page",
-      "tnc_summary": "10% off with a minimum spend of RM200 · Promo code: UOB10",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "4fc15155b5",
+      "id": "d2bfa8884d",
       "bank": "uob",
       "title": "Paula’s Choice",
       "link": "https://www.uob.com.my/personal/promotions/paulas-choice.page",
@@ -2742,7 +2757,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "bbb6f0fa55",
+      "id": "0faa70990a",
+      "bank": "uob",
+      "title": "Lips Carpenter",
+      "link": "https://www.uob.com.my/personal/promotions/lips-carpenter.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/lips-carpenter/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "Online",
+      "period": "1 August 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/lips-carpenter.page",
+      "tnc_summary": "10% off with a minimum spend of RM200 · Promo code: UOB10",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "aec2aae9c4",
       "bank": "uob",
       "title": "The Artisan Haus",
       "link": "https://www.uob.com.my/personal/promotions/the-artisan-haus.page",
@@ -2757,7 +2787,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "cc01a2c24d",
+      "id": "cb4e3b371b",
       "bank": "uob",
       "title": "Pattern Sutra",
       "link": "https://www.uob.com.my/personal/promotions/pattern-sutra.page",
@@ -2772,17 +2802,32 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "157c55d4b2",
+      "id": "2f068ecf3e",
       "bank": "uob",
-      "title": "b.space",
-      "link": "https://www.uob.com.my/personal/promotions/b-space.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/b-space/b-space-360x240.jpg",
+      "title": "Davidoff of Geneva",
+      "link": "https://www.uob.com.my/personal/promotions/davidoff.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/davidoff/davidoff-360x240.jpg",
       "category": "Shopping",
       "subcategory": "In Store",
       "period": "1 March 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/b-space.page",
-      "tnc_summary": "RM100 off with a minimum spend of RM1,000",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/davidoff.page",
+      "tnc_summary": "10% off with a minimum purchase of RM3,000",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "010671757a",
+      "bank": "uob",
+      "title": "Desigual",
+      "link": "https://www.uob.com.my/personal/promotions/desigual.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/desigual/desigual-360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 March 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/desigual.page",
+      "tnc_summary": "RM50 off with a minimum spend of RM500",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -2802,6 +2847,21 @@
       "end_date": "2026-12-31"
     },
     {
+      "id": "5352c12336",
+      "bank": "uob",
+      "title": "b.space",
+      "link": "https://www.uob.com.my/personal/promotions/b-space.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/b-space/b-space-360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 March 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/b-space.page",
+      "tnc_summary": "RM100 off with a minimum spend of RM1,000",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
       "id": "0b4d723369",
       "bank": "uob",
       "title": "LeSportsac",
@@ -2813,6 +2873,36 @@
       "first_seen": "2026-10-11",
       "tnc_link": "https://www.uob.com.my/personal/promotions/lesportsac.page",
       "tnc_summary": "RM50 off with a minimum spend of RM500",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "bfb4f0dff0",
+      "bank": "uob",
+      "title": "Manolo Blahnik",
+      "link": "https://www.uob.com.my/personal/promotions/manolo-blahnik.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/manolo-blahnik/manolo-blahnik-360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 March 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/manolo-blahnik.page",
+      "tnc_summary": "RM450 off with a minimum spend of RM5,000",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "32f4dac92f",
+      "bank": "uob",
+      "title": "MOSCHINO JEANS",
+      "link": "https://www.uob.com.my/personal/promotions/moschino-jeans.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/moschino-jeans/moschino-jeans-360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 March 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/moschino-jeans.page",
+      "tnc_summary": "RM100 off with a minimum spend of RM1,000",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -2832,7 +2922,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "3284e847b8",
+      "id": "d7d3301796",
       "bank": "uob",
       "title": "Venchi",
       "link": "https://www.uob.com.my/personal/promotions/venchi.page",
@@ -2847,62 +2937,17 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "a2e49441bf",
+      "id": "83c6ebe32f",
       "bank": "uob",
-      "title": "Manolo Blahnik",
-      "link": "https://www.uob.com.my/personal/promotions/manolo-blahnik.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/manolo-blahnik/manolo-blahnik-360x240.jpg",
+      "title": "Kedai Serbaneka dS & Co",
+      "link": "https://www.uob.com.my/personal/promotions/kedai-serbaneka-ds-n-co.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kedai-serbaneka-ds-n-co/kedai-serbaneka-ds-n-co-360x240.jpg",
       "category": "Shopping",
       "subcategory": "In Store",
-      "period": "1 March 2026 to 31 December 2026",
+      "period": "1 July 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/manolo-blahnik.page",
-      "tnc_summary": "RM450 off with a minimum spend of RM5,000",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "bf8382a9a3",
-      "bank": "uob",
-      "title": "MOSCHINO JEANS",
-      "link": "https://www.uob.com.my/personal/promotions/moschino-jeans.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/moschino-jeans/moschino-jeans-360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "1 March 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/moschino-jeans.page",
-      "tnc_summary": "RM100 off with a minimum spend of RM1,000",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "a938222c5f",
-      "bank": "uob",
-      "title": "Davidoff of Geneva",
-      "link": "https://www.uob.com.my/personal/promotions/davidoff.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/davidoff/davidoff-360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "1 March 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/davidoff.page",
-      "tnc_summary": "10% off with a minimum purchase of RM3,000",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "b045e99db6",
-      "bank": "uob",
-      "title": "Desigual",
-      "link": "https://www.uob.com.my/personal/promotions/desigual.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/desigual/desigual-360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "1 March 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/desigual.page",
-      "tnc_summary": "RM50 off with a minimum spend of RM500",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/kedai-serbaneka-ds-n-co.page",
+      "tnc_summary": "Offer 1 : 10% off with no minimum spend · Offer 2 : 15% off with a minimum spend of RM650",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -2922,22 +2967,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "4246bedef9",
-      "bank": "uob",
-      "title": "Kedai Serbaneka dS & Co",
-      "link": "https://www.uob.com.my/personal/promotions/kedai-serbaneka-ds-n-co.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kedai-serbaneka-ds-n-co/kedai-serbaneka-ds-n-co-360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "1 July 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/kedai-serbaneka-ds-n-co.page",
-      "tnc_summary": "Offer 1 : 10% off with no minimum spend · Offer 2 : 15% off with a minimum spend of RM650",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "d18e3bfde8",
+      "id": "10d9648776",
       "bank": "uob",
       "title": "Jewel Changi Airport",
       "link": "https://www.uob.com.my/personal/promotions/jewel-changi-airport.page",
@@ -2952,7 +2982,7 @@
       "end_date": "2027-06-30"
     },
     {
-      "id": "ec9e06230b",
+      "id": "3654502ce7",
       "bank": "uob",
       "title": "HNL Snacks",
       "link": "https://www.uob.com.my/personal/promotions/hnl-snacks.page",
@@ -2967,7 +2997,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "8fe5e6cfa7",
+      "id": "f181d44be7",
       "bank": "uob",
       "title": "Poh Kong",
       "link": "https://www.uob.com.my/personal/promotions/poh-kong.page",
@@ -2982,7 +3012,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "0767771c75",
+      "id": "c281e12343",
       "bank": "uob",
       "title": "King Power",
       "link": "https://www.uob.com.my/personal/promotions/king-power.page",
@@ -2997,7 +3027,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "3f74ad2055",
+      "id": "75e827bc8a",
       "bank": "uob",
       "title": "Kintry",
       "link": "https://www.uob.com.my/personal/promotions/kintry.page ",
@@ -3012,7 +3042,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "40bc4c5349",
+      "id": "a6a2dc2a29",
       "bank": "uob",
       "title": "Love Bonito",
       "link": "https://www.uob.com.my/personal/promotions/love-bonito.page",
@@ -3025,36 +3055,6 @@
       "tnc_summary": "Enjoy up to 15% off with a minimum spend of RM500.",
       "summary_source": "bank",
       "end_date": "2027-05-31"
-    },
-    {
-      "id": "681a596e1b",
-      "bank": "uob",
-      "title": "Casetify",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/casetify/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/casetify/360x240.gif",
-      "category": "Shopping",
-      "subcategory": "Online",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/casetify/tnc.pdf",
-      "tnc_summary": "Visa Exclusive · 15% off on CASETiFY, with UOB Visa Card. · Promo code: 15VISA",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "582774ec43",
-      "bank": "uob",
-      "title": "The Shilla Duty Free",
-      "link": "https://www.uob.com.my/personal/promotions/the-shilla-duty-free.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-shilla-duty-free/main-360x240.gif",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/the-shilla-duty-free.page",
-      "tnc_summary": "Get up to SGD40 off with a minimum spend at Shilla Duty Free (promotions vary by participating store and are subject to individual terms and conditions)",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
     },
     {
       "id": "384b2f06c7",
@@ -3072,22 +3072,22 @@
       "end_date": ""
     },
     {
-      "id": "616aed8dff",
+      "id": "7a48975380",
       "bank": "uob",
-      "title": "Giffy & Co",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/giffy-co/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/giffy-co/360x240.gif",
+      "title": "The Shilla Duty Free",
+      "link": "https://www.uob.com.my/personal/promotions/the-shilla-duty-free.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-shilla-duty-free/main-360x240.gif",
       "category": "Shopping",
       "subcategory": "In Store",
-      "period": "1 February 2026 to 31 December 2026",
+      "period": "1 January 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/giffy-co/tnc.pdf",
-      "tnc_summary": "RM15 off with a minimum spend of RM138 (Valid for both online and in-store purchases) · Promo code : GIFFYUOB",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/the-shilla-duty-free.page",
+      "tnc_summary": "Get up to SGD40 off with a minimum spend at Shilla Duty Free (promotions vary by participating store and are subject to individual terms and conditions)",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
     {
-      "id": "b314ad2f33",
+      "id": "130b2ee185",
       "bank": "uob",
       "title": "Nano Singapore",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/nano-singapore/nano-singapore-tnc.pdf",
@@ -3098,21 +3098,6 @@
       "first_seen": "2026-10-11",
       "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/nano-singapore/nano-singapore-tnc.pdf",
       "tnc_summary": "Enjoy RM30 off total bill. · Promo code: NANOSGXUOB",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "fc383a39cf",
-      "bank": "uob",
-      "title": "Lorenzo",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lorenzo/lorenzo-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lorenzo/lorenzo-360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "1 March 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lorenzo/lorenzo-tnc.pdf",
-      "tnc_summary": "5% off sale items",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -3132,7 +3117,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "cedc333701",
+      "id": "12cd4a443b",
+      "bank": "uob",
+      "title": "Lorenzo",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lorenzo/lorenzo-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lorenzo/lorenzo-360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 March 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lorenzo/lorenzo-tnc.pdf",
+      "tnc_summary": "5% off sale items",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "2e6dd3361a",
       "bank": "uob",
       "title": "American Tourister",
       "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/american-tourister/american-tourister-tnc.pdf",
@@ -3147,7 +3147,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "61bda89f3b",
+      "id": "8780c7ee95",
       "bank": "uob",
       "title": "Samsonite",
       "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/samsonite/samsonite-tnc.pdf",
@@ -3162,7 +3162,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "e911d81c75",
+      "id": "ccf5c6c086",
       "bank": "uob",
       "title": "PUMA",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/puma/puma-tnc.pdf",
@@ -3177,7 +3177,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "bf7c71ce72",
+      "id": "9df7e6d966",
       "bank": "uob",
       "title": "Mitsui Shopping Park LaLaport",
       "link": "https://uob.com.my/personal/promotions/mitsui-lalaport.page",
@@ -3192,7 +3192,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "5ba576a5e2",
+      "id": "4eeb6b224e",
       "bank": "uob",
       "title": "TOMEI",
       "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/tomei-2025/tomei-tnc.pdf",
@@ -3207,7 +3207,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "275420f4c9",
+      "id": "fefe37cb0d",
       "bank": "uob",
       "title": "Zalora",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/zalora-2026/zalora-tnc.pdf",
@@ -3222,7 +3222,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "6867724bee",
+      "id": "232c5625f8",
+      "bank": "uob",
+      "title": "Disney Cruise Line",
+      "link": "https://www.uob.com.my/personal/promotions/disney-cruise-line.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/disney-cruise-line/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "Now to 19 January 2027",
+      "first_seen": "2026-11-02",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/disney-cruise-line.page",
+      "tnc_summary": "Get additional USD100 Onboard Credits with no min. spend · Promotion Period: Now to 19 January 2027 Sailing Period: Now to 16 December 2027 Limited to first 200 redemptions per month. · Terms and conditions apply.",
+      "summary_source": "bank",
+      "end_date": "2027-01-19"
+    },
+    {
+      "id": "f2605313ce",
       "bank": "uob",
       "title": "LEGOLAND Theme Park",
       "link": "https://www.uob.com.my/personal/promotions/legoland-theme-park.page",
@@ -3237,7 +3252,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "3e850ccdce",
+      "id": "ff3171b4dd",
+      "bank": "uob",
+      "title": "Amverton Cove Golf & Island Resort",
+      "link": "https://www.uob.com.my/personal/promotions/amverton-cove-golf2.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/amverton-cove-golf2/animated.gif",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "1 November 2026 to 30 June 2027",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/amverton-cove-golf2.page",
+      "tnc_summary": "10% off all room type and packages",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "45429a04d7",
       "bank": "uob",
       "title": "Amverton Heritage Resort",
       "link": "https://www.uob.com.my/personal/promotions/amverton-heritage-resort.page",
@@ -3252,7 +3282,7 @@
       "end_date": "2027-06-30"
     },
     {
-      "id": "0e3f25d781",
+      "id": "17b9537803",
       "bank": "uob",
       "title": "Riverine Splash , Amverton Cove Golf & Island Resort",
       "link": "https://www.uob.com.my/personal/promotions/riverine-splash.page",
@@ -3267,7 +3297,52 @@
       "end_date": "2027-06-30"
     },
     {
-      "id": "763dba7120",
+      "id": "4f276e0995",
+      "bank": "uob",
+      "title": "Amverton Cove Golf & Island Resort",
+      "link": "https://www.uob.com.my/personal/promotions/amverton-cove-golf.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/amverton-cove-golf/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "1 November 2026 to 30 June 2027",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/amverton-cove-golf.page",
+      "tnc_summary": "10% off all room type and packages",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "780db95b05",
+      "bank": "uob",
+      "title": "Amverton Cove Golf & Island Resort",
+      "link": "https://www.uob.com.my/personal/promotions/amverton-cove-attractions.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/amverton-cove-attractions/360x240.gif",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "1 November 2026 to 30 June 2027",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/amverton-cove-attractions.page",
+      "tnc_summary": "10% off admission ticket",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "7bc2350df3",
+      "bank": "uob",
+      "title": "Bukit Kemuning Golf & Country Resort",
+      "link": "https://www.uob.com.my/personal/promotions/bukit-kemuning-golf-golfing.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/bukit-kemuning-golf-golfing/360x240.gif",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "1 November 2026 to 30 June 2027",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/bukit-kemuning-golf-golfing.page",
+      "tnc_summary": "10% off Golfing",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "42eb1bddd5",
       "bank": "uob",
       "title": "The LUMA Hotel",
       "link": "https://www.uob.com.my/personal/promotions/luma.page",
@@ -3282,7 +3357,7 @@
       "end_date": ""
     },
     {
-      "id": "af53c93292",
+      "id": "30b36c15e9",
       "bank": "uob",
       "title": "Journify by Malaysia Airlines",
       "link": "https://www.uob.com.my/personal/promotions/journify-malaysia-airlines.page",
@@ -3297,52 +3372,7 @@
       "end_date": "2026-11-30"
     },
     {
-      "id": "b298012215",
-      "bank": "uob",
-      "title": "MHholidays",
-      "link": "https://www.uob.com.my/personal/promotions/mh-holidays.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/mh-holidays/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Online",
-      "period": "1 November 2026 to 30 November 2026",
-      "first_seen": "2026-10-12",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/mh-holidays.page",
-      "tnc_summary": "RM110 off with a min. spend of RM2,800 (capped at 50 redemptions) Promo code: MHHUOB110 · RM210 off with a min. spend of RM4,900 (capped at 50 redemptions) Promo code: MHHUOB210 · RM330 off with a min. spend of RM8,000 (capped at 50 redemptions) Promo code: MHHUOB330",
-      "summary_source": "bank",
-      "end_date": "2026-11-30"
-    },
-    {
-      "id": "5b80697902",
-      "bank": "uob",
-      "title": "Disney Cruise Line",
-      "link": "https://www.uob.com.my/personal/promotions/disney-cruise-line.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/disney-cruise-line/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Recreational",
-      "period": "15 Oct till 21 Dec 2026",
-      "first_seen": "2026-11-02",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/disney-cruise-line.page",
-      "tnc_summary": "Get USD100 Onboard Credits with no min. spend · Promotion Period: 15 Oct till 21 Dec 2026 Sailing Period: 1 Nov till 21 Dec 2026 Limited to first 200 redemptions per month. · Terms and conditions apply.",
-      "summary_source": "bank",
-      "end_date": "2026-12-21"
-    },
-    {
-      "id": "276cb9911f",
-      "bank": "uob",
-      "title": "MOCA Bangkok",
-      "link": "https://www.uob.com.my/personal/promotions/moca-bangkok.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/moca-bangkok/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Recreational",
-      "period": "1 October 2026 to 31 March 2027",
-      "first_seen": "2026-11-02",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/moca-bangkok.page",
-      "tnc_summary": "Enjoy 20% discount on admission tickets. · Enjoy 5% discount on purchases at the museum shop and café.",
-      "summary_source": "bank",
-      "end_date": "2027-03-31"
-    },
-    {
-      "id": "0b022efaa1",
+      "id": "6acd6d2eff",
       "bank": "uob",
       "title": "Khao Yai Art Forest",
       "link": "https://www.uob.com.my/personal/promotions/khao-yai-forest.page",
@@ -3357,7 +3387,37 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "4b26a093de",
+      "id": "67b97f051d",
+      "bank": "uob",
+      "title": "MHholidays",
+      "link": "https://www.uob.com.my/personal/promotions/mh-holidays.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/mh-holidays/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Online",
+      "period": "1 November 2026 to 30 November 2026",
+      "first_seen": "2026-10-12",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/mh-holidays.page",
+      "tnc_summary": "RM110 off with a min. spend of RM2,800 (capped at 50 redemptions) Promo code: MHHUOB110 · RM210 off with a min. spend of RM4,900 (capped at 50 redemptions) Promo code: MHHUOB210 · RM330 off with a min. spend of RM8,000 (capped at 50 redemptions) Promo code: MHHUOB330",
+      "summary_source": "bank",
+      "end_date": "2026-11-30"
+    },
+    {
+      "id": "01fe86d476",
+      "bank": "uob",
+      "title": "MOCA Bangkok",
+      "link": "https://www.uob.com.my/personal/promotions/moca-bangkok.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/moca-bangkok/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "1 October 2026 to 31 March 2027",
+      "first_seen": "2026-11-02",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/moca-bangkok.page",
+      "tnc_summary": "Enjoy 20% discount on admission tickets. · Enjoy 5% discount on purchases at the museum shop and café.",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "d9dec4d6bc",
       "bank": "uob",
       "title": "DIB Bangkok",
       "link": "https://www.uob.com.my/personal/promotions/dib-bangkok.page",
@@ -3372,7 +3432,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "075c4a42d0",
+      "id": "2f96c4678c",
       "bank": "uob",
       "title": "MARINA BAY SANDS",
       "link": "https://www.uob.com.my/personal/promotions/marina-bay-sands.page",
@@ -3387,7 +3447,7 @@
       "end_date": "2027-06-30"
     },
     {
-      "id": "8c8ae0adc0",
+      "id": "571a3fc728",
       "bank": "uob",
       "title": "TAGTHAi",
       "link": "https://www.uob.com.my/personal/promotions/tag-thai.page",
@@ -3400,21 +3460,6 @@
       "tnc_summary": "Visa Exclusive · Up to 20% off TAGTHAi PASS & Ticket · Promo Code: TTVISA20 · Valid for redemption via TAGTHAi App. · Terms and Conditions apply.",
       "summary_source": "bank",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "ecfe0b4993",
-      "bank": "uob",
-      "title": "Seoul Sky",
-      "link": "https://www.uob.com.my/personal/promotions/seoul-sky.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/seoul-sky/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Recreational",
-      "period": "Now to 31 December 2027",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/seoul-sky.page",
-      "tnc_summary": "Mastercard Exclusive · 10% savings on Seoul Sky admission tickets",
-      "summary_source": "bank",
-      "end_date": "2027-12-31"
     },
     {
       "id": "1ff9f65c39",
@@ -3432,7 +3477,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "628932822b",
+      "id": "899804f02c",
+      "bank": "uob",
+      "title": "Seoul Sky",
+      "link": "https://www.uob.com.my/personal/promotions/seoul-sky.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/seoul-sky/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "Now to 31 December 2027",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/seoul-sky.page",
+      "tnc_summary": "Mastercard Exclusive · 10% savings on Seoul Sky admission tickets",
+      "summary_source": "bank",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "d90d1d0f8e",
       "bank": "uob",
       "title": "Lotte Car Rental",
       "link": "https://www.uob.com.my/personal/promotions/lotte-rental.page",
@@ -3447,7 +3507,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "f281015ae4",
+      "id": "a343336714",
       "bank": "uob",
       "title": "WiFi Dosirak & eSIM",
       "link": "https://www.uob.com.my/personal/promotions/wifi-dosirak.page",
@@ -3462,7 +3522,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "0c299e2c78",
+      "id": "1f7e3f83b1",
       "bank": "uob",
       "title": "Museum of Ice Cream Singapore",
       "link": "https://www.uob.com.my/personal/promotions/museum-ice-cream.page",
@@ -3477,7 +3537,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "80f58956e5",
+      "id": "49fdf3360f",
       "bank": "uob",
       "title": "Albatross Speedboat Adventures",
       "link": "https://www.uob.com.my/personal/promotions/albatross-speedboat.page",
@@ -3507,7 +3567,7 @@
       "end_date": "2027-02-28"
     },
     {
-      "id": "9aa91547cc",
+      "id": "355de38593",
       "bank": "uob",
       "title": "Royal Albatross",
       "link": "https://www.uob.com.my/personal/promotions/royal-albatross.page",
@@ -3522,7 +3582,7 @@
       "end_date": "2027-08-31"
     },
     {
-      "id": "a11fbbd520",
+      "id": "b56d856ce3",
       "bank": "uob",
       "title": "Pelago by Singapore Airlines",
       "link": "https://www.uob.com.my/personal/promotions/pelago.page",
@@ -3537,7 +3597,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "aedcdf99ee",
+      "id": "480f3756d4",
+      "bank": "uob",
+      "title": "Visa Exclusive: Spa Cenvaree",
+      "link": "https://www.uob.com.my/personal/promotions/spa-cenvaree.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/spa-cenvaree/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Services",
+      "period": "Now to 31 March 2027",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/spa-cenvaree.page",
+      "tnc_summary": "Visa Exclusive 25% off on all treatments",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "d0e102ded8",
       "bank": "uob",
       "title": "Yu Onsen and Spa",
       "link": "https://www.uob.com.my/personal/promotions/yu-onsen.page",
@@ -3567,21 +3642,6 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "33a2d64a28",
-      "bank": "uob",
-      "title": "Visa Exclusive: Spa Cenvaree",
-      "link": "https://www.uob.com.my/personal/promotions/spa-cenvaree.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/spa-cenvaree/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Services",
-      "period": "Now to 31 March 2027",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/spa-cenvaree.page",
-      "tnc_summary": "Visa Exclusive 25% off on all treatments",
-      "summary_source": "bank",
-      "end_date": "2027-03-31"
-    },
-    {
       "id": "cab7ae8354",
       "bank": "uob",
       "title": "Chiva-Som",
@@ -3597,7 +3657,7 @@
       "end_date": "2026-12-20"
     },
     {
-      "id": "c1fbe5b85b",
+      "id": "231939b744",
       "bank": "uob",
       "title": "Visa Exclusive: Hyatt Place Bangkok",
       "link": "https://www.uob.com.my/personal/promotions/visa-hyatt-place.page",
@@ -3612,7 +3672,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "1983222d4d",
+      "id": "227664c6cd",
       "bank": "uob",
       "title": "The Hoverland",
       "link": "https://www.uob.com.my/personal/promotions/the-hoverland.page",
@@ -3627,7 +3687,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "edd960c913",
+      "id": "79ec2e5408",
       "bank": "uob",
       "title": "1001 Nights Hotel, Trademark Collection by Wyndham",
       "link": "https://www.uob.com.my/personal/promotions/1001-nights-hotel.page",
@@ -3642,22 +3702,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "b7eb185e5e",
-      "bank": "uob",
-      "title": "Wyndham Ion Majestic Genting Highlands",
-      "link": "https://www.uob.com.my/personal/promotions/wyndham-ion-majestic-genting-highlands.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/wyndham-ion-majestic-genting-highlands/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel, Airline",
-      "period": "1 August 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/wyndham-ion-majestic-genting-highlands.page",
-      "tnc_summary": "20% off Best Available Rates · 5 complimentary studio rooms with a minimum spend of RM100,000 on banquets · Promo code: UOB26",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "4a839f0621",
+      "id": "8345ea5e3c",
       "bank": "uob",
       "title": "Kids Play Pool, Wyndham Ion Majestic Genting Highlands",
       "link": "https://www.uob.com.my/personal/promotions/kids-play-pool-wyndham.page",
@@ -3672,7 +3717,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "1bf43d6a48",
+      "id": "37b7e5f0e9",
+      "bank": "uob",
+      "title": "Wyndham Ion Majestic Genting Highlands",
+      "link": "https://www.uob.com.my/personal/promotions/wyndham-ion-majestic-genting-highlands.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/wyndham-ion-majestic-genting-highlands/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel, Airline",
+      "period": "1 August 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/wyndham-ion-majestic-genting-highlands.page",
+      "tnc_summary": "20% off Best Available Rates · 5 complimentary studio rooms with a minimum spend of RM100,000 on banquets · Promo code: UOB26",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "98dc8ec547",
       "bank": "uob",
       "title": "Monkeys Canopy",
       "link": "https://www.uob.com.my/personal/promotions/monkeys-canopy.page",
@@ -3687,7 +3747,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "4d67a1a321",
+      "id": "f8acbca60e",
       "bank": "uob",
       "title": "Japan airlines",
       "link": "https://www.uob.com.my/personal/promotions/japan-airlines.page",
@@ -3702,7 +3762,7 @@
       "end_date": ""
     },
     {
-      "id": "8f39b76d96",
+      "id": "0ea35ac3a4",
       "bank": "uob",
       "title": "Apple Vacations",
       "link": "https://www.uob.com.my/personal/promotions/apple-vacations.page",
@@ -3717,7 +3777,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "906d9d0732",
+      "id": "8409c2ae93",
       "bank": "uob",
       "title": "Beijing Subway",
       "link": "https://www.uob.com.my/personal/promotions/beijing-subway.page",
@@ -3732,7 +3792,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "157f4598f5",
+      "id": "3271a149b9",
       "bank": "uob",
       "title": "Lotte World",
       "link": "https://www.uob.com.my/personal/promotions/lotte-world-adventure.page",
@@ -3747,7 +3807,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "b198d423d6",
+      "id": "afd2f5cc44",
       "bank": "uob",
       "title": "The Riders Resort",
       "link": "https://www.uob.com.my/personal/promotions/the-riders-resort.page",
@@ -3762,7 +3822,7 @@
       "end_date": "2027-05-14"
     },
     {
-      "id": "b351435925",
+      "id": "6705265ce1",
       "bank": "uob",
       "title": "KKDay",
       "link": "https://www.uob.com.my/personal/promotions/kkday.page",
@@ -3777,7 +3837,22 @@
       "end_date": ""
     },
     {
-      "id": "8334b91741",
+      "id": "ab0704f83f",
+      "bank": "uob",
+      "title": "InterContinental Kuala Lumpur",
+      "link": "https://www.uob.com.my/personal/promotions/intercontinental-kl-room.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/intercontinental-kl-room/360x240.gif",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "1 July 2026 to 31 December 2026",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/intercontinental-kl-room.page",
+      "tnc_summary": "Room offer · 10% off Best Available Rates · Promo code: UOB10 · Stay 3 Nights, enjoy 50% off on third night. – UOB Premium cards. (UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady’s Solitaire Cards) · Promo code: UOBS3",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "cb255a09d7",
       "bank": "uob",
       "title": "EVA Air",
       "link": "https://www.uob.com.my/personal/promotions/eva-air.page",
@@ -3792,7 +3867,7 @@
       "end_date": ""
     },
     {
-      "id": "2864fd0153",
+      "id": "7d07a37213",
       "bank": "uob",
       "title": "Just Pets",
       "link": "https://www.uob.com.my/personal/promotions/just-pets.page",
@@ -3822,21 +3897,6 @@
       "end_date": "2026-10-31"
     },
     {
-      "id": "9595922d58",
-      "bank": "uob",
-      "title": "Zen by Stellar",
-      "link": "https://uob.com.my/personal/promotions/zen-by-stellar.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/zen-by-stellar/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Recreational",
-      "period": "1 July 2026 – 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://uob.com.my/personal/promotions/zen-by-stellar.page",
-      "tnc_summary": "20% discount for all bookings based on actual rates",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
       "id": "8a01e7711c",
       "bank": "uob",
       "title": "Copthorne",
@@ -3852,7 +3912,22 @@
       "end_date": ""
     },
     {
-      "id": "ecc165a43d",
+      "id": "37fa16a7b3",
+      "bank": "uob",
+      "title": "Zen by Stellar",
+      "link": "https://uob.com.my/personal/promotions/zen-by-stellar.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/zen-by-stellar/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "1 July 2026 – 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://uob.com.my/personal/promotions/zen-by-stellar.page",
+      "tnc_summary": "20% discount for all bookings based on actual rates",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "4ff9d821e3",
       "bank": "uob",
       "title": "Stellar Golden Hill",
       "link": "https://www.uob.com.my/personal/promotions/stellar-golden-hill.page",
@@ -3867,7 +3942,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "90f5d695a2",
+      "id": "520be05449",
       "bank": "uob",
       "title": "GL Play",
       "link": "https://www.uob.com.my/personal/promotions/gl-play.page",
@@ -3882,7 +3957,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "44219108af",
+      "id": "6529c5eb8d",
       "bank": "uob",
       "title": "Super Golf Farm",
       "link": "https://www.uob.com.my/personal/promotions/sgf.page",
@@ -3897,7 +3972,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "4f98b2ee32",
+      "id": "6c28e777c0",
       "bank": "uob",
       "title": "Superfruits Farm",
       "link": "https://www.uob.com.my/personal/promotions/ssf.page",
@@ -3908,21 +3983,6 @@
       "first_seen": "2026-10-11",
       "tnc_link": "https://www.uob.com.my/personal/promotions/ssf.page",
       "tnc_summary": "RM20 F&B Voucher (Weekdays Only) with the purchase of an admission ticket · 10% off admission · 20% off ATV add-on for glamping campers",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "fc04f8da49",
-      "bank": "uob",
-      "title": "D'Wharf Hotel & Serviced Residence",
-      "link": "https://uob.com.my/personal/promotions/d-wharf.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/d-wharf/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "5 June 2026 – 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://uob.com.my/personal/promotions/d-wharf.page",
-      "tnc_summary": "Superior Room Rate (Maximum 2-3 persons): * Sunday to Thursday : RM138 (Published Rate: Up to RM588) * Friday & Saturday & Peak Season : RM168 (Published Rate: Up to RM588) *Peak Season is applicable on eve of Public Holidays, Public and School Holidays*",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -3942,7 +4002,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "bac8cf7f13",
+      "id": "69cbf6583b",
+      "bank": "uob",
+      "title": "D'Wharf Hotel & Serviced Residence",
+      "link": "https://uob.com.my/personal/promotions/d-wharf.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/d-wharf/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "5 June 2026 – 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://uob.com.my/personal/promotions/d-wharf.page",
+      "tnc_summary": "Superior Room Rate (Maximum 2-3 persons): * Sunday to Thursday : RM138 (Published Rate: Up to RM588) * Friday & Saturday & Peak Season : RM168 (Published Rate: Up to RM588) *Peak Season is applicable on eve of Public Holidays, Public and School Holidays*",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "93358a5a8d",
       "bank": "uob",
       "title": "Nexus Resort",
       "link": "https://www.uob.com.my/personal/promotions/nexus-resorts.page",
@@ -3957,7 +4032,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "4ca047f44a",
+      "id": "53c8b006ec",
+      "bank": "uob",
+      "title": "Shangri-La Golden Sands, Penang",
+      "link": "https://www.uob.com.my/personal/promotions/shangri-la-golden-sands-penang.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/shangri-la-golden-sands-penang/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "15 April 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/shangri-la-golden-sands-penang.page",
+      "tnc_summary": "15% off Best Available Rates (Promo code: UOB15) · 15% off food bill (Sunset Lounge, Sigi's Bar & Grill on the Beach, Garden Café)",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "da99339a90",
       "bank": "uob",
       "title": "Traders Hotels by Shangri-La",
       "link": "https://www.uob.com.my/personal/promotions/traders-hotel.page",
@@ -3972,17 +4062,17 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "543b0e7965",
+      "id": "0248bf45a8",
       "bank": "uob",
-      "title": "Shangri-La Golden Sands, Penang",
-      "link": "https://www.uob.com.my/personal/promotions/shangri-la-golden-sands-penang.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/shangri-la-golden-sands-penang/360x240.jpg",
+      "title": "Shangri-La Rasa Sayang, Penang",
+      "link": "https://www.uob.com.my/personal/promotions/shangri-la-rasa-sayang.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/shangri-la-rasa-sayang/360x240.jpg",
       "category": "Travel",
       "subcategory": "Hotel",
       "period": "15 April 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/shangri-la-golden-sands-penang.page",
-      "tnc_summary": "15% off Best Available Rates (Promo code: UOB15) · 15% off food bill (Sunset Lounge, Sigi's Bar & Grill on the Beach, Garden Café)",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/shangri-la-rasa-sayang.page",
+      "tnc_summary": "15% off Best Available Rates (Promo code: UOB15) · 15% off food bill (Pinang Restaurant and Bar, Spice Market Café, Lobby Lounge, Rasa Deli) · 15% off spa Treatments",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -4002,22 +4092,7 @@
       "end_date": "2026-12-22"
     },
     {
-      "id": "e8335c51c2",
-      "bank": "uob",
-      "title": "Shangri-La Rasa Sayang, Penang",
-      "link": "https://www.uob.com.my/personal/promotions/shangri-la-rasa-sayang.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/shangri-la-rasa-sayang/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "15 April 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/shangri-la-rasa-sayang.page",
-      "tnc_summary": "15% off Best Available Rates (Promo code: UOB15) · 15% off food bill (Pinang Restaurant and Bar, Spice Market Café, Lobby Lounge, Rasa Deli) · 15% off spa Treatments",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "78ded21419",
+      "id": "39c0eed07f",
       "bank": "uob",
       "title": "Wyndham Hotels and Resorts",
       "link": "https://www.uob.com.my/personal/promotions/wyndham.page",
@@ -4032,7 +4107,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "b3414264ff",
+      "id": "414ac97b95",
       "bank": "uob",
       "title": "Trip.com",
       "link": "https://www.uob.com.my/personal/promotions/trip-com.page",
@@ -4047,7 +4122,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "73ceb977f6",
+      "id": "7198de2994",
       "bank": "uob",
       "title": "Qatar Airways",
       "link": "https://www.uob.com.my/personal/promotions/qatar-airways.page",
@@ -4062,7 +4137,7 @@
       "end_date": ""
     },
     {
-      "id": "b0510adcea",
+      "id": "7afb55b5d3",
       "bank": "uob",
       "title": "Legoland Hotel",
       "link": "https://www.uob.com.my/personal/promotions/legoland-hotel.page",
@@ -4077,7 +4152,7 @@
       "end_date": "2026-11-30"
     },
     {
-      "id": "38ca7d3285",
+      "id": "e1d7656e90",
       "bank": "uob",
       "title": "Preferred Hotels & Resorts",
       "link": "https://www.uob.com.my/personal/promotions/master-exclusive-hotels.page",
@@ -4092,7 +4167,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "c98f58870f",
+      "id": "acc4cfef6f",
       "bank": "uob",
       "title": "CHINA AIRLINES",
       "link": "https://www.uob.com.my/personal/promotions/china-airline.page",
@@ -4107,7 +4182,7 @@
       "end_date": "2026-11-30"
     },
     {
-      "id": "d25f67c5a6",
+      "id": "1da414d85e",
       "bank": "uob",
       "title": "Farm in the City",
       "link": "https://www.uob.com.my/personal/promotions/farm-in-the-city.page",
@@ -4122,22 +4197,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "df0f25bf14",
-      "bank": "uob",
-      "title": "Raia Hotel",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/raia-hotel/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/raia-hotel/360x240.gif",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/raia-hotel/tnc.pdf",
-      "tnc_summary": "Visa Exclusive · Room 5% off on room · Dining 15% off with a minimum spend of RM20 · Promo code: RAIAVISA26",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "64b8cdce58",
+      "id": "51c3ada4e4",
       "bank": "uob",
       "title": "Evolt Karting",
       "link": "https://www.uob.com.my/personal/promotions/evolve-karting.page",
@@ -4152,37 +4212,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "980a488ecd",
-      "bank": "uob",
-      "title": "JEN, Penang Georgetown",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/jen-penang-georgetown/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/jen-penang-georgetown/360x240.gif",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "1 February 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/jen-penang-georgetown/tnc.pdf",
-      "tnc_summary": "Mastercard Exclusive Enjoy a complimentary one night stay when you stay for 3 consecutive nights. · Promo code: MCSTAY26",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "51f70d6b8b",
+      "id": "c1684bc8ed",
       "bank": "uob",
       "title": "Beacon Resort",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/beacon-resort-day-trip/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/beacon-resort-day-trip/main-360x240.gif",
+      "link": "https://www.uob.com.my/personal/promotions/beacon-resort.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/beacon-resort-safari/main-360x240.gif",
       "category": "Travel",
       "subcategory": "Recreational",
       "period": "10 April 2026 to 30 November 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/beacon-resort-day-trip/tnc.pdf",
-      "tnc_summary": "10% off on selected Day Trip packages: · Standard Day Trip Package Adult price (NP: RM110+) Child price (5-12 yrs old): (NP: RM77+) · Adult price (NP: RM110+) · Child price (5-12 yrs old): (NP: RM77+) · Day Trip + Hydrogen Spa Package (NP: RM170+)",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/beacon-resort.page",
+      "tnc_summary": "10% off 2D1N Safari Tent Stay Package",
       "summary_source": "bank",
       "end_date": "2026-11-30"
     },
     {
-      "id": "b8a35e5ee4",
+      "id": "b704753d58",
       "bank": "uob",
       "title": "Berjaya Hospitality Group",
       "link": "https://www.uob.com.my/personal/promotions/travel-deals.page",
@@ -4190,14 +4235,14 @@
       "category": "Travel",
       "subcategory": "Hotel",
       "period": "",
-      "first_seen": "2026-10-11",
+      "first_seen": "2026-11-29",
       "tnc_link": "",
       "tnc_summary": "Offer 1 : Other properties Room Category - 20% off Best Flexible Rate Suite Category - 30% off Best Flexible Rate · Offer 2 : The Taaras Beach & Spa Resort All Room category: Up to 30% off Best Flexible Rate Promotion period: March - October 2026 · All Room category: 60% off Best Flexible Rate Promotion period: Jan-Feb 2026 and Nov-Dec 2026",
       "summary_source": "bank",
       "end_date": ""
     },
     {
-      "id": "1c7a969e60",
+      "id": "8b82e71ca7",
       "bank": "uob",
       "title": "KLOOK",
       "link": "https://www.uob.com.my/personal/promotions/klook-promo.page",
@@ -4212,22 +4257,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "ebbe32e993",
-      "bank": "uob",
-      "title": "Hotels.com",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/hotels/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/hotels/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/hotels/tnc.pdf",
-      "tnc_summary": "UOB Visa Exclusive · 7% off room stays · Promo code: VISA7 · Booking period: Now to 31 December 2026 · Stay period: Now to 30 June 2027",
-      "summary_source": "bank",
-      "end_date": ""
-    },
-    {
-      "id": "c59388a8f7",
+      "id": "a7d90c7cea",
       "bank": "uob",
       "title": "Tripfez Travel & Tours",
       "link": "https://www.uob.com.my/personal/promotions/tripfez.page",
@@ -4242,82 +4272,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "db6b6727c4",
-      "bank": "uob",
-      "title": "Angsana Teluk Bahang",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/angsana-group-teluk-bahang-penang/angsana-group-teluk-bahang-penang-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/angsana-group-teluk-bahang-penang/angsana-group-teluk-bahang-penang-360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "15 February 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/angsana-group-teluk-bahang-penang/angsana-group-teluk-bahang-penang-tnc.pdf",
-      "tnc_summary": "20% off room , dining and spa treatments · 15% off selected signature merchandise",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "9d2b17ebde",
-      "bank": "uob",
-      "title": "Cyberview Resort & Spa",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/cyberview-resort-spa/cyberview-resort-spa-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/cyberview-resort-spa/cyberview-resort-spa-360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "15 February 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/cyberview-resort-spa/cyberview-resort-spa-tnc.pdf",
-      "tnc_summary": "20% off Best Available Rates (Promo Code: CVRUOB ) · RM30 off total dining bill with a minimum spend of RM300 at Verandah and Bistro Cascata · 15% off a la carte menu at Xing Zhu Chinese Restaurant · 10% off all spa treatments",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "df6e106195",
-      "bank": "uob",
-      "title": "Grand Lexis Port Dickson",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-lexis-port-dickson/grand-lexis-port-dickson-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-lexis-port-dickson/grand-lexis-port-dickson-360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "15 February 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-lexis-port-dickson/grand-lexis-port-dickson-tnc.pdf",
-      "tnc_summary": "UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards · 15% off Best Available Rates (Promo code: UOB15 ) · 20% off a la carte food and beverages · 20% off a la carte spa treatment · All other UOB Credit and Debit Cards · 10% off Best Available Rates (Promo code: UOB10 ) · 15% off a la carte food and beverages · 15% off a la carte spa treatment",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "6055bffe30",
-      "bank": "uob",
-      "title": "Lexis Port Dickson",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/lexis-port-dickson/lexis-port-dickson-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/lexis-port-dickson/lexis-port-dickson-360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "15 February 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/lexis-port-dickson/lexis-port-dickson-tnc.pdf",
-      "tnc_summary": "UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards · 15% off Best Available Rates (Promo code: UOB15 ) · 20% off a la carte food and beverages · 20% off a la carte spa treatment · All other UOB Credit and Debit Cards · 10% off Best Available Rates (Promo code: UOB10 ) · 15% off a la carte food and beverages · 15% off a la carte spa treatment",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "251b053e0d",
-      "bank": "uob",
-      "title": "Lexis Suites Penang",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lexis-suites-penang/lexis-suites-penang-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lexis-suites-penang/lexis-suites-penang-360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "15 February 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lexis-suites-penang/lexis-suites-penang-tnc.pdf",
-      "tnc_summary": "UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards · 15% off Best Available Rates (Promo code: UOB15 ) · 20% off a la carte food and beverages · 20% off a la carte spa treatment · All other UOB Credit and Debit Cards · 10% off Best Available Rates (Promo code: UOB10 ) · 15% off a la carte food and beverages · 15% off a la carte spa treatment",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "35a3976a69",
+      "id": "efe67e654e",
       "bank": "uob",
       "title": "IDEAS",
       "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/ideas-kl/ideas-kl-tnc.pdf",
@@ -4332,67 +4287,82 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "39cbc8d57e",
+      "id": "a68032c6f9",
       "bank": "uob",
-      "title": "KL Bird Park",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/kl-bird-park/kl-bird-park-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/kl-bird-park/kl-bird-park-360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Recreational",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/kl-bird-park/kl-bird-park-tnc.pdf",
-      "tnc_summary": "20% off Adult Mykad entrance ticket",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "9973fd1350",
-      "bank": "uob",
-      "title": "Raia Hotel Groups",
-      "link": "https://www.uob.com.my/personal/promotions/travel-deals.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/raia-hotel-group/raia-hotel-group-360x240.jpg",
+      "title": "Angsana Teluk Bahang",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/angsana-group-teluk-bahang-penang/angsana-group-teluk-bahang-penang-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/angsana-group-teluk-bahang-penang/angsana-group-teluk-bahang-penang-360x240.jpg",
       "category": "Travel",
       "subcategory": "Hotel",
-      "period": "1 January 2026 to 31 December 2026",
+      "period": "15 February 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "",
-      "tnc_summary": "F&B Offer · 20% off total dining bill with a minimum spend of RM20 · Room Offer · 5% off Best Available Rate · Promo code: RAIAUOB26",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/angsana-group-teluk-bahang-penang/angsana-group-teluk-bahang-penang-tnc.pdf",
+      "tnc_summary": "20% off room , dining and spa treatments · 15% off selected signature merchandise",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
     {
-      "id": "36ea9de3d3",
+      "id": "b7b42abc7d",
       "bank": "uob",
-      "title": "The Bentong Farm",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/the-bentong-farm/the-bentong-farm-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/the-bentong-farm/the-bentong-farm-360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Recreational",
-      "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/the-bentong-farm/the-bentong-farm-tnc.pdf",
-      "tnc_summary": "RM5 off admission tickets",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "159fed5790",
-      "bank": "uob",
-      "title": "Expedia",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/expedia/expedia-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/expedia/expedia-regional-tb-logo-360x240.jpg",
+      "title": "Cyberview Resort & Spa",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/cyberview-resort-spa/cyberview-resort-spa-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/cyberview-resort-spa/cyberview-resort-spa-360x240.jpg",
       "category": "Travel",
       "subcategory": "Hotel",
-      "period": "",
+      "period": "15 February 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/expedia/expedia-tnc.pdf",
-      "tnc_summary": "7% off hotel booking · Promo code: UOBMY7 · Booking period: 1 January 2026 to 31 December 2026 · Travel period: 1 January 2026 to 30 June 2027",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/cyberview-resort-spa/cyberview-resort-spa-tnc.pdf",
+      "tnc_summary": "20% off Best Available Rates (Promo Code: CVRUOB ) · RM30 off total dining bill with a minimum spend of RM300 at Verandah and Bistro Cascata · 15% off a la carte menu at Xing Zhu Chinese Restaurant · 10% off all spa treatments",
       "summary_source": "bank",
-      "end_date": ""
+      "end_date": "2026-12-31"
     },
     {
-      "id": "8bb71f40f5",
+      "id": "4092e43647",
+      "bank": "uob",
+      "title": "Grand Lexis Port Dickson",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-lexis-port-dickson/grand-lexis-port-dickson-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-lexis-port-dickson/grand-lexis-port-dickson-360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "15 February 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-lexis-port-dickson/grand-lexis-port-dickson-tnc.pdf",
+      "tnc_summary": "UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards · 15% off Best Available Rates (Promo code: UOB15 ) · 20% off a la carte food and beverages · 20% off a la carte spa treatment · All other UOB Credit and Debit Cards · 10% off Best Available Rates (Promo code: UOB10 ) · 15% off a la carte food and beverages · 15% off a la carte spa treatment",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "e9fff44478",
+      "bank": "uob",
+      "title": "Lexis Port Dickson",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/lexis-port-dickson/lexis-port-dickson-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/lexis-port-dickson/lexis-port-dickson-360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "15 February 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/lexis-port-dickson/lexis-port-dickson-tnc.pdf",
+      "tnc_summary": "UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards · 15% off Best Available Rates (Promo code: UOB15 ) · 20% off a la carte food and beverages · 20% off a la carte spa treatment · All other UOB Credit and Debit Cards · 10% off Best Available Rates (Promo code: UOB10 ) · 15% off a la carte food and beverages · 15% off a la carte spa treatment",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "584434fec2",
+      "bank": "uob",
+      "title": "Lexis Suites Penang",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lexis-suites-penang/lexis-suites-penang-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lexis-suites-penang/lexis-suites-penang-360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "15 February 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/lexis-suites-penang/lexis-suites-penang-tnc.pdf",
+      "tnc_summary": "UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards · 15% off Best Available Rates (Promo code: UOB15 ) · 20% off a la carte food and beverages · 20% off a la carte spa treatment · All other UOB Credit and Debit Cards · 10% off Best Available Rates (Promo code: UOB10 ) · 15% off a la carte food and beverages · 15% off a la carte spa treatment",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "dcb23dd415",
       "bank": "uob",
       "title": "M World Hotel",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/m-world-hotel/m-world-hotel-tnc.pdf",
@@ -4407,52 +4377,67 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "c59518773b",
+      "id": "01e69a3943",
       "bank": "uob",
-      "title": "Grand Millennium",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-millennium/grand-millennium-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-millennium/grand-millennium-360x240.jpg",
+      "title": "Expedia",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/expedia/expedia-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/expedia/expedia-regional-tb-logo-360x240.jpg",
       "category": "Travel",
       "subcategory": "Hotel",
       "period": "",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-millennium/grand-millennium-tnc.pdf",
-      "tnc_summary": "UOB Mastercard Exclusive · Complimentary one-night stay · Booking and staying period: Now to 31 December 2026",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/expedia/expedia-tnc.pdf",
+      "tnc_summary": "7% off hotel booking · Promo code: UOBMY7 · Booking period: 1 January 2026 to 31 December 2026 · Travel period: 1 January 2026 to 30 June 2027",
       "summary_source": "bank",
       "end_date": ""
     },
     {
-      "id": "e5e5396d0d",
+      "id": "47c22c5aa9",
       "bank": "uob",
-      "title": "Oxalis Adventure",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/oxalis-adventure/oxalis-adventure-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/oxalis-adventure/logo-360x240.jpg",
+      "title": "KL Bird Park",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/kl-bird-park/kl-bird-park-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/kl-bird-park/kl-bird-park-360x240.jpg",
       "category": "Travel",
       "subcategory": "Recreational",
-      "period": "Now to 31 December 2026",
+      "period": "1 January 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/oxalis-adventure/oxalis-adventure-tnc.pdf",
-      "tnc_summary": "10% off Vietnam Cave tours · Promo code: UOB2026",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/kl-bird-park/kl-bird-park-tnc.pdf",
+      "tnc_summary": "20% off Adult Mykad entrance ticket",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
     {
-      "id": "ed39476e09",
+      "id": "3864212731",
       "bank": "uob",
-      "title": "Travelodge Hotels Asia",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/travelodge-hotels/travelodge-hotels-tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/travelodge-hotels/logo-360x240.jpg",
+      "title": "Raia Hotel Groups",
+      "link": "https://www.uob.com.my/personal/promotions/travel-deals.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/raia-hotel-group/raia-hotel-group-360x240.jpg",
       "category": "Travel",
       "subcategory": "Hotel",
-      "period": "",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/travelodge-hotels/travelodge-hotels-tnc.pdf",
-      "tnc_summary": "UOB Mastercard Exclusive · Complimentary one-night stay and up to 5% additional cashback for Travelodge Members · Booking period: Now to 31 December 2026 · Stay period: Now to 31 January 2027",
+      "period": "1 January 2026 to 31 December 2026",
+      "first_seen": "2026-11-29",
+      "tnc_link": "",
+      "tnc_summary": "F&B Offer · 20% off total dining bill with a minimum spend of RM20 · Room Offer · 5% off Best Available Rate · Promo code: RAIAUOB26",
       "summary_source": "bank",
-      "end_date": ""
+      "end_date": "2026-12-31"
     },
     {
-      "id": "5966ddf448",
+      "id": "60e37297f0",
+      "bank": "uob",
+      "title": "The Bentong Farm",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/the-bentong-farm/the-bentong-farm-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/the-bentong-farm/the-bentong-farm-360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "1 January 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/the-bentong-farm/the-bentong-farm-tnc.pdf",
+      "tnc_summary": "RM5 off admission tickets",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "6065631f29",
       "bank": "uob",
       "title": "Temple Tree",
       "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/temple-tree-resort-langkawi/temple-tree-resort-langkawi-tnc.pdf",
@@ -4467,7 +4452,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "abf0946c9e",
+      "id": "b3ba05f902",
       "bank": "uob",
       "title": "The Langham Hotels and Resorts",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/the-langham/the-langham-tnc.pdf",
@@ -4482,7 +4467,52 @@
       "end_date": "2027-12-31"
     },
     {
-      "id": "5ea116e473",
+      "id": "476486f753",
+      "bank": "uob",
+      "title": "Grand Millennium",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-millennium/grand-millennium-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-millennium/grand-millennium-360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/grand-millennium/grand-millennium-tnc.pdf",
+      "tnc_summary": "UOB Mastercard Exclusive · Complimentary one-night stay · Booking and staying period: Now to 31 December 2026",
+      "summary_source": "bank",
+      "end_date": ""
+    },
+    {
+      "id": "a5f8eca46a",
+      "bank": "uob",
+      "title": "Oxalis Adventure",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/oxalis-adventure/oxalis-adventure-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/oxalis-adventure/logo-360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "Now to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/oxalis-adventure/oxalis-adventure-tnc.pdf",
+      "tnc_summary": "10% off Vietnam Cave tours · Promo code: UOB2026",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "682d7c3231",
+      "bank": "uob",
+      "title": "Travelodge Hotels Asia",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/travelodge-hotels/travelodge-hotels-tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/travelodge-hotels/logo-360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/images/promotions/merchandise/travelodge-hotels/travelodge-hotels-tnc.pdf",
+      "tnc_summary": "UOB Mastercard Exclusive · Complimentary one-night stay and up to 5% additional cashback for Travelodge Members · Booking period: Now to 31 December 2026 · Stay period: Now to 31 January 2027",
+      "summary_source": "bank",
+      "end_date": ""
+    },
+    {
+      "id": "e49c42bc43",
       "bank": "uob",
       "title": "Bamboo Hospitality",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/bamboo-hospitality/bamboo-hospitality-tnc.pdf",
@@ -4497,7 +4527,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "37562a1397",
+      "id": "9a976de2b0",
       "bank": "uob",
       "title": "Raia Hotel Bayan Lepas Penang",
       "link": "https://www.uob.com.my/personal/promotions/travel-deals.page",
@@ -4505,14 +4535,14 @@
       "category": "Travel",
       "subcategory": "Hotel",
       "period": "1 January 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
+      "first_seen": "2026-11-29",
       "tnc_link": "",
       "tnc_summary": "Pool Offer · 5% off poolside functions with a minimum spend of RM2,000 · Room Offer · 5% off Best Available Rates · Promo code: RAIAUOB26",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
     {
-      "id": "413dc82424",
+      "id": "33b496944f",
       "bank": "uob",
       "title": "Danai Medi-Wellness",
       "link": "https://www.uob.com.my/personal/promotions/danai-medi.page",
@@ -4527,22 +4557,7 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "7fdb0de552",
-      "bank": "uob",
-      "title": "Zazen Health Solutions",
-      "link": "https://www.uob.com.my/personal/promotions/zazen-health-solutions.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/zazen-health-solutions/360x240.jpg",
-      "category": "Lifestyle",
-      "subcategory": "Wellness",
-      "period": "30 September 2026 to 28 February 2027",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/zazen-health-solutions.page",
-      "tnc_summary": "I-Wear Standard - 15% off · Zazen Scalar Generators - 10% off",
-      "summary_source": "bank",
-      "end_date": "2027-02-28"
-    },
-    {
-      "id": "0732c27a18",
+      "id": "6f46be6626",
       "bank": "uob",
       "title": "Health Land",
       "link": "https://www.uob.com.my/personal/promotions/healthland.page",
@@ -4557,7 +4572,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "e53fa46006",
+      "id": "1550edc14a",
+      "bank": "uob",
+      "title": "Zazen Health Solutions",
+      "link": "https://www.uob.com.my/personal/promotions/zazen-health-solutions.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/zazen-health-solutions/360x240.jpg",
+      "category": "Lifestyle",
+      "subcategory": "Wellness",
+      "period": "30 September 2026 to 28 February 2027",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/zazen-health-solutions.page",
+      "tnc_summary": "I-Wear Standard - 15% off · Zazen Scalar Generators - 10% off",
+      "summary_source": "bank",
+      "end_date": "2027-02-28"
+    },
+    {
+      "id": "7380e15c33",
       "bank": "uob",
       "title": "Tune Clinic -Seoul",
       "link": "https://www.uob.com.my/personal/promotions/tune-clinic.page",
@@ -4572,22 +4602,7 @@
       "end_date": "2027-12-31"
     },
     {
-      "id": "896ecac4ef",
-      "bank": "uob",
-      "title": "Rajadamnern Stadium",
-      "link": "https://www.uob.com.my/personal/promotions/rajadamnern-stadium.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/rajadamnern-stadium/360x240.jpg",
-      "category": "Lifestyle",
-      "subcategory": "Recreational",
-      "period": "Now to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/rajadamnern-stadium.page",
-      "tnc_summary": "Mastercard Exclusive · 10% off entrance tickets",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "ad7b88ea3d",
+      "id": "26ccd9de12",
       "bank": "uob",
       "title": "Bangkok LIFE Longevity & Biohacking Hub",
       "link": "https://www.uob.com.my/personal/promotions/mastercard-bangkok-life.page",
@@ -4602,7 +4617,22 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "482f174ba9",
+      "id": "ca69e665cb",
+      "bank": "uob",
+      "title": "Rajadamnern Stadium",
+      "link": "https://www.uob.com.my/personal/promotions/rajadamnern-stadium.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/rajadamnern-stadium/360x240.jpg",
+      "category": "Lifestyle",
+      "subcategory": "Recreational",
+      "period": "Now to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/rajadamnern-stadium.page",
+      "tnc_summary": "Mastercard Exclusive · 10% off entrance tickets",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "8e34515b6a",
       "bank": "uob",
       "title": "HARNN SPA",
       "link": "https://www.uob.com.my/personal/promotions/harnn-spa.page",
@@ -4617,7 +4647,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "a30e4a74ea",
+      "id": "0076440bb2",
       "bank": "uob",
       "title": "Aglow Hair",
       "link": "https://www.uob.com.my/personal/promotions/aglow-hair.page",
@@ -4632,7 +4662,7 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "101876b75b",
+      "id": "098be951dc",
       "bank": "uob",
       "title": "Oasis Spa",
       "link": "https://www.uob.com.my/personal/promotions/oasis-spa.page",
@@ -4647,7 +4677,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "c96ac2ed65",
+      "id": "6efa373c9b",
       "bank": "uob",
       "title": "Wonderland Upside Down",
       "link": "https://www.uob.com.my/personal/promotions/wonderland-upside-down.page",
@@ -4677,7 +4707,7 @@
       "end_date": ""
     },
     {
-      "id": "69348bdb2f",
+      "id": "8301f9013f",
       "bank": "uob",
       "title": "JE Glow",
       "link": "https://www.uob.com.my/personal/promotions/je-glow.page",
@@ -4692,22 +4722,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "11b45688e1",
-      "bank": "uob",
-      "title": "Asia OneHealthcare",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/cah-medical-centres/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/cah-medical-centres/cah-360x240.jpg",
-      "category": "Lifestyle",
-      "subcategory": "Wellness",
-      "period": "1 Jan 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/cah-medical-centres/tnc.pdf",
-      "tnc_summary": "Up to 30% off health screening packages",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "a60bca60e2",
+      "id": "79f14fa52e",
       "bank": "uob",
       "title": "OpenBay",
       "link": "https://www.uob.com.my/personal/promotions/open-bay.page",
@@ -4722,7 +4737,7 @@
       "end_date": "2026-12-14"
     },
     {
-      "id": "7689cd367a",
+      "id": "ede9f0ff01",
       "bank": "uob",
       "title": "Beacon Hospital",
       "link": "https://www.uob.com.my/personal/promotions/beacon-hospital.page",
@@ -4737,7 +4752,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "3877c3ebb8",
+      "id": "05e22aa954",
       "bank": "uob",
       "title": "Health Lane Family Pharmacy",
       "link": "https://www.uob.com.my/personal/promotions/health-lane.page",
@@ -4752,7 +4767,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "7e038a3929",
+      "id": "3dce8c0558",
       "bank": "uob",
       "title": "Musee",
       "link": "https://www.uob.com.my/personal/promotions/musee-platinum-tokyo.page",
@@ -4767,7 +4782,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "47c319c28f",
+      "id": "6cd5aa24a9",
       "bank": "uob",
       "title": "Murad Skincare Malaysia",
       "link": "https://www.uob.com.my/personal/promotions/murad.page",
@@ -4782,7 +4797,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "70c31585f1",
+      "id": "76fcbe96b2",
       "bank": "uob",
       "title": "Peak Fitness",
       "link": "https://www.uob.com.my/personal/promotions/peak-fitness.page",
@@ -4797,22 +4812,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "461dee5836",
-      "bank": "uob",
-      "title": "Prince Court Medical Centre",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/prince-court-medical-centre/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/prince-court-medical-centre/main-360x240.gif",
-      "category": "Lifestyle",
-      "subcategory": "Wellness",
-      "period": "Now to 11 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/prince-court-medical-centre/tnc.pdf",
-      "tnc_summary": "Mastercard Exclusive · Get 10% off all Health Screening Packages and enjoy a complimentary consultation with a gastroenterologist for individuals aged 45 and above.",
-      "summary_source": "bank",
-      "end_date": "2026-12-11"
-    },
-    {
-      "id": "2cc7d1e96c",
+      "id": "c7d2ad22ca",
       "bank": "uob",
       "title": "DERMIQUE COSMECEUTICALS",
       "link": "https://www.uob.com.my/personal/promotions/dermique.page",
@@ -4827,7 +4827,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "5a59bb8274",
+      "id": "cf89470e75",
       "bank": "uob",
       "title": "SUN:DAY",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/sun-day-pilates/sun-day-pilates-tnc.pdf",
@@ -4842,7 +4842,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "4f1decd8af",
+      "id": "868d41b4b9",
       "bank": "uob",
       "title": "Let's Relax",
       "link": "https://www.uob.com.my/personal/promotions/visa-lets-relax.page",
@@ -4857,7 +4857,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "a2f6ef8b56",
+      "id": "cf461b9a89",
       "bank": "uob",
       "title": "AirAsia Ride (Johor)",
       "link": "https://www.uob.com.my/personal/promotions/airasia-ride-johor.page",
@@ -4872,7 +4872,7 @@
       "end_date": "2027-06-30"
     },
     {
-      "id": "d6b5202553",
+      "id": "0f0316cead",
       "bank": "uob",
       "title": "AirAsia Ride",
       "link": "https://www.uob.com.my/personal/promotions/airasia-ride.page",
@@ -4887,7 +4887,7 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "973febf8c5",
+      "id": "0b55182b52",
       "bank": "uob",
       "title": "Avis Car Rental",
       "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/avis/avis-tnc.pdf",
