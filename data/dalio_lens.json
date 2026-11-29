@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T15:43:04+00:00",
+  "generated_at": "2026-11-29T11:25:53+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -5680,8 +5680,8 @@
   "usd_as_of": "2026-11",
   "usd_12m": 0.75,
   "gold_as_of": "2026-11",
-  "gold_12m": -14.46,
-  "gold": 3640.0,
+  "gold_12m": -13.78,
+  "gold": 3668.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."

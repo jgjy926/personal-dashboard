@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-28T15:43:05+00:00",
+  "generated_at": "2026-11-29T11:25:53+00:00",
   "run": {
-    "trigger": "schedule",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/46160983935"
+    "trigger": "push",
+    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/46257136343"
   },
   "sources": {
     "apims": {
       "result": "ok",
-      "at": "2026-11-28T15:43:05+00:00",
-      "last_ok_at": "2026-11-28T15:43:05+00:00",
+      "at": "2026-11-29T11:25:53+00:00",
+      "last_ok_at": "2026-11-29T11:25:53+00:00",
       "fail_streak": 0,
-      "note": "[fetch_apims] 66/68 stations reporting, as of 2026-11-28T23:00:00+08:00 -> data/apims.json"
+      "note": "[fetch_apims] 66/68 stations reporting, as of 2026-11-29T19:00:00+08:00 -> data/apims.json"
     },
     "aqforecast": {
       "result": "fail",
@@ -21,8 +21,8 @@
     },
     "dalio": {
       "result": "ok",
-      "at": "2026-11-28T15:43:05+00:00",
-      "last_ok_at": "2026-11-28T15:43:05+00:00",
+      "at": "2026-11-29T11:25:53+00:00",
+      "last_ok_at": "2026-11-29T11:25:53+00:00",
       "fail_streak": 0,
       "note": "[dalio] wrote /home/runner/work/personal-dashboard/personal-dashboard/data/dalio_lens.json - 35/35 series; quadrant=reflation -> reflation; debt stage=Deleveraging via nominal growth pressure=0.5"
     },
@@ -42,8 +42,8 @@
     },
     "macro": {
       "result": "ok",
-      "at": "2026-11-28T15:43:05+00:00",
-      "last_ok_at": "2026-11-28T15:43:05+00:00",
+      "at": "2026-11-29T11:25:53+00:00",
+      "last_ok_at": "2026-11-29T11:25:53+00:00",
       "fail_streak": 0,
       "note": "[fetch_macro] NYFED_SRF: 389 days (latest 2026-11-27, $23.15bn); alert=normal (peak $23.15bn on 2026-11-27)"
     },
@@ -63,8 +63,8 @@
     },
     "treasury": {
       "result": "ok",
-      "at": "2026-11-28T15:43:05+00:00",
-      "last_ok_at": "2026-11-28T15:43:05+00:00",
+      "at": "2026-11-29T11:25:53+00:00",
+      "last_ok_at": "2026-11-29T11:25:53+00:00",
       "fail_streak": 0,
       "note": "[fetch_treasury] upcoming auctions: 0"
     },
