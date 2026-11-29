@@ -129,20 +129,38 @@ class TestUobDeals(unittest.TestCase):
         self.assertEqual(offer, "20% off total dining bill · Complimentary a la carte dish")
         self.assertEqual(period, "15 July 2026 to 31 December 2026")
 
-    def test_card_fragment(self):
-        frag = """<div id="product-category-content"><div class="category-item"><div class="card">
-          <img src="/assets/web-resources/personal/promotions/kissa/360x240.jpg">
-          <div class="card-id d-none">kissa_koyotei_café</div>
-          <h6 class="card-subtitle">ASIAN</h6><h4 class="card-title">KissA Koyotei Café</h4>
-          <input class="fullDesc" type="hidden"
-                 value="&lt;p&gt;10% off&lt;/p&gt;&lt;p&gt;Offer period: 1 October 2026 to 15 January 2027&lt;/p&gt;">
-        </div></div></div>"""
-        (d,) = uob.parse_deals(frag, "Dining", "https://www.uob.com.my/personal/promotions/dining-deals.page")
+    def test_deal_object(self):
+        items = [{
+            "image": "/assets/web-resources/personal/promotions/kissa/360x240.jpg",
+            "heading": "KissA Koyotei Café",
+            "subCategory": ["Asian"],
+            "expiryDate": "2027/01/16",
+            "description": ('<p>10% off</p><p>Offer period: 1 October 2026 to 15 January 2027</p>'
+                            '<p>For full terms and conditions, click '
+                            '<a href="https://www.uob.com.my/personal/promotions/kissa-koyotei.page">here</a>.</p>'),
+        }]
+        (d,) = uob.parse_deals(items, "Dining", "https://www.uob.com.my/personal/promotions/dining-deals.page")
         self.assertEqual((d["title"], d["subcategory"], d["category"]), ("KissA Koyotei Café", "Asian", "Dining"))
         self.assertEqual((d["offer"], d["period"]), ("10% off", "1 October 2026 to 15 January 2027"))
-        self.assertEqual(d["link"], "https://www.uob.com.my/personal/promotions/dining-deals.page",
-                         "no terms link: falls back to the category page")
+        self.assertEqual(d["key"], "kissa-koyotei", "keyed on the T&C page slug")
+        self.assertEqual(d["tnc_link"], "https://www.uob.com.my/personal/promotions/kissa-koyotei.page")
         self.assertTrue(d["image"].startswith("https://www.uob.com.my/assets/"))
+
+    def test_deal_without_terms_link(self):
+        (d,) = uob.parse_deals([{"heading": "Pop-up Store", "description": "<p>Free gift</p>"}],
+                               "Others", "https://www.uob.com.my/personal/promotions/other-deals.page")
+        self.assertEqual(d["key"], "pop-up store", "no T&C link: keyed on the heading")
+        self.assertEqual(d["link"], "https://www.uob.com.my/personal/promotions/other-deals.page",
+                         "no terms link: falls back to the category page")
+        self.assertEqual(d["tnc_link"], "")
+
+    def test_expiry_filter(self):
+        items = [{"heading": "Over", "expiryDate": "2026/11/28"},
+                 {"heading": "Today", "expiryDate": "2026/11/29"},
+                 {"heading": "Future", "expiryDate": "2027/01/01"},
+                 {"heading": "Undated"}]
+        kept = [it["heading"] for it in uob._live(items, "2026/11/29")]
+        self.assertEqual(kept, ["Today", "Future", "Undated"], "expired dropped; today, future and undated kept")
 
 
 if __name__ == "__main__":
