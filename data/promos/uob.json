@@ -4,7 +4,7 @@
     "bank_name": "UOB",
     "kind": "campaign",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-11-28T00:00:00+00:00",
+    "generated_at": "2026-11-29T11:26:00.875Z",
     "today": "2026-11-28",
     "new_today": 0,
     "count": 4,
@@ -52,7 +52,7 @@
       "period": "",
       "first_seen": "2026-11-27",
       "tnc_link": "",
-      "tnc_summary": "",
+      "tnc_summary": "The attached image for this promo is a decorative banner (gift box, plane, travel scene) with no readable offer, minimum spend, criteria or campaign dates, so the 'up to 35% off' terms could not be verified from it. The linked T&C page could not be fetched because the URL is not on the session allowlist. Please send the poster or the T&C text to complete this entry.",
       "summary_source": "",
       "end_date": ""
     },
