@@ -4,7 +4,7 @@
     "bank_name": "Public Bank",
     "kind": "campaign",
     "source": "https://www.pbebank.com/en/promotions/credit-cards-promotions/",
-    "generated_at": "2026-11-28T00:00:00+00:00",
+    "generated_at": "2026-11-29T11:25:58.974Z",
     "today": "2026-11-28",
     "new_today": 0,
     "count": 67,
@@ -32,12 +32,12 @@
       "id": "2759885db2",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "",
+      "period": "28 November 2026 - 28 February 2027",
       "first_seen": "2026-11-27",
       "tnc_link": "https://www.pbebank.com/media/3uddlspx/tc_vivo-v80-series.pdf",
-      "tnc_summary": "",
+      "tnc_summary": "PB Cards RM100 instant rebate on purchase of vivo V80 Series with a 24-month zero interest/profit instalment plan. Listed PB prices: V80 FE 6GB+256GB RM2,299; V80 8GB+128GB RM2,499; V80 8GB+256GB RM2,799; V80 8GB+512GB RM3,399. Illustrated monthly amounts are RM95.80 to RM141.63 x 24 months. Terms and conditions apply. T&C PDF could not be checked.",
       "summary_source": "",
-      "end_date": ""
+      "end_date": "2027-02-28"
     },
     {
       "title": "Sign Up & Be Rewarded with your new PB & PIB Credit Card",
