@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T19:31:51+00:00",
+  "generated_at": "2026-12-02T03:03:24+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3055,7 +3055,7 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-11",
-     "value": 0.68,
+     "value": 0.67,
      "z": -0.69,
      "pushing": "down"
     },
@@ -3079,8 +3079,8 @@
      "sid": "BAA10Y",
      "label": "Baa credit spread, 6m change (inverted)",
      "date": "2026-11",
-     "value": -0.08,
-     "z": 0.13,
+     "value": -0.07,
+     "z": 0.12,
      "pushing": "flat"
     }
    ],
@@ -3097,8 +3097,8 @@
      "sid": "T10YIE",
      "label": "10Y breakeven, 6m change",
      "date": "2026-11",
-     "value": -0.24,
-     "z": -0.65,
+     "value": -0.25,
+     "z": -0.66,
      "pushing": "down"
     },
     {
@@ -3224,7 +3224,7 @@
   "short_term": {
    "stage": "Mid — steady",
    "detail": "Credit is growing and policy is steady.",
-   "fed_funds_12m_change": -0.21,
+   "fed_funds_12m_change": 0.0,
    "bank_credit_yoy": 6.39,
    "bank_credit_yoy_6m_ago": 6.5,
    "in_recession": false
@@ -5383,9 +5383,9 @@
  },
  "policy": {
   "available": true,
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "fed_funds": 3.88,
-  "fed_funds_12m_change": -0.21,
+  "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
   "ten_year": 4.97,
   "fed_balance_sheet_pct_gdp": 20.4,
@@ -5678,10 +5678,10 @@
  "external": {
   "available": true,
   "usd_as_of": "2026-11",
-  "usd_12m": 0.75,
-  "gold_as_of": "2026-11",
-  "gold_12m": -14.05,
-  "gold": 3657.0,
+  "usd_12m": 1.07,
+  "gold_as_of": "2026-12",
+  "gold_12m": -16.91,
+  "gold": 3607.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5756,13 +5756,13 @@
    "Core capital goods orders, YoY (+1.31σ, pushing growth up)",
    "Yield curve (10Y-3M) level (-0.69σ, pushing growth down)",
    "WTI oil, 6m % change (-0.67σ, pushing inflation down)",
-   "10Y breakeven, 6m change (-0.65σ, pushing inflation down)"
+   "10Y breakeven, 6m change (-0.66σ, pushing inflation down)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-11-30",
+  "engine_as_of": "2026-12-02",
   "rows": [
    {
     "topic": "Cycle position",

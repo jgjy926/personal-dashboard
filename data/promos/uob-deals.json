@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-11-30T00:00:00+00:00",
-    "today": "2026-11-30",
-    "new_today": 3,
-    "count": 329,
+    "generated_at": "2026-12-02T00:00:00+00:00",
+    "today": "2026-12-02",
+    "new_today": 0,
+    "count": 323,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
@@ -72,21 +72,6 @@
       "end_date": "2027-02-20"
     },
     {
-      "id": "61a8b1e5ee",
-      "bank": "uob",
-      "title": "Dragon-i Dragon-i Peking Duck",
-      "link": "https://www.uob.com.my/personal/promotions/dragon-i-pecking-duck.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/dragon-i-pecking-duck/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 December 2026 to 31 March 2027",
-      "first_seen": "2026-11-24",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/dragon-i-pecking-duck.page",
-      "tnc_summary": "Complimentary Deep-fried Beancurd Shrimp Rolls with a min. spend of RM150",
-      "summary_source": "bank",
-      "end_date": "2027-03-31"
-    },
-    {
       "id": "a6fa2a6004",
       "bank": "uob",
       "title": "Hai Kah Lang",
@@ -113,6 +98,21 @@
       "first_seen": "2026-11-24",
       "tnc_link": "https://www.uob.com.my/personal/promotions/oriental-kopi.page",
       "tnc_summary": "Complimentary a box of white coffee/tea with a min. spend of RM120",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "61a8b1e5ee",
+      "bank": "uob",
+      "title": "Dragon-i Group",
+      "link": "https://www.uob.com.my/personal/promotions/dragon-i-pecking-duck.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/dragon-i-pecking-duck/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "1 December 2026 to 31 March 2027",
+      "first_seen": "2026-11-24",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/dragon-i-pecking-duck.page",
+      "tnc_summary": "Complimentary Deep-fried Beancurd Shrimp Rolls with a min. spend of RM150",
       "summary_source": "bank",
       "end_date": "2027-03-31"
     },
@@ -2337,21 +2337,6 @@
       "end_date": "2027-04-30"
     },
     {
-      "id": "cf701ea4b0",
-      "bank": "uob",
-      "title": "Temptations by Malaysia Airlines",
-      "link": "https://www.uob.com.my/personal/promotions/temptations-malaysia-airlines.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/temptations-malaysia-airlines/360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "Online",
-      "period": "1 November 2026 to 30 November 2026",
-      "first_seen": "2026-10-12",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/temptations-malaysia-airlines.page",
-      "tnc_summary": "20% off with a min. spend of RM250 (capped at RM150) · Promo code: UOBTEMP20",
-      "summary_source": "bank",
-      "end_date": "2026-11-30"
-    },
-    {
       "id": "140d7e64cf",
       "bank": "uob",
       "title": "Pods & Petals' Giftlab",
@@ -3402,21 +3387,6 @@
       "end_date": ""
     },
     {
-      "id": "30b36c15e9",
-      "bank": "uob",
-      "title": "Journify by Malaysia Airlines",
-      "link": "https://www.uob.com.my/personal/promotions/journify-malaysia-airlines.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/journify-malaysia-airlines/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Airline",
-      "period": "1 November 2026 to 30 November 2026",
-      "first_seen": "2026-11-02",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/journify-malaysia-airlines.page",
-      "tnc_summary": "RM100 off for selected MHFlypass · Number of redemptions: 100 units · Promo code: UOBCARNIVAL100 · Eligible passes: MHflypass Malaysia Zone 2 MHflypass Malaysia Zone 3 MHflypass ASEAN Zone 1 MHflypass ASEAN Zone 2 MHflypass ASEAN Zone 3 · MHflypass Malaysia Zone 2 · MHflypass Malaysia Zone 3 · MHflypass ASEAN Zone 1 · MHflypass ASEAN Zone 2 · MHflypass ASEAN Zone 3",
-      "summary_source": "bank",
-      "end_date": "2026-11-30"
-    },
-    {
       "id": "6acd6d2eff",
       "bank": "uob",
       "title": "Khao Yai Art Forest",
@@ -3430,21 +3400,6 @@
       "tnc_summary": "Enjoy 15% discount on admission tickets. · Enjoy 10% discount on food & beverages at the café.",
       "summary_source": "bank",
       "end_date": "2027-03-31"
-    },
-    {
-      "id": "67b97f051d",
-      "bank": "uob",
-      "title": "MHholidays",
-      "link": "https://www.uob.com.my/personal/promotions/mh-holidays.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/mh-holidays/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Online",
-      "period": "1 November 2026 to 30 November 2026",
-      "first_seen": "2026-10-12",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/mh-holidays.page",
-      "tnc_summary": "RM110 off with a min. spend of RM2,800 (capped at 50 redemptions) Promo code: MHHUOB110 · RM210 off with a min. spend of RM4,900 (capped at 50 redemptions) Promo code: MHHUOB210 · RM330 off with a min. spend of RM8,000 (capped at 50 redemptions) Promo code: MHHUOB330",
-      "summary_source": "bank",
-      "end_date": "2026-11-30"
     },
     {
       "id": "01fe86d476",
@@ -4182,21 +4137,6 @@
       "end_date": ""
     },
     {
-      "id": "7afb55b5d3",
-      "bank": "uob",
-      "title": "Legoland Hotel",
-      "link": "https://www.uob.com.my/personal/promotions/legoland-hotel.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/legoland-hotel/animated.gif",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "1 May 2026 to 30 November 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/legoland-hotel.page",
-      "tnc_summary": "15% off Best Available Rates for Themed Room & Premium Themed Room · Promo code: UOB15",
-      "summary_source": "bank",
-      "end_date": "2026-11-30"
-    },
-    {
       "id": "e1d7656e90",
       "bank": "uob",
       "title": "Preferred Hotels & Resorts",
@@ -4210,21 +4150,6 @@
       "tnc_summary": "Mastercard Exclusive UOB Zenith, PRVI Miles Elite, Lady's Solitaire and World Mastercard Enjoy 4 nights for the price of 3, plus 5,000 bonus I Prefer points Promo code: MKTMPE · All other UOB Mastercard · Enjoy 4 nights for the price of 3 Promo code: MKTMSC",
       "summary_source": "bank",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "acc4cfef6f",
-      "bank": "uob",
-      "title": "CHINA AIRLINES",
-      "link": "https://www.uob.com.my/personal/promotions/china-airline.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/china-airline/animated.gif",
-      "category": "Travel",
-      "subcategory": "Airline",
-      "period": "1 May 2026 to 30 November 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/china-airline.page",
-      "tnc_summary": "7% off flight",
-      "summary_source": "bank",
-      "end_date": "2026-11-30"
     },
     {
       "id": "1da414d85e",
@@ -4255,21 +4180,6 @@
       "tnc_summary": "20% off all karting products",
       "summary_source": "bank",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "c1684bc8ed",
-      "bank": "uob",
-      "title": "Beacon Resort",
-      "link": "https://www.uob.com.my/personal/promotions/beacon-resort.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/beacon-resort-safari/main-360x240.gif",
-      "category": "Travel",
-      "subcategory": "Recreational",
-      "period": "10 April 2026 to 30 November 2026",
-      "first_seen": "2026-11-29",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/beacon-resort.page",
-      "tnc_summary": "10% off 2D1N Safari Tent Stay Package",
-      "summary_source": "bank",
-      "end_date": "2026-11-30"
     },
     {
       "id": "b704753d58",
