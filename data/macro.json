@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T02:56:40+00:00",
+    "generated_at": "2026-12-02T03:45:38+00:00",
     "sample": false,
     "source": "FRED (keyless CSV) + Yahoo Finance + Japan MoF + NY Fed",
     "data_note": "Live data. Freshness shows the DATA date, not the fetch date. FRED supplies each series' settled history; the US Treasury's own daily curve extends the nominal and TIPS yields, and Yahoo Finance extends the market-traded series, over the days FRED has not published yet (FRED batches the curve series, the Fed's H.10 dollar release is weekly, the EIA crude series are batched). Every card names the source behind its latest point, and the ones with no faster publisher carry their release cadence instead.",
@@ -72,9 +72,9 @@
     {
       "id": "GOLD",
       "label": "Gold (LBMA)",
-      "value": 3610.0,
+      "value": 3599.4,
       "unit": "$",
-      "change": -17.7,
+      "change": -28.3,
       "as_of": "2026-12-01",
       "freq": "daily",
       "source": "Yahoo GC=F",
@@ -83,9 +83,9 @@
     {
       "id": "BRENT",
       "label": "Brent Crude",
-      "value": 92.36,
+      "value": 92.39,
       "unit": "$",
-      "change": -3.3,
+      "change": -2.4,
       "as_of": "2026-12-01",
       "freq": "daily",
       "source": "FRED DCOILBRENTEU + Yahoo BZ=F",
@@ -94,9 +94,9 @@
     {
       "id": "WTI",
       "label": "WTI Crude",
-      "value": 86.54,
+      "value": 86.64,
       "unit": "$",
-      "change": 0.13,
+      "change": 0.23,
       "as_of": "2026-12-01",
       "freq": "daily",
       "source": "FRED DCOILWTICO + Yahoo CL=F",
@@ -129,9 +129,9 @@
     {
       "id": "DXY",
       "label": "Dollar Index (ICE DXY)",
-      "value": 104.74,
+      "value": 104.75,
       "unit": "",
-      "change": 0.02,
+      "change": 0.03,
       "as_of": "2026-12-01",
       "freq": "daily",
       "source": "Yahoo DX-Y.NYB",
@@ -141,9 +141,9 @@
     {
       "id": "USDJPY",
       "label": "USD/JPY",
-      "value": 160.76,
+      "value": 160.68,
       "unit": "¥",
-      "change": 1.15,
+      "change": 1.07,
       "as_of": "2026-12-02",
       "freq": "daily",
       "source": "FRED DEXJPUS + Yahoo JPY=X",
@@ -392,7 +392,7 @@
         4202.3,
         3898.9,
         3665.8,
-        3610.0
+        3599.4
       ],
       "sp500": [
         4515.6,
@@ -583,7 +583,7 @@
         115.91,
         120.15,
         95.66,
-        92.36
+        92.39
       ],
       "wti": [
         89.16,
@@ -645,7 +645,7 @@
         97.18,
         107.56,
         82.4,
-        86.54
+        86.64
       ]
     },
     "unit": "$/bbl",
@@ -775,7 +775,7 @@
         157.25,
         157.47,
         159.56,
-        160.76
+        160.68
       ]
     },
     "unit": "JPY per USD",
