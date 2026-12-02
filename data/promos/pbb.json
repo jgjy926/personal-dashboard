@@ -4,7 +4,7 @@
     "bank_name": "Public Bank",
     "kind": "campaign",
     "source": "https://www.pbebank.com/en/promotions/credit-cards-promotions/",
-    "generated_at": "2026-12-02T00:00:00+00:00",
+    "generated_at": "2026-12-02T03:45:14.959Z",
     "today": "2026-12-02",
     "new_today": 0,
     "count": 65,
@@ -32,12 +32,12 @@
       "id": "b9dd5fc9f2",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "",
+      "period": "1 December 2026 – 31 May 2027",
       "first_seen": "2026-11-30",
       "tnc_link": "https://www.pbebank.com/media/jqonz2k5/tc_pb-mastercard-apple-pay.pdf",
-      "tnc_summary": "",
+      "tnc_summary": "Link PB Mastercard credit/debit cards to Apple Pay. Top spender wins 2 iPhone Duo monthly (highest accumulated spend); top entries win 2 iPhone 18 Pro monthly. Entries: RM10 non-Apple Pay transaction = 1; RM10 Apple Pay transaction = 5; RM200 Apple Pay transaction = 10. Register via PBe (keyword PBFP) or SMS PBFP to 68333.",
       "summary_source": "",
-      "end_date": ""
+      "end_date": "2027-05-31"
     },
     {
       "title": "Sign Up & Be Rewarded with your new PB & PIB Credit Card",
@@ -102,12 +102,12 @@
       "id": "a6a6c91bac",
       "bank": "pbb",
       "category": "Travel",
-      "period": "",
+      "period": "1 December 2026- 31 March 2027",
       "first_seen": "2026-11-30",
       "tnc_link": "https://www.pbebank.com/media/j3tf0n1g/tc_pb-visa-debit-rm88-cb-overseas.pdf",
-      "tnc_summary": "",
+      "tnc_summary": "Overseas spending on PB Visa Debit cards earns cash back: RM58 for 5 overseas transactions, or RM88 for 8, each transaction minimum RM60. Top 3 spenders with minimum cumulative spend of RM3,000 during the campaign period win an iPhone 18 Pro. Register via PBe (keyword PBPE) or SMS PBPE to 68333.",
       "summary_source": "",
-      "end_date": ""
+      "end_date": "2027-03-31"
     },
     {
       "title": "Get up to RM80 Cash Back on Online Transactions with PB Visa Debit Card!",
