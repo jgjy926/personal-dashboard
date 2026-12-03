@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-02T00:00:00+00:00",
-    "today": "2026-12-02",
-    "new_today": 0,
-    "count": 323,
+    "generated_at": "2026-12-03T00:00:00+00:00",
+    "today": "2026-12-03",
+    "new_today": 3,
+    "count": 326,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
@@ -2217,6 +2217,36 @@
       "end_date": "2026-12-31"
     },
     {
+      "id": "70f335cfa4",
+      "bank": "uob",
+      "title": "Kamatto",
+      "link": "https://www.uob.com.my/personal/promotions/kamatto.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/kamatto/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "Online",
+      "period": "15 December 2026 to 30 June 2027",
+      "first_seen": "2026-12-03",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/kamatto.page",
+      "tnc_summary": "10% off with no minimum spend",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "64d0e433b8",
+      "bank": "uob",
+      "title": "Dia Guild",
+      "link": "https://www.uob.com.my/personal/promotions/dia-guild.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/dia-guild/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 December 2026 to 28 February 2027",
+      "first_seen": "2026-12-03",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/dia-guild.page",
+      "tnc_summary": "RM25 off with a minimum spend of RM500",
+      "summary_source": "bank",
+      "end_date": "2027-02-28"
+    },
+    {
       "id": "7cfdd42ee8",
       "bank": "uob",
       "title": "Bateriku",
@@ -3250,6 +3280,21 @@
       "tnc_summary": "12% off with a minimum spend of RM250 (capped at RM100) · Promo code: UOBZAL2026",
       "summary_source": "bank",
       "end_date": "2026-12-31"
+    },
+    {
+      "id": "1d21b4acf6",
+      "bank": "uob",
+      "title": "Apple Vacations",
+      "link": "https://www.uob.com.my/personal/promotions/apple-vacations2.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/apple-vacations2/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Recreational",
+      "period": "2 December 2026 to 6 December 2026",
+      "first_seen": "2026-12-03",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/apple-vacations2.page",
+      "tnc_summary": "Complimentary USD160 Onboard Credit with a minimum spend of RM4,500 on any Disney Cruise booking",
+      "summary_source": "bank",
+      "end_date": "2026-12-06"
     },
     {
       "id": "232c5625f8",

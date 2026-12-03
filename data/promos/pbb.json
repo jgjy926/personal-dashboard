@@ -4,10 +4,10 @@
     "bank_name": "Public Bank",
     "kind": "campaign",
     "source": "https://www.pbebank.com/en/promotions/credit-cards-promotions/",
-    "generated_at": "2026-12-02T03:45:14.959Z",
-    "today": "2026-12-02",
-    "new_today": 0,
-    "count": 65,
+    "generated_at": "2026-12-03T00:00:00+00:00",
+    "today": "2026-12-03",
+    "new_today": 1,
+    "count": 66,
     "note": "Each promo's `image` is the bank's full campaign poster (offer, minimum spend and period are printed on it); tnc_summary/period are read from it and the T&C by summarize_campaign.py or the Console. tnc_link is the authoritative terms."
   },
   "promotions": [
@@ -26,18 +26,17 @@
       "end_date": "2026-12-31"
     },
     {
-      "title": "Link your PB Mastercard Cards to Apple Pay and stand a chance to win iPhone Duo or iPhone 18 Pro",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/link-your-pb-mastercard-cards-to-apple-pay-and-stand-a-chance-to-win-iphone-duo-or-iphone-18-pro/",
-      "image": "https://www.pbebank.com/media/1ecltml5/pb-mastercard-apple-pay_wb.jpg",
-      "id": "b9dd5fc9f2",
+      "title": "Buy 1 Get 1 Air Ticket with PB Mastercard Credit Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/buy-1-get-1-air-ticket-with-pb-mastercard-credit-card-1/",
+      "image": "https://www.pbebank.com/media/nitgrgo0/pb-mastercard-travel-asia_wb.jpg",
+      "id": "cc3ce89c58",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "1 December 2026 – 31 May 2027",
-      "first_seen": "2026-11-30",
-      "tnc_link": "https://www.pbebank.com/media/jqonz2k5/tc_pb-mastercard-apple-pay.pdf",
-      "tnc_summary": "Link PB Mastercard credit/debit cards to Apple Pay. Top spender wins 2 iPhone Duo monthly (highest accumulated spend); top entries win 2 iPhone 18 Pro monthly. Entries: RM10 non-Apple Pay transaction = 1; RM10 Apple Pay transaction = 5; RM200 Apple Pay transaction = 10. Register via PBe (keyword PBFP) or SMS PBFP to 68333.",
-      "summary_source": "",
-      "end_date": "2027-05-31"
+      "period": "",
+      "first_seen": "2026-12-03",
+      "tnc_link": "https://www.pbebank.com/media/qsidbl4m/tc_pb-mastercard-travel-asia.pdf",
+      "tnc_summary": "",
+      "end_date": ""
     },
     {
       "title": "Sign Up & Be Rewarded with your new PB & PIB Credit Card",
@@ -82,6 +81,20 @@
       "end_date": "2027-04-27"
     },
     {
+      "title": "Link your PB Mastercard Cards to Apple Pay and stand a chance to win iPhone Duo or iPhone 18 Pro",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/link-your-pb-mastercard-cards-to-apple-pay-and-stand-a-chance-to-win-iphone-duo-or-iphone-18-pro/",
+      "image": "https://www.pbebank.com/media/1ecltml5/pb-mastercard-apple-pay_wb.jpg",
+      "id": "b9dd5fc9f2",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "1 December 2026 – 31 May 2027",
+      "first_seen": "2026-11-30",
+      "tnc_link": "https://www.pbebank.com/media/jqonz2k5/tc_pb-mastercard-apple-pay.pdf",
+      "tnc_summary": "Link PB Mastercard credit/debit cards to Apple Pay. Top spender wins 2 iPhone Duo monthly (highest accumulated spend); top entries win 2 iPhone 18 Pro monthly. Entries: RM10 non-Apple Pay transaction = 1; RM10 Apple Pay transaction = 5; RM200 Apple Pay transaction = 10. Register via PBe (keyword PBFP) or SMS PBFP to 68333.",
+      "summary_source": "",
+      "end_date": "2027-05-31"
+    },
+    {
       "title": "RM20 OFF at Tiktok Shop with PB Mastercard Credit and Debit Card",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/rm20-off-at-tiktok-shop-with-pb-mastercard-credit-and-debit-card/",
       "image": "https://www.pbebank.com/media/e3ljggkd/tiktok-rm20-off_wb.jpg",
@@ -94,20 +107,6 @@
       "tnc_summary": "Get RM20 off at TikTok Shop when paying with a Public Bank (PB) Mastercard Credit or Debit Card, with a minimum spend of RM100. Valid from 24 September to 12 December 2026. Terms and conditions apply. PB Debit Card is protected by PIDM up to RM250,000 per depositor.",
       "summary_source": "",
       "end_date": "2026-12-12"
-    },
-    {
-      "title": "Spend Overseas, Get Rewarded – Enjoy up to RM 88 Cash Back & Win an iPhone 18 Pro with PB Visa Debit Cards!",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-overseas-get-rewarded-enjoy-up-to-rm-88-cash-back-win-an-iphone-18-pro-with-pb-visa-debit-cards/",
-      "image": "https://www.pbebank.com/media/3oujb3ey/pb-rm88-cb-overseas_wb.jpg",
-      "id": "a6a6c91bac",
-      "bank": "pbb",
-      "category": "Travel",
-      "period": "1 December 2026- 31 March 2027",
-      "first_seen": "2026-11-30",
-      "tnc_link": "https://www.pbebank.com/media/j3tf0n1g/tc_pb-visa-debit-rm88-cb-overseas.pdf",
-      "tnc_summary": "Overseas spending on PB Visa Debit cards earns cash back: RM58 for 5 overseas transactions, or RM88 for 8, each transaction minimum RM60. Top 3 spenders with minimum cumulative spend of RM3,000 during the campaign period win an iPhone 18 Pro. Register via PBe (keyword PBPE) or SMS PBPE to 68333.",
-      "summary_source": "",
-      "end_date": "2027-03-31"
     },
     {
       "title": "Get up to RM80 Cash Back on Online Transactions with PB Visa Debit Card!",
@@ -138,20 +137,6 @@
       "end_date": "2026-12-31"
     },
     {
-      "title": "Spend & Be Rewarded at vivo",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-be-rewarded-at-vivo-8/",
-      "image": "https://www.pbebank.com/media/nrpl2txu/vivo-v80-series_wb.jpg",
-      "id": "2759885db2",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "28 November 2026 - 28 February 2027",
-      "first_seen": "2026-11-27",
-      "tnc_link": "https://www.pbebank.com/media/3uddlspx/tc_vivo-v80-series.pdf",
-      "tnc_summary": "PB Cards RM100 instant rebate on purchase of vivo V80 Series with a 24-month zero interest/profit instalment plan. Listed PB prices: V80 FE 6GB+256GB RM2,299; V80 8GB+128GB RM2,499; V80 8GB+256GB RM2,799; V80 8GB+512GB RM3,399. Illustrated monthly amounts are RM95.80 to RM141.63 x 24 months. Terms and conditions apply. T&C PDF could not be checked.",
-      "summary_source": "",
-      "end_date": "2027-02-28"
-    },
-    {
       "title": "Spend More, Earn More & WIN BIG ANG POW with PB Visa Credit Card",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-more-earn-more-win-big-ang-pow-with-pb-visa-credit-card/",
       "image": "https://www.pbebank.com/media/fz2pak4i/win-big-angpow_wb.jpg",
@@ -180,6 +165,20 @@
       "end_date": "2029-03-31"
     },
     {
+      "title": "Spend Overseas, Get Rewarded – Enjoy up to RM 88 Cash Back & Win an iPhone 18 Pro with PB Visa Debit Cards!",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-overseas-get-rewarded-enjoy-up-to-rm-88-cash-back-win-an-iphone-18-pro-with-pb-visa-debit-cards/",
+      "image": "https://www.pbebank.com/media/3oujb3ey/pb-rm88-cb-overseas_wb.jpg",
+      "id": "a6a6c91bac",
+      "bank": "pbb",
+      "category": "Travel",
+      "period": "1 December 2026- 31 March 2027",
+      "first_seen": "2026-11-30",
+      "tnc_link": "https://www.pbebank.com/media/j3tf0n1g/tc_pb-visa-debit-rm88-cb-overseas.pdf",
+      "tnc_summary": "Overseas spending on PB Visa Debit cards earns cash back: RM58 for 5 overseas transactions, or RM88 for 8, each transaction minimum RM60. Top 3 spenders with minimum cumulative spend of RM3,000 during the campaign period win an iPhone 18 Pro. Register via PBe (keyword PBPE) or SMS PBPE to 68333.",
+      "summary_source": "",
+      "end_date": "2027-03-31"
+    },
+    {
       "title": "Enjoy 0% with PB Mastercard Flexipay",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/enjoy-0-with-pb-mastercard-flexipay-3/",
       "image": "https://www.pbebank.com/media/wennitso/flexipay-mastercard_151026_wb.jpg",
@@ -192,6 +191,20 @@
       "tnc_summary": "0% interest instalment with PB Mastercard Flexipay on a minimum amount of RM800 over a 6-month tenure. To convert, call 03-2170 8000 or email custsvc@publicbank.com.my.",
       "summary_source": "",
       "end_date": "2026-12-31"
+    },
+    {
+      "title": "Spend & Be Rewarded at vivo",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-be-rewarded-at-vivo-8/",
+      "image": "https://www.pbebank.com/media/nrpl2txu/vivo-v80-series_wb.jpg",
+      "id": "2759885db2",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "28 November 2026 - 28 February 2027",
+      "first_seen": "2026-11-27",
+      "tnc_link": "https://www.pbebank.com/media/3uddlspx/tc_vivo-v80-series.pdf",
+      "tnc_summary": "PB Cards RM100 instant rebate on purchase of vivo V80 Series with a 24-month zero interest/profit instalment plan. Listed PB prices: V80 FE 6GB+256GB RM2,299; V80 8GB+128GB RM2,499; V80 8GB+256GB RM2,799; V80 8GB+512GB RM3,399. Illustrated monthly amounts are RM95.80 to RM141.63 x 24 months. Terms and conditions apply. T&C PDF could not be checked.",
+      "summary_source": "",
+      "end_date": "2027-02-28"
     },
     {
       "title": "Cash Back on eWallet Top Up with PB Visa Credit Card",
@@ -222,20 +235,6 @@
       "end_date": "2027-06-30"
     },
     {
-      "title": "Kia Sportage Program",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/kia-sportage-program/",
-      "image": "https://www.pbebank.com/media/3wgh0clv/kia-sportage_wb.jpg",
-      "id": "ef45a00f67",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "Now till 31 December 2026",
-      "first_seen": "2026-11-26",
-      "tnc_link": "https://www.pbebank.com/media/yl0jzkxc/tc_kia-sportage-program.pdf",
-      "tnc_summary": "Public Bank exclusive offer on the All-New Kia Sportage Turbo-Hybrid with a monthly instalment from as low as RM800. Promotion runs now till 31 December 2026. Terms and conditions apply. Contact or visit the nearest PB HP Centre or HP Hub for more information.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
       "title": "0% Balance Transfer with PB Visa Credit Cards",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/0-balance-transfer-with-pb-visa-credit-cards-3/",
       "image": "https://www.pbebank.com/media/izxp4ju0/visa-balance-transfer-0626_wb.jpg",
@@ -262,6 +261,34 @@
       "tnc_summary": "Complimentary airport lounge access with a PB RCB Mastercard Premier Debit Card. Spend at least RM12,000 per quarter on online and overseas transactions for 2 visits, or at least RM10,000 for 1 visit. Valid at Plaza Premium First, Plaza Premium Lounge and Travel Club Lounge.",
       "summary_source": "",
       "end_date": "2027-06-30"
+    },
+    {
+      "title": "Kia Sportage Program",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/kia-sportage-program/",
+      "image": "https://www.pbebank.com/media/3wgh0clv/kia-sportage_wb.jpg",
+      "id": "ef45a00f67",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "Now till 31 December 2026",
+      "first_seen": "2026-11-26",
+      "tnc_link": "https://www.pbebank.com/media/yl0jzkxc/tc_kia-sportage-program.pdf",
+      "tnc_summary": "Public Bank exclusive offer on the All-New Kia Sportage Turbo-Hybrid with a monthly instalment from as low as RM800. Promotion runs now till 31 December 2026. Terms and conditions apply. Contact or visit the nearest PB HP Centre or HP Hub for more information.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
+    },
+    {
+      "title": "Top-up using PB Debit Cards with RM0 Reload Fees!",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/top-up-using-pb-debit-cards-with-rm0-reload-fees/",
+      "image": "https://www.pbebank.com/media/cskji2cv/top-up-no-charges_wb.jpg",
+      "id": "4c9001be25",
+      "bank": "pbb",
+      "category": "Debit Card",
+      "period": "",
+      "first_seen": "2026-10-16",
+      "tnc_link": "https://www.pbebank.com/en/cards/activate-online-and-overseas-transactions-for-your-pb-cards-now/",
+      "tnc_summary": "RM0 reload fees when using a PB Debit Card to top up eWallets such as Boost, Grab and Touch 'n Go. No campaign period is shown on the poster.",
+      "summary_source": "",
+      "end_date": ""
     },
     {
       "title": "U Mobile’s 2026 Banking Prepaid Plan Campaign",
@@ -292,20 +319,6 @@
       "end_date": "2027-03-14"
     },
     {
-      "title": "Top-up using PB Debit Cards with RM0 Reload Fees!",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/top-up-using-pb-debit-cards-with-rm0-reload-fees/",
-      "image": "https://www.pbebank.com/media/cskji2cv/top-up-no-charges_wb.jpg",
-      "id": "4c9001be25",
-      "bank": "pbb",
-      "category": "Debit Card",
-      "period": "",
-      "first_seen": "2026-10-16",
-      "tnc_link": "https://www.pbebank.com/en/cards/activate-online-and-overseas-transactions-for-your-pb-cards-now/",
-      "tnc_summary": "RM0 reload fees when using a PB Debit Card to top up eWallets such as Boost, Grab and Touch 'n Go. No campaign period is shown on the poster.",
-      "summary_source": "",
-      "end_date": ""
-    },
-    {
       "title": "Activate & Spend Today (By Invitation Only)",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/activate-spend-today-by-invitation-only-1/",
       "image": "https://www.pbebank.com/media/qcaehf4f/mastercard-activation_wb.jpg",
@@ -334,20 +347,6 @@
       "end_date": ""
     },
     {
-      "title": "PB eFD via FPX Campaign",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-efd-via-fpx-campaign-13/",
-      "image": "https://www.pbebank.com/media/w40fqho5/pb-efd-1126_wb.jpg",
-      "id": "5d846a0bb4",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "Now till 31 December 2026",
-      "first_seen": "2026-11-18",
-      "tnc_link": "https://www.pbebank.com/media/4tgbyuu0/tc_pb-efdfpx-bm.pdf",
-      "tnc_summary": "Make an eFD placement via FPX fund transfer on PBe, selecting the PB eFD via FPX Campaign option. Rates: 3.50% (3-month), 3.80% (6-month), 3.85% (9-month), 3.90% (12-month), effective 26 October 2026 onwards. Placements earn Diamond Entries for a BMW i5 and more prizes.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
       "title": "PB Privileges at Sun Gourmet TRX",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-sun-gourmet-trx/",
       "image": "https://www.pbebank.com/media/tdyotwcm/sun-gourment-trx_wb.jpg",
@@ -360,6 +359,20 @@
       "tnc_summary": "Exclusively for PB cardmembers at Sun Gourmet TRX, dine-in only: 1 complimentary dish with minimum spend RM180, or 2 complimentary dishes with minimum spend RM380. Located at 52 Jalan Utara, Off Jalan Imbi, Kuala Lumpur. Pictures are for illustration only.",
       "summary_source": "",
       "end_date": "2027-04-30"
+    },
+    {
+      "title": "PB eFD via FPX Campaign",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-efd-via-fpx-campaign-13/",
+      "image": "https://www.pbebank.com/media/w40fqho5/pb-efd-1126_wb.jpg",
+      "id": "5d846a0bb4",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "Now till 31 December 2026",
+      "first_seen": "2026-11-18",
+      "tnc_link": "https://www.pbebank.com/media/4tgbyuu0/tc_pb-efdfpx-bm.pdf",
+      "tnc_summary": "Make an eFD placement via FPX fund transfer on PBe, selecting the PB eFD via FPX Campaign option. Rates: 3.50% (3-month), 3.80% (6-month), 3.85% (9-month), 3.90% (12-month), effective 26 October 2026 onwards. Placements earn Diamond Entries for a BMW i5 and more prizes.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
     },
     {
       "title": "PB Privileges at OPPO",
@@ -376,20 +389,6 @@
       "end_date": "2026-12-31"
     },
     {
-      "title": "Electrify Your Cash Back with PB Visa Credit Card",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/electrify-your-cash-back-with-pb-visa-credit-card/",
-      "image": "https://www.pbebank.com/media/eq1hldwb/visa-electrify-cashback_wb.jpg",
-      "id": "34c55af13d",
-      "bank": "pbb",
-      "category": "Cashback",
-      "period": "1 November 2026 - 31 October 2027",
-      "first_seen": "2026-11-05",
-      "tnc_link": "https://www.pbebank.com/media/1odba0rw/tc_visa-electrify-cashback.pdf",
-      "tnc_summary": "Enjoy 25% cashback on EV charging transactions with a minimum accumulated retail spend of RM1,000 using a PB Visa Credit Card. Registration via PBe (Keyword: PBM) or SMS is required.",
-      "summary_source": "",
-      "end_date": "2027-10-31"
-    },
-    {
       "title": "Spend & Be Rewarded at vivo",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-be-rewarded-at-vivo-7/",
       "image": "https://www.pbebank.com/media/4tqmpgjw/vivo-x500-xfold6_wb.jpg",
@@ -404,18 +403,18 @@
       "end_date": "2027-02-28"
     },
     {
-      "title": "Enrich Your Travels with PB Visa Credit Card",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/enrich-your-travels-with-pb-visa-credit-card/",
-      "image": "https://www.pbebank.com/media/zt3gxpx4/overseas-enrich-travel_wb.jpg",
-      "id": "2724949b74",
+      "title": "Electrify Your Cash Back with PB Visa Credit Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/electrify-your-cash-back-with-pb-visa-credit-card/",
+      "image": "https://www.pbebank.com/media/eq1hldwb/visa-electrify-cashback_wb.jpg",
+      "id": "34c55af13d",
       "bank": "pbb",
-      "category": "Travel",
-      "period": "1 November 2026 - 31 January 2027",
-      "first_seen": "2026-11-01",
-      "tnc_link": "https://www.pbebank.com/media/0hqjdnx5/tc_overseas-enrich-travel.pdf",
-      "tnc_summary": "PB Visa Credit Card overseas spend campaign; register via PBe (keyword PBTR) or SMS PBTR to 68333. Monthly cash back: RM100 for min RM5,000 accumulated overseas spend, RM300 for min RM10,000. Monthly prizes: 30 x 30,000 Enrich Points (min RM30,000 overseas spend) and 60 x 10,000 Enrich Points (min RM10,000).",
+      "category": "Cashback",
+      "period": "1 November 2026 - 31 October 2027",
+      "first_seen": "2026-11-05",
+      "tnc_link": "https://www.pbebank.com/media/1odba0rw/tc_visa-electrify-cashback.pdf",
+      "tnc_summary": "Enjoy 25% cashback on EV charging transactions with a minimum accumulated retail spend of RM1,000 using a PB Visa Credit Card. Registration via PBe (Keyword: PBM) or SMS is required.",
       "summary_source": "",
-      "end_date": "2027-01-31"
+      "end_date": "2027-10-31"
     },
     {
       "title": "Tan Chong Ekspres Auto Servis",
@@ -432,18 +431,18 @@
       "end_date": "2027-03-31"
     },
     {
-      "title": "RM30 OFF at Lazada with PB Mastercard Credit Card",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/rm30-off-at-lazada-with-pb-mastercard-credit-card/",
-      "image": "https://www.pbebank.com/media/ag4d0u3c/rm30-lazada_wb.jpg",
-      "id": "ae0fc83ab4",
+      "title": "Enrich Your Travels with PB Visa Credit Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/enrich-your-travels-with-pb-visa-credit-card/",
+      "image": "https://www.pbebank.com/media/zt3gxpx4/overseas-enrich-travel_wb.jpg",
+      "id": "2724949b74",
       "bank": "pbb",
-      "category": "Online",
-      "period": "1 November - 31 December 2026",
+      "category": "Travel",
+      "period": "1 November 2026 - 31 January 2027",
       "first_seen": "2026-11-01",
-      "tnc_link": "https://www.pbebank.com/media/4jviqsbb/tc_rm30-lazada.pdf",
-      "tnc_summary": "RM30 off with a minimum spend of RM200 in a single transaction, only with PB Mastercard Credit Card. Valid for Lazada mobile app purchases only.",
+      "tnc_link": "https://www.pbebank.com/media/0hqjdnx5/tc_overseas-enrich-travel.pdf",
+      "tnc_summary": "PB Visa Credit Card overseas spend campaign; register via PBe (keyword PBTR) or SMS PBTR to 68333. Monthly cash back: RM100 for min RM5,000 accumulated overseas spend, RM300 for min RM10,000. Monthly prizes: 30 x 30,000 Enrich Points (min RM30,000 overseas spend) and 60 x 10,000 Enrich Points (min RM10,000).",
       "summary_source": "",
-      "end_date": "2026-12-31"
+      "end_date": "2027-01-31"
     },
     {
       "title": "PB Privileges @ Advance Vision Eye Specialist Centre",
@@ -458,6 +457,20 @@
       "tnc_summary": "RM600 off the High Power TransPRK package at Advance Vision Eye Specialist Centre, Damansara Utama: PB price RM4,988 (normally RM5,588), with 0% instalments up to 12 months (ZIIP/ZPIP). Includes pre-op screening, post-op medicine, 5 follow-ups and lifetime power warranty.",
       "summary_source": "",
       "end_date": "2027-12-31"
+    },
+    {
+      "title": "RM30 OFF at Lazada with PB Mastercard Credit Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/rm30-off-at-lazada-with-pb-mastercard-credit-card/",
+      "image": "https://www.pbebank.com/media/ag4d0u3c/rm30-lazada_wb.jpg",
+      "id": "ae0fc83ab4",
+      "bank": "pbb",
+      "category": "Online",
+      "period": "1 November - 31 December 2026",
+      "first_seen": "2026-11-01",
+      "tnc_link": "https://www.pbebank.com/media/4jviqsbb/tc_rm30-lazada.pdf",
+      "tnc_summary": "RM30 off with a minimum spend of RM200 in a single transaction, only with PB Mastercard Credit Card. Valid for Lazada mobile app purchases only.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
     },
     {
       "title": "PB Privileges @ UTAR Hospital",
@@ -516,20 +529,6 @@
       "end_date": "2027-06-30"
     },
     {
-      "title": "PB Visa Infinite Privileges: Infinite Tastes Beyond The Menu",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-visa-infinite-privileges-infinite-tastes-beyond-the-menu/",
-      "image": "https://www.pbebank.com/media/qpgkn1yh/infinite-tastes-beyond-menu_wb.jpg",
-      "id": "f8553a1965",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "8 November 2026 (12.00 pm - 3.00 pm); 5 December 2026 (4.30 pm - 9.30 pm)",
-      "first_seen": "2026-10-21",
-      "tnc_link": "https://my.visa.com/sg_en/category/dining/beyond-the-menu",
-      "tnc_summary": "Exclusive chef-led dining experiences for PB Visa Infinite Credit Card holders: Bar.Kar KL 'The Roots of Fire & Water' by Chef ZX Lee, 8 Nov 2026, 12-3pm, RM738 nett; Chipta 11A Curated Dining 'The Canvas of Origins' by Chef Jack and Diane Ong, 5 Dec 2026, 4.30-9.30pm, RM790 nett. Reserve via www.pbebank.com. T&Cs apply.",
-      "summary_source": "",
-      "end_date": "2026-12-05"
-    },
-    {
       "title": "PB Privileges at Braun Buffel",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-braun-buffel-1/",
       "image": "https://www.pbebank.com/media/yenpev44/braun-buffel-10off_wb.jpg",
@@ -542,6 +541,20 @@
       "tnc_summary": "Enjoy 10% off normal-priced items at all Braun Buffel boutiques when paying with a Public Bank or Public Islamic Bank card. No minimum spend is stated on the poster. Terms and conditions apply.",
       "summary_source": "",
       "end_date": "2027-07-31"
+    },
+    {
+      "title": "PB Visa Infinite Privileges: Infinite Tastes Beyond The Menu",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-visa-infinite-privileges-infinite-tastes-beyond-the-menu/",
+      "image": "https://www.pbebank.com/media/qpgkn1yh/infinite-tastes-beyond-menu_wb.jpg",
+      "id": "f8553a1965",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "8 November 2026 (12.00 pm - 3.00 pm); 5 December 2026 (4.30 pm - 9.30 pm)",
+      "first_seen": "2026-10-21",
+      "tnc_link": "https://my.visa.com/sg_en/category/dining/beyond-the-menu",
+      "tnc_summary": "Exclusive chef-led dining experiences for PB Visa Infinite Credit Card holders: Bar.Kar KL 'The Roots of Fire & Water' by Chef ZX Lee, 8 Nov 2026, 12-3pm, RM738 nett; Chipta 11A Curated Dining 'The Canvas of Origins' by Chef Jack and Diane Ong, 5 Dec 2026, 4.30-9.30pm, RM790 nett. Reserve via www.pbebank.com. T&Cs apply.",
+      "summary_source": "",
+      "end_date": "2026-12-05"
     },
     {
       "title": "PB Privileges @ Pak Nik Burger",
@@ -558,20 +571,6 @@
       "end_date": "2027-09-14"
     },
     {
-      "title": "0% Balance Transfer with PB Mastercard Credit Cards",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/0-balance-transfer-with-pb-mastercard-credit-cards-4/",
-      "image": "https://www.pbebank.com/media/vokgkq5k/mastercard-balance-transfer151026_wb.jpg",
-      "id": "e4bbe0440e",
-      "bank": "pbb",
-      "category": "Instalment",
-      "period": "15 October - 31 December 2026",
-      "first_seen": "2026-10-15",
-      "tnc_link": "https://www.pbebank.com/media/p0kb04e0/0-mastercard-balance-transfer_tcs_application-form.pdf",
-      "tnc_summary": "0% balance transfer for 6 months on PB Mastercard Credit Cards, minimum transfer RM2,000. Apply at pbebank.com (Apply > Balance Transfer > select card), or call 03-2170 8000 / email custsvc@publicbank.com.my to convert.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
       "title": "PB UnionPay SplendorPlus Privileges: Enjoy 1% Cash Back in Mainland China",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-unionpay-splendorplus-privileges-enjoy-1-cash-back-in-mainland-china/",
       "image": "https://www.pbebank.com/media/x4leevz2/unionpay-splendorplus-china_wb.jpg",
@@ -582,6 +581,20 @@
       "first_seen": "2026-09-22",
       "tnc_link": "https://www.pbebank.com/media/cdsmeqyp/tc_unionpay-splendorplus-china.pdf",
       "tnc_summary": "Enjoy 1% cash back on every purchase made in mainland China with a PB UnionPay SplendorPlus Debit Card. Cash back is capped at RM300 per month. Scan the QR code on the poster for additional merchant offers. Terms and conditions apply.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
+    },
+    {
+      "title": "0% Balance Transfer with PB Mastercard Credit Cards",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/0-balance-transfer-with-pb-mastercard-credit-cards-4/",
+      "image": "https://www.pbebank.com/media/vokgkq5k/mastercard-balance-transfer151026_wb.jpg",
+      "id": "e4bbe0440e",
+      "bank": "pbb",
+      "category": "Instalment",
+      "period": "15 October - 31 December 2026",
+      "first_seen": "2026-10-15",
+      "tnc_link": "https://www.pbebank.com/media/p0kb04e0/0-mastercard-balance-transfer_tcs_application-form.pdf",
+      "tnc_summary": "0% balance transfer for 6 months on PB Mastercard Credit Cards, minimum transfer RM2,000. Apply at pbebank.com (Apply > Balance Transfer > select card), or call 03-2170 8000 / email custsvc@publicbank.com.my to convert.",
       "summary_source": "",
       "end_date": "2026-12-31"
     },
@@ -628,20 +641,6 @@
       "end_date": "2027-06-30"
     },
     {
-      "title": "PB Visa Privileges: 15% OFF on Selected Concert Tickets at Malaysian Philharmonic Orchestra",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-visa-privileges-15-off-on-selected-concert-tickets-at-malaysian-philharmonic-orchestra/",
-      "image": "https://www.pbebank.com/media/1ptpxzk2/malaysian-philharmonic-orchestra_wb.jpg",
-      "id": "e354f1105f",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "Now – 31 December 2026",
-      "first_seen": "2026-10-08",
-      "tnc_link": "https://www.visa.com.my/en_my/visa-offers-and-perks/dewan-filharmonik-petronas-dfp/174884",
-      "tnc_summary": "15% off selected Malaysian Philharmonic Orchestra concert tickets with PB Visa Infinite or PB Visa Signature Credit Card. Use promo code MVISA15 at www.dfp.com.my. Terms and conditions apply.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
       "title": "PB Privileges @ Just Pets Megastore",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-just-pets-megastore-1/",
       "image": "https://www.pbebank.com/media/jhdpo3ni/megastore-pets_wb.jpg",
@@ -652,6 +651,20 @@
       "first_seen": "2026-09-09",
       "tnc_link": "https://www.pbebank.com/media/av4hqra5/tc_megastore-pets.pdf",
       "tnc_summary": "20% off entrance ticket to Just Pets Megastore (Just Farm, Just Cats, Just Dogs) using promo code PBJP20 for PB cardholders. Book via shop.justpets.asia. Terms and conditions apply; full details not accessible from linked PDF.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
+    },
+    {
+      "title": "PB Visa Privileges: 15% OFF on Selected Concert Tickets at Malaysian Philharmonic Orchestra",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-visa-privileges-15-off-on-selected-concert-tickets-at-malaysian-philharmonic-orchestra/",
+      "image": "https://www.pbebank.com/media/1ptpxzk2/malaysian-philharmonic-orchestra_wb.jpg",
+      "id": "e354f1105f",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "Now – 31 December 2026",
+      "first_seen": "2026-10-08",
+      "tnc_link": "https://www.visa.com.my/en_my/visa-offers-and-perks/dewan-filharmonik-petronas-dfp/174884",
+      "tnc_summary": "15% off selected Malaysian Philharmonic Orchestra concert tickets with PB Visa Infinite or PB Visa Signature Credit Card. Use promo code MVISA15 at www.dfp.com.my. Terms and conditions apply.",
       "summary_source": "",
       "end_date": "2026-12-31"
     },
@@ -698,20 +711,6 @@
       "end_date": "2027-01-31"
     },
     {
-      "title": "Get RM35 When you Register & Activate your PB SecureSign today!",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/get-rm35-when-you-register-activate-your-pb-securesign-today/",
-      "image": "https://www.pbebank.com/media/pinl10xo/pb-securesign-activate_wb.jpg",
-      "id": "9eee5995b2",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "15 September to 31 December 2026",
-      "first_seen": "2026-09-21",
-      "tnc_link": "https://www.pbebank.com/media/0u5pqiid/tc_pb-securesign-activate.pdf",
-      "tnc_summary": "Get RM35 by registering and activating PB SecureSign and making 2 online transactions of any amount with an eligible PB Visa card. Download the MyPB app, register PB SecureSign in the app, then activate it at a PBB ATM or branch. Terms and conditions apply.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
       "title": "PB Privileges at Bateriku",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-bateriku/",
       "image": "https://www.pbebank.com/media/ry1lgeb2/bateriku_wb.jpg",
@@ -724,6 +723,20 @@
       "tnc_summary": "Get RM50 off at Bateriku (Astra batteries featured) with PB cards using code PB50. Redeem by walking in to the nearest Bateriku Pitstop, calling the call-out hotline at 011 1600 6008, or booking a battery replacement via the Bateriku Mobile App. Terms and conditions apply.",
       "summary_source": "",
       "end_date": "2027-08-14"
+    },
+    {
+      "title": "Get RM35 When you Register & Activate your PB SecureSign today!",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/get-rm35-when-you-register-activate-your-pb-securesign-today/",
+      "image": "https://www.pbebank.com/media/pinl10xo/pb-securesign-activate_wb.jpg",
+      "id": "9eee5995b2",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "15 September to 31 December 2026",
+      "first_seen": "2026-09-21",
+      "tnc_link": "https://www.pbebank.com/media/0u5pqiid/tc_pb-securesign-activate.pdf",
+      "tnc_summary": "Get RM35 by registering and activating PB SecureSign and making 2 online transactions of any amount with an eligible PB Visa card. Download the MyPB app, register PB SecureSign in the app, then activate it at a PBB ATM or branch. Terms and conditions apply.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
     },
     {
       "title": "Lazada Double-Digit Days with PB Visa Credit Card",

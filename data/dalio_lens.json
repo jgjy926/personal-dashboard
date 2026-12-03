@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T03:45:50+00:00",
+  "generated_at": "2026-12-03T07:48:04+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -1830,7 +1830,7 @@
      },
      {
       "date": "2016-07",
-      "p": 0.443,
+      "p": 0.444,
       "actual": 1
      },
      {
@@ -1850,7 +1850,7 @@
      },
      {
       "date": "2016-11",
-      "p": 0.413,
+      "p": 0.414,
       "actual": 1
      },
      {
@@ -2105,12 +2105,12 @@
      },
      {
       "date": "2021-02",
-      "p": 0.392,
+      "p": 0.393,
       "actual": 1
      },
      {
       "date": "2021-03",
-      "p": 0.777,
+      "p": 0.778,
       "actual": 1
      },
      {
@@ -2160,7 +2160,7 @@
      },
      {
       "date": "2022-01",
-      "p": 0.672,
+      "p": 0.673,
       "actual": 0
      },
      {
@@ -2185,7 +2185,7 @@
      },
      {
       "date": "2022-06",
-      "p": 0.551,
+      "p": 0.55,
       "actual": 0
      },
      {
@@ -2285,7 +2285,7 @@
      },
      {
       "date": "2024-02",
-      "p": 0.312,
+      "p": 0.311,
       "actual": 0
      },
      {
@@ -2355,7 +2355,7 @@
      },
      {
       "date": "2025-04",
-      "p": 0.288,
+      "p": 0.287,
       "actual": 0
      },
      {
@@ -2457,12 +2457,12 @@
      },
      {
       "date": "2016-08",
-      "p": 0.67,
+      "p": 0.671,
       "actual": 1
      },
      {
       "date": "2016-09",
-      "p": 0.569,
+      "p": 0.57,
       "actual": 1
      },
      {
@@ -2487,7 +2487,7 @@
      },
      {
       "date": "2017-02",
-      "p": 0.765,
+      "p": 0.766,
       "actual": 0
      },
      {
@@ -2522,7 +2522,7 @@
      },
      {
       "date": "2017-09",
-      "p": 0.328,
+      "p": 0.329,
       "actual": 1
      },
      {
@@ -2792,7 +2792,7 @@
      },
      {
       "date": "2022-03",
-      "p": 0.913,
+      "p": 0.914,
       "actual": 1
      },
      {
@@ -2812,7 +2812,7 @@
      },
      {
       "date": "2022-07",
-      "p": 0.608,
+      "p": 0.609,
       "actual": 0
      },
      {
@@ -2927,12 +2927,12 @@
      },
      {
       "date": "2024-06",
-      "p": 0.314,
+      "p": 0.315,
       "actual": 0
      },
      {
       "date": "2024-07",
-      "p": 0.291,
+      "p": 0.292,
       "actual": 0
      },
      {
@@ -2967,7 +2967,7 @@
      },
      {
       "date": "2025-02",
-      "p": 0.487,
+      "p": 0.488,
       "actual": 0
      },
      {
@@ -3037,7 +3037,7 @@
      },
      {
       "date": "2026-04",
-      "p": 0.705,
+      "p": 0.706,
       "actual": 1
      }
     ]
@@ -3054,9 +3054,9 @@
     {
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
-     "date": "2026-11",
-     "value": 0.67,
-     "z": -0.69,
+     "date": "2026-12",
+     "value": 0.74,
+     "z": -0.64,
      "pushing": "down"
     },
     {
@@ -3078,29 +3078,13 @@
     {
      "sid": "BAA10Y",
      "label": "Baa credit spread, 6m change (inverted)",
-     "date": "2026-11",
-     "value": -0.07,
-     "z": 0.12,
+     "date": "2026-12",
+     "value": 0.03,
+     "z": -0.08,
      "pushing": "flat"
     }
    ],
    "inflation_components": [
-    {
-     "sid": "DCOILWTICO",
-     "label": "WTI oil, 6m % change",
-     "date": "2026-11",
-     "value": -11.46,
-     "z": -0.67,
-     "pushing": "down"
-    },
-    {
-     "sid": "T10YIE",
-     "label": "10Y breakeven, 6m change",
-     "date": "2026-11",
-     "value": -0.25,
-     "z": -0.66,
-     "pushing": "down"
-    },
     {
      "sid": "PCEPILFE",
      "label": "Core PCE 3m annualised minus YoY",
@@ -3110,11 +3094,27 @@
      "pushing": "up"
     },
     {
+     "sid": "T10YIE",
+     "label": "10Y breakeven, 6m change",
+     "date": "2026-12",
+     "value": -0.12,
+     "z": -0.34,
+     "pushing": "down"
+    },
+    {
      "sid": "M2SL",
      "label": "M2 money supply, YoY",
      "date": "2026-10",
      "value": 5.89,
      "z": -0.24,
+     "pushing": "flat"
+    },
+    {
+     "sid": "DCOILWTICO",
+     "label": "WTI oil, 6m % change",
+     "date": "2026-12",
+     "value": 2.26,
+     "z": -0.12,
      "pushing": "flat"
     }
    ],
@@ -3140,7 +3140,7 @@
    "interest_to_receipts_percentile": 0.796,
    "interest_pct_gdp": 4.02,
    "effective_rate": 3.24,
-   "ten_year_q": 4.76,
+   "ten_year_q": 5.05,
    "r_minus_g": -3.07,
    "deficit_pct_gdp": 5.75,
    "deficit_year": "2025",
@@ -5387,7 +5387,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 4.97,
+  "ten_year": 5.06,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5680,8 +5680,8 @@
   "usd_as_of": "2026-11",
   "usd_12m": 1.07,
   "gold_as_of": "2026-12",
-  "gold_12m": -17.08,
-  "gold": 3600.0,
+  "gold_12m": -14.95,
+  "gold": 3692.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5754,15 +5754,15 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.31σ, pushing growth up)",
-   "Yield curve (10Y-3M) level (-0.69σ, pushing growth down)",
-   "WTI oil, 6m % change (-0.67σ, pushing inflation down)",
-   "10Y breakeven, 6m change (-0.66σ, pushing inflation down)"
+   "Yield curve (10Y-3M) level (-0.64σ, pushing growth down)",
+   "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)",
+   "10Y breakeven, 6m change (-0.34σ, pushing inflation down)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-02",
+  "engine_as_of": "2026-12-03",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5772,7 +5772,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.08",
+    "engine": "Sluggish · composite momentum -0.07",
     "dalio": "Flat now (+0.06σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },

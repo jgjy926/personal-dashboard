@@ -1,86 +1,86 @@
 {
-  "generated_at": "2026-12-02T03:45:51+00:00",
+  "generated_at": "2026-12-03T07:48:05+00:00",
   "run": {
-    "trigger": "push",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/46804884210"
+    "trigger": "schedule",
+    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/47060298916"
   },
   "sources": {
     "apims": {
       "result": "ok",
-      "at": "2026-12-02T03:45:51+00:00",
-      "last_ok_at": "2026-12-02T03:45:51+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
-      "note": "[fetch_apims] 68/68 stations reporting, as of 2026-12-02T11:00:00+08:00 -> data/apims.json"
+      "note": "[fetch_apims] 68/68 stations reporting, as of 2026-12-03T15:00:00+08:00 -> data/apims.json"
     },
     "aqforecast": {
       "result": "ok",
-      "at": "2026-12-02T03:03:25+00:00",
-      "last_ok_at": "2026-12-02T03:03:25+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
-      "note": "[aq_forecast] run 20261201_12: 68/68 stations, 5 days, 180 maps -> data/aq_forecast.json"
+      "note": "[aq_forecast] run 20261202_12: 68/68 stations, 5 days, 180 maps -> data/aq_forecast.json"
     },
     "dalio": {
       "result": "ok",
-      "at": "2026-12-02T03:45:51+00:00",
-      "last_ok_at": "2026-12-02T03:45:51+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
       "note": "[dalio] wrote /home/runner/work/personal-dashboard/personal-dashboard/data/dalio_lens.json - 35/35 series; quadrant=reflation -> reflation; debt stage=Deleveraging via nominal growth pressure=0.5"
     },
     "engine": {
       "result": "ok",
-      "at": "2026-12-02T03:03:25+00:00",
-      "last_ok_at": "2026-12-02T03:03:25+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
-      "note": "[ingest] 84/84 series OK, 43 new obs, 10 revisions"
+      "note": "[ingest] 84/84 series OK, 35 new obs, 2366 revisions"
     },
     "hlb": {
       "result": "ok",
-      "at": "2026-12-02T03:03:25+00:00",
-      "last_ok_at": "2026-12-02T03:03:25+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
       "note": "[hlb] 7 card promos -> data/promos/hlb.draft.json. Next: python tools/merge_campaign.py"
     },
     "macro": {
       "result": "ok",
-      "at": "2026-12-02T03:45:51+00:00",
-      "last_ok_at": "2026-12-02T03:45:51+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
-      "note": "[fetch_macro] NYFED_SRF: 387 days (latest 2026-12-01, $34.01bn); alert=normal (peak $41.668bn on 2026-11-30)"
+      "note": "[fetch_macro] NYFED_SRF: 386 days (latest 2026-12-02, $2.604bn); alert=normal (peak $41.668bn on 2026-11-30)"
     },
     "pbb": {
       "result": "ok",
-      "at": "2026-12-02T03:03:25+00:00",
-      "last_ok_at": "2026-12-02T03:03:25+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
-      "note": "[scrape] 148 cards listed; keeping 65 (top 15 of each listing + 32 already summarised further down), fetching detail pages…"
+      "note": "[scrape] 149 cards listed; keeping 66 (top 15 of each listing + 32 already summarised further down), fetching detail pages…"
     },
     "summarize": {
       "result": "ok",
-      "at": "2026-12-02T03:03:25+00:00",
-      "last_ok_at": "2026-12-02T03:03:25+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
-      "note": "[summarize] 2 promo(s) need a summary but no ANTHROPIC_API_KEY is set - skipping. Use the Card Promos Console, or --apply a summary map."
+      "note": "[summarize] 1 promo(s) need a summary but no ANTHROPIC_API_KEY is set - skipping. Use the Card Promos Console, or --apply a summary map."
     },
     "treasury": {
       "result": "ok",
-      "at": "2026-12-02T03:45:51+00:00",
-      "last_ok_at": "2026-12-02T03:45:51+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
       "note": "[fetch_treasury] upcoming auctions: 0"
     },
     "uob": {
       "result": "ok",
-      "at": "2026-12-02T03:03:25+00:00",
-      "last_ok_at": "2026-12-02T03:03:25+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
       "note": "[uob] 4 campaigns -> data/promos/uob.draft.json. Next: python tools/merge_campaign.py"
     },
     "uob-deals": {
       "result": "ok",
-      "at": "2026-12-02T03:03:25+00:00",
-      "last_ok_at": "2026-12-02T03:03:25+00:00",
+      "at": "2026-12-03T07:48:05+00:00",
+      "last_ok_at": "2026-12-03T07:48:05+00:00",
       "fail_streak": 0,
-      "note": "[uob] 323 deals -> data/promos/uob-deals.draft.json. Next: python tools/merge_campaign.py"
+      "note": "[uob] 326 deals -> data/promos/uob-deals.draft.json. Next: python tools/merge_campaign.py"
     }
   }
 }
