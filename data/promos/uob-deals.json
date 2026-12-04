@@ -4,13 +4,43 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-03T00:00:00+00:00",
-    "today": "2026-12-03",
+    "generated_at": "2026-12-04T00:00:00+00:00",
+    "today": "2026-12-04",
     "new_today": 3,
-    "count": 326,
+    "count": 329,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
+    {
+      "id": "57ac7ab06e",
+      "bank": "uob",
+      "title": "Restaurant Jie",
+      "link": "https://www.uob.com.my/personal/promotions/restaurant-jie.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/restaurant-jie/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "15 November 2026 to 28 February 2027.",
+      "first_seen": "2026-12-04",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/restaurant-jie.page",
+      "tnc_summary": "Complimentary one glass of selected Sake or House Wine with every order of the Full Dinner Tasting Menu",
+      "summary_source": "bank",
+      "end_date": "2027-02-28"
+    },
+    {
+      "id": "69ae9b052e",
+      "bank": "uob",
+      "title": "Yellow Fin Horse",
+      "link": "https://www.uob.com.my/personal/promotions/yellow-fin-horse.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/yellow-fin-horse/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "15 December 2026 to 30 June 2027",
+      "first_seen": "2026-12-04",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/yellow-fin-horse.page",
+      "tnc_summary": "15% off with a minimum spend of RM500 (capped at RM500 discount)",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
+    },
     {
       "id": "2ecc119752",
       "bank": "uob",
@@ -2215,6 +2245,21 @@
       "tnc_summary": "10% off with a minimum spend of RM100",
       "summary_source": "bank",
       "end_date": "2026-12-31"
+    },
+    {
+      "id": "66bbacd1d7",
+      "bank": "uob",
+      "title": "BROS",
+      "link": "https://www.uob.com.my/personal/promotions/bros.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/bros/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "11 December 2026 to 20 December 2026",
+      "first_seen": "2026-12-04",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/bros.page",
+      "tnc_summary": "Offer 1 : up to 40% off with trade-in, + 10% off when purchase 3 items or more · Offer 2 : Exclusive UOB deal: BROS TUGO Flass (1200ml) at RM45 + free name printing for UOB customers (NP: RM129.90)",
+      "summary_source": "bank",
+      "end_date": "2026-12-20"
     },
     {
       "id": "70f335cfa4",

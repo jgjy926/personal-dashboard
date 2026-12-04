@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T14:44:02+00:00",
+    "generated_at": "2026-12-04T14:59:33+00:00",
     "sample": false,
     "source": "FRED (keyless CSV) + Yahoo Finance + Japan MoF + NY Fed",
     "data_note": "Live data. Freshness shows the DATA date, not the fetch date. FRED supplies each series' settled history; the US Treasury's own daily curve extends the nominal and TIPS yields, and Yahoo Finance extends the market-traded series, over the days FRED has not published yet (FRED batches the curve series, the Fed's H.10 dollar release is weekly, the EIA crude series are batched). Every card names the source behind its latest point, and the ones with no faster publisher carry their release cadence instead.",
@@ -62,9 +62,9 @@
     {
       "id": "SP500",
       "label": "S&P 500",
-      "value": 7358.53,
+      "value": 7335.98,
       "unit": "",
-      "change": -47.45,
+      "change": -70.0,
       "as_of": "2026-12-04",
       "freq": "daily",
       "source": "FRED SP500 + Yahoo ^GSPC",
@@ -73,9 +73,9 @@
     {
       "id": "GOLD",
       "label": "Gold (LBMA)",
-      "value": 3750.4,
+      "value": 3749.0,
       "unit": "$",
-      "change": -20.5,
+      "change": -21.9,
       "as_of": "2026-12-04",
       "freq": "daily",
       "source": "Yahoo GC=F",
@@ -84,9 +84,9 @@
     {
       "id": "BRENT",
       "label": "Brent Crude",
-      "value": 88.15,
+      "value": 87.97,
       "unit": "$",
-      "change": -4.79,
+      "change": -4.97,
       "as_of": "2026-12-04",
       "freq": "daily",
       "source": "FRED DCOILBRENTEU + Yahoo BZ=F",
@@ -95,9 +95,9 @@
     {
       "id": "WTI",
       "label": "WTI Crude",
-      "value": 82.51,
+      "value": 82.27,
       "unit": "$",
-      "change": -1.85,
+      "change": -2.09,
       "as_of": "2026-12-04",
       "freq": "daily",
       "source": "FRED DCOILWTICO + Yahoo CL=F",
@@ -130,9 +130,9 @@
     {
       "id": "DXY",
       "label": "Dollar Index (ICE DXY)",
-      "value": 104.95,
+      "value": 104.86,
       "unit": "",
-      "change": -0.09,
+      "change": -0.18,
       "as_of": "2026-12-04",
       "freq": "daily",
       "source": "Yahoo DX-Y.NYB",
@@ -142,9 +142,9 @@
     {
       "id": "USDJPY",
       "label": "USD/JPY",
-      "value": 160.62,
+      "value": 160.53,
       "unit": "¥",
-      "change": 0.04,
+      "change": -0.04,
       "as_of": "2026-12-04",
       "freq": "daily",
       "source": "FRED DEXJPUS + Yahoo JPY=X",
@@ -393,7 +393,7 @@
         4202.3,
         3898.9,
         3665.8,
-        3750.4
+        3749.0
       ],
       "sp500": [
         4515.6,
@@ -455,7 +455,7 @@
         7651.5,
         7580.1,
         7344.7,
-        7358.5
+        7336.0
       ]
     },
     "note": "Real yield / gold / S&P 500 each scaled to its own 0–100 range so co-movement is comparable (min→max of the window, not indexed to the first point — robust to a series like real yield opening the window near/below zero)."
@@ -584,7 +584,7 @@
         115.91,
         120.15,
         99.13,
-        88.15
+        87.97
       ],
       "wti": [
         89.16,
@@ -646,7 +646,7 @@
         97.18,
         107.56,
         82.77,
-        82.51
+        82.27
       ]
     },
     "unit": "$/bbl",
@@ -776,7 +776,7 @@
         157.25,
         157.47,
         159.56,
-        160.62
+        160.53
       ]
     },
     "unit": "JPY per USD",
