@@ -4,7 +4,7 @@
     "bank_name": "Public Bank",
     "kind": "campaign",
     "source": "https://www.pbebank.com/en/promotions/credit-cards-promotions/",
-    "generated_at": "2026-12-04T00:00:00+00:00",
+    "generated_at": "2026-12-04T16:42:12.027Z",
     "today": "2026-12-04",
     "new_today": 1,
     "count": 67,
@@ -32,11 +32,11 @@
       "id": "7fc5527803",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "",
+      "period": "1 December 2026 - 31 March 2027",
       "first_seen": "2026-12-04",
       "tnc_link": "https://www.pbebank.com/media/kvkb2erz/applepay-visa-campaign-tc.pdf",
-      "tnc_summary": "",
-      "end_date": ""
+      "tnc_summary": "Apple Pay spending promotion for PB and PIB Visa cards. Each month, the five highest spenders, with a minimum spend of RM3,000, win Apple Watches, 20 in total. The top 600 Apple Pay users, on transactions of at least RM100 each, receive RM80 cashback. Participants must register through PBe using keyword PBSW, or by SMS PBSW to 68333.",
+      "end_date": "2027-03-31"
     },
     {
       "title": "Sign Up & Be Rewarded with your new PB & PIB Credit Card",
