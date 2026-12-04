@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T07:43:59+00:00",
+    "generated_at": "2026-12-04T14:44:03+00:00",
     "sources": {
       "auctions": "TreasuryDirect (upcoming auctions)",
       "results": "TreasuryDirect (auction results)",
@@ -58,24 +58,6 @@
       "coupon": 4.625,
       "median_rate": null,
       "bid_to_cover": 2.37,
-      "allotted_at_high": null,
-      "tendered": null,
-      "accepted": null,
-      "indirect_accepted": null,
-      "direct_accepted": null,
-      "dealer_accepted": null
-    },
-    {
-      "auction_date": "",
-      "issue_date": "2026-11-16",
-      "security_type": "Bond",
-      "term": "30-Year",
-      "cusip": "912810UY2",
-      "stop_rate": 5.441,
-      "investment_rate": null,
-      "coupon": 5.375,
-      "median_rate": null,
-      "bid_to_cover": 2.36,
       "allotted_at_high": null,
       "tendered": null,
       "accepted": null,

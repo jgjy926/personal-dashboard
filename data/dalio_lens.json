@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T07:48:04+00:00",
+  "generated_at": "2026-12-04T14:44:16+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -16,7 +16,7 @@
    "growth": "up",
    "inflation": "up",
    "as_of": "2026-10",
-   "growth_momentum": 0.057,
+   "growth_momentum": 0.054,
    "inflation_momentum": 0.304,
    "growth_word": "flat",
    "inflation_word": "rising",
@@ -164,13 +164,13 @@
    },
    {
     "date": "2026-09",
-    "g": -0.007,
+    "g": -0.009,
     "i": 0.408,
     "q": "stagflation"
    },
    {
     "date": "2026-10",
-    "g": 0.057,
+    "g": 0.054,
     "i": 0.304,
     "q": "reflation"
    }
@@ -223,7 +223,7 @@
    },
    {
     "date": "2000-10",
-    "g": 0.02,
+    "g": 0.019,
     "i": 0.079
    },
    {
@@ -728,12 +728,12 @@
    },
    {
     "date": "2009-03",
-    "g": -1.026,
+    "g": -1.027,
     "i": -3.377
    },
    {
     "date": "2009-04",
-    "g": -1.139,
+    "g": -1.14,
     "i": -3.054
    },
    {
@@ -758,7 +758,7 @@
    },
    {
     "date": "2009-09",
-    "g": -0.175,
+    "g": -0.176,
     "i": -0.804
    },
    {
@@ -813,7 +813,7 @@
    },
    {
     "date": "2010-08",
-    "g": 1.403,
+    "g": 1.404,
     "i": -0.738
    },
    {
@@ -938,7 +938,7 @@
    },
    {
     "date": "2012-09",
-    "g": -0.182,
+    "g": -0.183,
     "i": -0.745
    },
    {
@@ -1398,12 +1398,12 @@
    },
    {
     "date": "2020-05",
-    "g": -2.192,
+    "g": -2.193,
     "i": -0.79
    },
    {
     "date": "2020-06",
-    "g": -2.585,
+    "g": -2.586,
     "i": -1.103
    },
    {
@@ -1413,7 +1413,7 @@
    },
    {
     "date": "2020-08",
-    "g": -1.568,
+    "g": -1.569,
     "i": -0.92
    },
    {
@@ -1478,7 +1478,7 @@
    },
    {
     "date": "2021-09",
-    "g": 1.879,
+    "g": 1.88,
     "i": 2.722
    },
    {
@@ -1778,12 +1778,12 @@
    },
    {
     "date": "2026-09",
-    "g": -0.007,
+    "g": -0.009,
     "i": 0.408
    },
    {
     "date": "2026-10",
-    "g": 0.057,
+    "g": 0.054,
     "i": 0.304
    }
   ],
@@ -1802,9 +1802,9 @@
     "p_up": 0.5,
     "as_of": "2026-10",
     "method": "persistence",
-    "p_model": 0.521,
+    "p_model": 0.522,
     "lead": 0.19,
-    "momentum": 0.057,
+    "momentum": 0.054,
     "skill": {
      "n": 316,
      "hit_rate": 0.617,
@@ -1845,7 +1845,7 @@
      },
      {
       "date": "2016-10",
-      "p": 0.418,
+      "p": 0.419,
       "actual": 1
      },
      {
@@ -2105,7 +2105,7 @@
      },
      {
       "date": "2021-02",
-      "p": 0.393,
+      "p": 0.392,
       "actual": 1
      },
      {
@@ -2572,7 +2572,7 @@
      },
      {
       "date": "2018-07",
-      "p": 0.51,
+      "p": 0.511,
       "actual": 0
      },
      {
@@ -2777,7 +2777,7 @@
      },
      {
       "date": "2021-12",
-      "p": 0.865,
+      "p": 0.866,
       "actual": 1
      },
      {
@@ -3047,8 +3047,8 @@
      "sid": "NEWORDER",
      "label": "Core capital goods orders, YoY",
      "date": "2026-10",
-     "value": 14.67,
-     "z": 1.31,
+     "value": 14.79,
+     "z": 1.32,
      "pushing": "up"
     },
     {
@@ -3071,16 +3071,16 @@
      "sid": "ICSA",
      "label": "Initial jobless claims, YoY (inverted)",
      "date": "2026-11",
-     "value": -11.12,
-     "z": 0.2,
+     "value": -12.77,
+     "z": 0.22,
      "pushing": "flat"
     },
     {
      "sid": "BAA10Y",
      "label": "Baa credit spread, 6m change (inverted)",
      "date": "2026-12",
-     "value": 0.03,
-     "z": -0.08,
+     "value": 0.02,
+     "z": -0.07,
      "pushing": "flat"
     }
    ],
@@ -3097,8 +3097,8 @@
      "sid": "T10YIE",
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
-     "value": -0.12,
-     "z": -0.34,
+     "value": -0.13,
+     "z": -0.38,
      "pushing": "down"
     },
     {
@@ -5680,8 +5680,8 @@
   "usd_as_of": "2026-11",
   "usd_12m": 1.07,
   "gold_as_of": "2026-12",
-  "gold_12m": -14.95,
-  "gold": 3692.0,
+  "gold_12m": -13.62,
+  "gold": 3750.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5753,10 +5753,10 @@
    "Rate cuts alone may not be enough in a real downturn."
   ],
   "watch": [
-   "Core capital goods orders, YoY (+1.31σ, pushing growth up)",
+   "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
    "Yield curve (10Y-3M) level (-0.64σ, pushing growth down)",
    "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)",
-   "10Y breakeven, 6m change (-0.34σ, pushing inflation down)"
+   "10Y breakeven, 6m change (-0.38σ, pushing inflation down)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
@@ -5773,7 +5773,7 @@
    {
     "topic": "Growth direction",
     "engine": "Sluggish · composite momentum -0.07",
-    "dalio": "Flat now (+0.06σ over 6m) · 50% odds of rising in 6m",
+    "dalio": "Flat now (+0.05σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
    {

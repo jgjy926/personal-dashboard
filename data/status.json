@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T07:48:05+00:00",
+  "generated_at": "2026-12-04T14:44:16+00:00",
   "run": {
-    "trigger": "schedule",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/47060298916"
+    "trigger": "push",
+    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/47357020225"
   },
   "sources": {
     "apims": {
       "result": "ok",
-      "at": "2026-12-03T07:48:05+00:00",
-      "last_ok_at": "2026-12-03T07:48:05+00:00",
+      "at": "2026-12-04T14:44:16+00:00",
+      "last_ok_at": "2026-12-04T14:44:16+00:00",
       "fail_streak": 0,
-      "note": "[fetch_apims] 68/68 stations reporting, as of 2026-12-03T15:00:00+08:00 -> data/apims.json"
+      "note": "[fetch_apims] 68/68 stations reporting, as of 2026-12-04T22:00:00+08:00 -> data/apims.json"
     },
     "aqforecast": {
       "result": "ok",
@@ -21,8 +21,8 @@
     },
     "dalio": {
       "result": "ok",
-      "at": "2026-12-03T07:48:05+00:00",
-      "last_ok_at": "2026-12-03T07:48:05+00:00",
+      "at": "2026-12-04T14:44:16+00:00",
+      "last_ok_at": "2026-12-04T14:44:16+00:00",
       "fail_streak": 0,
       "note": "[dalio] wrote /home/runner/work/personal-dashboard/personal-dashboard/data/dalio_lens.json - 35/35 series; quadrant=reflation -> reflation; debt stage=Deleveraging via nominal growth pressure=0.5"
     },
@@ -42,10 +42,10 @@
     },
     "macro": {
       "result": "ok",
-      "at": "2026-12-03T07:48:05+00:00",
-      "last_ok_at": "2026-12-03T07:48:05+00:00",
+      "at": "2026-12-04T14:44:16+00:00",
+      "last_ok_at": "2026-12-04T14:44:16+00:00",
       "fail_streak": 0,
-      "note": "[fetch_macro] NYFED_SRF: 386 days (latest 2026-12-02, $2.604bn); alert=normal (peak $41.668bn on 2026-11-30)"
+      "note": "[fetch_macro] NYFED_SRF: 385 days (latest 2026-12-04, $0.001bn); alert=normal (peak $41.668bn on 2026-11-30)"
     },
     "pbb": {
       "result": "ok",
@@ -63,8 +63,8 @@
     },
     "treasury": {
       "result": "ok",
-      "at": "2026-12-03T07:48:05+00:00",
-      "last_ok_at": "2026-12-03T07:48:05+00:00",
+      "at": "2026-12-04T14:44:16+00:00",
+      "last_ok_at": "2026-12-04T14:44:16+00:00",
       "fail_streak": 0,
       "note": "[fetch_treasury] upcoming auctions: 0"
     },
