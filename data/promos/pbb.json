@@ -4,7 +4,7 @@
     "bank_name": "Public Bank",
     "kind": "campaign",
     "source": "https://www.pbebank.com/en/promotions/credit-cards-promotions/",
-    "generated_at": "2026-12-03T00:00:00+00:00",
+    "generated_at": "2026-12-04T14:43:42.865Z",
     "today": "2026-12-03",
     "new_today": 1,
     "count": 66,
@@ -32,11 +32,11 @@
       "id": "cc3ce89c58",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "",
+      "period": "1 December 2026 - 31 March 2027",
       "first_seen": "2026-12-03",
       "tnc_link": "https://www.pbebank.com/media/qsidbl4m/tc_pb-mastercard-travel-asia.pdf",
-      "tnc_summary": "",
-      "end_date": ""
+      "tnc_summary": "Buy 1 get 1 Malaysia Airlines air ticket to destinations including China, Taiwan, Hong Kong and Thailand, with booking via Holiday Tours & Travel. Requires minimum accumulative RM10,000 spend on a PB Mastercard credit card. Campaign runs 1 December 2026 to 31 March 2027. Terms and conditions apply.",
+      "end_date": "2027-03-31"
     },
     {
       "title": "Sign Up & Be Rewarded with your new PB & PIB Credit Card",
