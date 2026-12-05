@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T16:42:46+00:00",
+  "generated_at": "2026-12-05T15:49:05+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -2105,7 +2105,7 @@
      },
      {
       "date": "2021-02",
-      "p": 0.392,
+      "p": 0.393,
       "actual": 1
      },
      {
@@ -3055,8 +3055,8 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
-     "value": 0.74,
-     "z": -0.64,
+     "value": 0.72,
+     "z": -0.65,
      "pushing": "down"
     },
     {
@@ -3079,8 +3079,8 @@
      "sid": "BAA10Y",
      "label": "Baa credit spread, 6m change (inverted)",
      "date": "2026-12",
-     "value": 0.02,
-     "z": -0.07,
+     "value": 0.01,
+     "z": -0.05,
      "pushing": "flat"
     }
    ],
@@ -3097,8 +3097,8 @@
      "sid": "T10YIE",
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
-     "value": -0.13,
-     "z": -0.38,
+     "value": -0.15,
+     "z": -0.41,
      "pushing": "down"
     },
     {
@@ -3140,7 +3140,7 @@
    "interest_to_receipts_percentile": 0.796,
    "interest_pct_gdp": 4.02,
    "effective_rate": 3.24,
-   "ten_year_q": 5.05,
+   "ten_year_q": 5.06,
    "r_minus_g": -3.07,
    "deficit_pct_gdp": 5.75,
    "deficit_year": "2025",
@@ -3225,7 +3225,7 @@
    "stage": "Mid — steady",
    "detail": "Credit is growing and policy is steady.",
    "fed_funds_12m_change": 0.0,
-   "bank_credit_yoy": 6.39,
+   "bank_credit_yoy": 6.65,
    "bank_credit_yoy_6m_ago": 6.5,
    "in_recession": false
   },
@@ -5387,7 +5387,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 5.06,
+  "ten_year": 5.07,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5680,8 +5680,8 @@
   "usd_as_of": "2026-11",
   "usd_12m": 1.07,
   "gold_as_of": "2026-12",
-  "gold_12m": -13.03,
-  "gold": 3775.0,
+  "gold_12m": -12.85,
+  "gold": 3783.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5754,15 +5754,15 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
-   "Yield curve (10Y-3M) level (-0.64σ, pushing growth down)",
+   "Yield curve (10Y-3M) level (-0.65σ, pushing growth down)",
    "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)",
-   "10Y breakeven, 6m change (-0.38σ, pushing inflation down)"
+   "10Y breakeven, 6m change (-0.41σ, pushing inflation down)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-04",
+  "engine_as_of": "2026-12-05",
   "rows": [
    {
     "topic": "Cycle position",
