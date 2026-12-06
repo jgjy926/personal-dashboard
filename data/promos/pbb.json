@@ -4,10 +4,10 @@
     "bank_name": "Public Bank",
     "kind": "campaign",
     "source": "https://www.pbebank.com/en/promotions/credit-cards-promotions/",
-    "generated_at": "2026-12-05T00:00:00+00:00",
-    "today": "2026-12-05",
+    "generated_at": "2026-12-06T00:00:00+00:00",
+    "today": "2026-12-06",
     "new_today": 0,
-    "count": 67,
+    "count": 66,
     "note": "Each promo's `image` is the bank's full campaign poster (offer, minimum spend and period are printed on it); tnc_summary/period are read from it and the T&C by summarize_campaign.py or the Console. tnc_link is the authoritative terms."
   },
   "promotions": [
@@ -558,20 +558,6 @@
       "end_date": "2027-07-31"
     },
     {
-      "title": "PB Visa Infinite Privileges: Infinite Tastes Beyond The Menu",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-visa-infinite-privileges-infinite-tastes-beyond-the-menu/",
-      "image": "https://www.pbebank.com/media/qpgkn1yh/infinite-tastes-beyond-menu_wb.jpg",
-      "id": "f8553a1965",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "8 November 2026 (12.00 pm - 3.00 pm); 5 December 2026 (4.30 pm - 9.30 pm)",
-      "first_seen": "2026-10-21",
-      "tnc_link": "https://my.visa.com/sg_en/category/dining/beyond-the-menu",
-      "tnc_summary": "Exclusive chef-led dining experiences for PB Visa Infinite Credit Card holders: Bar.Kar KL 'The Roots of Fire & Water' by Chef ZX Lee, 8 Nov 2026, 12-3pm, RM738 nett; Chipta 11A Curated Dining 'The Canvas of Origins' by Chef Jack and Diane Ong, 5 Dec 2026, 4.30-9.30pm, RM790 nett. Reserve via www.pbebank.com. T&Cs apply.",
-      "summary_source": "",
-      "end_date": "2026-12-05"
-    },
-    {
       "title": "PB Privileges @ Pak Nik Burger",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-pak-nik-burger/",
       "image": "https://www.pbebank.com/media/3dxbhnrf/pak-nik-burger_wb.jpg",
@@ -586,20 +572,6 @@
       "end_date": "2027-09-14"
     },
     {
-      "title": "PB UnionPay SplendorPlus Privileges: Enjoy 1% Cash Back in Mainland China",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-unionpay-splendorplus-privileges-enjoy-1-cash-back-in-mainland-china/",
-      "image": "https://www.pbebank.com/media/x4leevz2/unionpay-splendorplus-china_wb.jpg",
-      "id": "1ebda4db55",
-      "bank": "pbb",
-      "category": "Cashback",
-      "period": "Now - 31 December 2026",
-      "first_seen": "2026-09-22",
-      "tnc_link": "https://www.pbebank.com/media/cdsmeqyp/tc_unionpay-splendorplus-china.pdf",
-      "tnc_summary": "Enjoy 1% cash back on every purchase made in mainland China with a PB UnionPay SplendorPlus Debit Card. Cash back is capped at RM300 per month. Scan the QR code on the poster for additional merchant offers. Terms and conditions apply.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
       "title": "0% Balance Transfer with PB Mastercard Credit Cards",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/0-balance-transfer-with-pb-mastercard-credit-cards-4/",
       "image": "https://www.pbebank.com/media/vokgkq5k/mastercard-balance-transfer151026_wb.jpg",
@@ -610,6 +582,20 @@
       "first_seen": "2026-10-15",
       "tnc_link": "https://www.pbebank.com/media/p0kb04e0/0-mastercard-balance-transfer_tcs_application-form.pdf",
       "tnc_summary": "0% balance transfer for 6 months on PB Mastercard Credit Cards, minimum transfer RM2,000. Apply at pbebank.com (Apply > Balance Transfer > select card), or call 03-2170 8000 / email custsvc@publicbank.com.my to convert.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
+    },
+    {
+      "title": "PB UnionPay SplendorPlus Privileges: Enjoy 1% Cash Back in Mainland China",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-unionpay-splendorplus-privileges-enjoy-1-cash-back-in-mainland-china/",
+      "image": "https://www.pbebank.com/media/x4leevz2/unionpay-splendorplus-china_wb.jpg",
+      "id": "1ebda4db55",
+      "bank": "pbb",
+      "category": "Cashback",
+      "period": "Now - 31 December 2026",
+      "first_seen": "2026-09-22",
+      "tnc_link": "https://www.pbebank.com/media/cdsmeqyp/tc_unionpay-splendorplus-china.pdf",
+      "tnc_summary": "Enjoy 1% cash back on every purchase made in mainland China with a PB UnionPay SplendorPlus Debit Card. Cash back is capped at RM300 per month. Scan the QR code on the poster for additional merchant offers. Terms and conditions apply.",
       "summary_source": "",
       "end_date": "2026-12-31"
     },
@@ -656,20 +642,6 @@
       "end_date": "2027-06-30"
     },
     {
-      "title": "PB Privileges @ Just Pets Megastore",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-just-pets-megastore-1/",
-      "image": "https://www.pbebank.com/media/jhdpo3ni/megastore-pets_wb.jpg",
-      "id": "b628abf67f",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "10 September - 31 December 2026",
-      "first_seen": "2026-09-09",
-      "tnc_link": "https://www.pbebank.com/media/av4hqra5/tc_megastore-pets.pdf",
-      "tnc_summary": "20% off entrance ticket to Just Pets Megastore (Just Farm, Just Cats, Just Dogs) using promo code PBJP20 for PB cardholders. Book via shop.justpets.asia. Terms and conditions apply; full details not accessible from linked PDF.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
       "title": "PB Visa Privileges: 15% OFF on Selected Concert Tickets at Malaysian Philharmonic Orchestra",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-visa-privileges-15-off-on-selected-concert-tickets-at-malaysian-philharmonic-orchestra/",
       "image": "https://www.pbebank.com/media/1ptpxzk2/malaysian-philharmonic-orchestra_wb.jpg",
@@ -680,6 +652,20 @@
       "first_seen": "2026-10-08",
       "tnc_link": "https://www.visa.com.my/en_my/visa-offers-and-perks/dewan-filharmonik-petronas-dfp/174884",
       "tnc_summary": "15% off selected Malaysian Philharmonic Orchestra concert tickets with PB Visa Infinite or PB Visa Signature Credit Card. Use promo code MVISA15 at www.dfp.com.my. Terms and conditions apply.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
+    },
+    {
+      "title": "PB Privileges @ Just Pets Megastore",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-just-pets-megastore-1/",
+      "image": "https://www.pbebank.com/media/jhdpo3ni/megastore-pets_wb.jpg",
+      "id": "b628abf67f",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "10 September - 31 December 2026",
+      "first_seen": "2026-09-09",
+      "tnc_link": "https://www.pbebank.com/media/av4hqra5/tc_megastore-pets.pdf",
+      "tnc_summary": "20% off entrance ticket to Just Pets Megastore (Just Farm, Just Cats, Just Dogs) using promo code PBJP20 for PB cardholders. Book via shop.justpets.asia. Terms and conditions apply; full details not accessible from linked PDF.",
       "summary_source": "",
       "end_date": "2026-12-31"
     },
@@ -726,20 +712,6 @@
       "end_date": "2027-01-31"
     },
     {
-      "title": "PB Privileges at Bateriku",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-bateriku/",
-      "image": "https://www.pbebank.com/media/ry1lgeb2/bateriku_wb.jpg",
-      "id": "4fb12e4059",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "15 August 2026 - 14 August 2027",
-      "first_seen": "2026-09-22",
-      "tnc_link": "https://www.pbebank.com/media/mpbfkht3/tc_bateriku.pdf",
-      "tnc_summary": "Get RM50 off at Bateriku (Astra batteries featured) with PB cards using code PB50. Redeem by walking in to the nearest Bateriku Pitstop, calling the call-out hotline at 011 1600 6008, or booking a battery replacement via the Bateriku Mobile App. Terms and conditions apply.",
-      "summary_source": "",
-      "end_date": "2027-08-14"
-    },
-    {
       "title": "Get RM35 When you Register & Activate your PB SecureSign today!",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/get-rm35-when-you-register-activate-your-pb-securesign-today/",
       "image": "https://www.pbebank.com/media/pinl10xo/pb-securesign-activate_wb.jpg",
@@ -752,6 +724,20 @@
       "tnc_summary": "Get RM35 by registering and activating PB SecureSign and making 2 online transactions of any amount with an eligible PB Visa card. Download the MyPB app, register PB SecureSign in the app, then activate it at a PBB ATM or branch. Terms and conditions apply.",
       "summary_source": "",
       "end_date": "2026-12-31"
+    },
+    {
+      "title": "PB Privileges at Bateriku",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-bateriku/",
+      "image": "https://www.pbebank.com/media/ry1lgeb2/bateriku_wb.jpg",
+      "id": "4fb12e4059",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "15 August 2026 - 14 August 2027",
+      "first_seen": "2026-09-22",
+      "tnc_link": "https://www.pbebank.com/media/mpbfkht3/tc_bateriku.pdf",
+      "tnc_summary": "Get RM50 off at Bateriku (Astra batteries featured) with PB cards using code PB50. Redeem by walking in to the nearest Bateriku Pitstop, calling the call-out hotline at 011 1600 6008, or booking a battery replacement via the Bateriku Mobile App. Terms and conditions apply.",
+      "summary_source": "",
+      "end_date": "2027-08-14"
     },
     {
       "title": "Lazada Double-Digit Days with PB Visa Credit Card",
