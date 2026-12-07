@@ -4,9 +4,9 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-06T00:00:00+00:00",
-    "today": "2026-12-06",
-    "new_today": 0,
+    "generated_at": "2026-12-07T00:00:00+00:00",
+    "today": "2026-12-07",
+    "new_today": 1,
     "count": 329,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
@@ -3327,19 +3327,19 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "1d21b4acf6",
+      "id": "224c6f9960",
       "bank": "uob",
-      "title": "Apple Vacations",
-      "link": "https://www.uob.com.my/personal/promotions/apple-vacations2.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/apple-vacations2/360x240.jpg",
+      "title": "Jewel Changi Airport Singapore",
+      "link": "https://www.uob.com.my/personal/promotions/jewel.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/jewel/360x240.jpg",
       "category": "Travel",
       "subcategory": "Recreational",
-      "period": "2 December 2026 to 6 December 2026",
-      "first_seen": "2026-12-03",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/apple-vacations2.page",
-      "tnc_summary": "Complimentary USD160 Onboard Credit with a minimum spend of RM4,500 on any Disney Cruise booking",
+      "period": "3 November 2026 to 3 January 2027",
+      "first_seen": "2026-12-07",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/jewel.page",
+      "tnc_summary": "Redeem S$10 Jewel Gift Voucher with min. spend S$150 (Max. of 3 same-day receipts) · Redemption is valid at the Redemption Booth at B1 Jewel B1 Atrium, between Birkenstock and ZARA, from 11am to 10pm, daily. Last redemption is at 9:30pm.",
       "summary_source": "bank",
-      "end_date": "2026-12-06"
+      "end_date": "2027-01-03"
     },
     {
       "id": "232c5625f8",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T15:46:31+00:00",
+    "generated_at": "2026-12-07T19:51:33+00:00",
     "sources": {
       "auctions": "TreasuryDirect (upcoming auctions)",
       "results": "TreasuryDirect (auction results)",
@@ -58,6 +58,24 @@
       "coupon": 4.625,
       "median_rate": null,
       "bid_to_cover": 2.37,
+      "allotted_at_high": null,
+      "tendered": null,
+      "accepted": null,
+      "indirect_accepted": null,
+      "direct_accepted": null,
+      "dealer_accepted": null
+    },
+    {
+      "auction_date": "",
+      "issue_date": "2026-12-15",
+      "security_type": "Note",
+      "term": "3-Year",
+      "cusip": "91282CSB8",
+      "stop_rate": 4.819,
+      "investment_rate": null,
+      "coupon": 4.75,
+      "median_rate": null,
+      "bid_to_cover": 2.74,
       "allotted_at_high": null,
       "tendered": null,
       "accepted": null,
