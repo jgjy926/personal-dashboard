@@ -4,13 +4,28 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-07T00:00:00+00:00",
-    "today": "2026-12-07",
-    "new_today": 1,
-    "count": 329,
+    "generated_at": "2026-12-08T00:00:00+00:00",
+    "today": "2026-12-08",
+    "new_today": 2,
+    "count": 331,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
+    {
+      "id": "57aacb0535",
+      "bank": "uob",
+      "title": "Pullman Kuching",
+      "link": "https://www.uob.com.my/personal/promotions/pullman-kuching-culina.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/pullman-kuching-culina/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "1 December 2026 to 31 March 2027",
+      "first_seen": "2026-12-08",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/pullman-kuching-culina.page",
+      "tnc_summary": "25% off total bill",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
     {
       "id": "57ac7ab06e",
       "bank": "uob",
@@ -3340,6 +3355,21 @@
       "tnc_summary": "Redeem S$10 Jewel Gift Voucher with min. spend S$150 (Max. of 3 same-day receipts) · Redemption is valid at the Redemption Booth at B1 Jewel B1 Atrium, between Birkenstock and ZARA, from 11am to 10pm, daily. Last redemption is at 9:30pm.",
       "summary_source": "bank",
       "end_date": "2027-01-03"
+    },
+    {
+      "id": "40876e2e9e",
+      "bank": "uob",
+      "title": "Pullman Kuching",
+      "link": "https://www.uob.com.my/personal/promotions/pullman-kuching.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/pullman-kuching/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "1 December 2026 to 31 March 2027",
+      "first_seen": "2026-12-08",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/pullman-kuching.page",
+      "tnc_summary": "15% off total bill · 10% off Best Available Rates",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
     },
     {
       "id": "232c5625f8",
