@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "campaign",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-08T00:00:00+00:00",
-    "today": "2026-12-08",
-    "new_today": 0,
-    "count": 4,
+    "generated_at": "2026-12-09T00:00:00+00:00",
+    "today": "2026-12-09",
+    "new_today": 1,
+    "count": 5,
     "note": "UOB's featured card campaigns. tnc_summary is written from the banner + T&C by summarize_campaign.py or the Console."
   },
   "promotions": [
@@ -54,6 +54,20 @@
       "tnc_link": "",
       "tnc_summary": "The attached image for this promo is a decorative banner (gift box, plane, travel scene) with no readable offer, minimum spend, criteria or campaign dates, so the 'up to 35% off' terms could not be verified from it. The linked T&C page could not be fetched because the URL is not on the session allowlist. Please send the poster or the T&C text to complete this entry.",
       "summary_source": "",
+      "end_date": ""
+    },
+    {
+      "id": "b9d78d5f0c",
+      "bank": "uob",
+      "title": "Capture magical moments with UOB Cards",
+      "desc": "Spend and redeem a limited-edition Leica SOFORT 2 | Disney Cruise Line camera set (worth SGD1,100). T&C apply",
+      "link": "https://go.uob.com/DisneyMY",
+      "image": "https://www.uob.com.sg/assets/web-resources/general/images/uob-right-by-you-1200x630.jpg",
+      "category": "Credit Card",
+      "period": "",
+      "first_seen": "2026-12-09",
+      "tnc_link": "",
+      "tnc_summary": "",
       "end_date": ""
     },
     {

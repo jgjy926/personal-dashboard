@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T18:47:45+00:00",
+  "generated_at": "2026-12-09T21:22:10+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3055,8 +3055,8 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
-     "value": 0.71,
-     "z": -0.66,
+     "value": 0.69,
+     "z": -0.67,
      "pushing": "down"
     },
     {
@@ -3113,8 +3113,8 @@
      "sid": "DCOILWTICO",
      "label": "WTI oil, 6m % change",
      "date": "2026-12",
-     "value": 2.26,
-     "z": -0.12,
+     "value": 0.57,
+     "z": -0.19,
      "pushing": "flat"
     }
    ],
@@ -5392,7 +5392,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 5.05,
+  "ten_year": 5.04,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5685,8 +5685,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 3.57,
   "gold_as_of": "2026-12",
-  "gold_12m": -12.57,
-  "gold": 3796.0,
+  "gold_12m": -11.06,
+  "gold": 3861.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5759,7 +5759,7 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
-   "Yield curve (10Y-3M) level (-0.66σ, pushing growth down)",
+   "Yield curve (10Y-3M) level (-0.67σ, pushing growth down)",
    "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)",
    "10Y breakeven, 6m change (-0.42σ, pushing inflation down)"
   ],
@@ -5767,7 +5767,7 @@
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-08",
+  "engine_as_of": "2026-12-09",
   "rows": [
    {
     "topic": "Cycle position",
