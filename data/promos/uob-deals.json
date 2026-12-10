@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-09T00:00:00+00:00",
-    "today": "2026-12-09",
+    "generated_at": "2026-12-10T00:00:00+00:00",
+    "today": "2026-12-10",
     "new_today": 2,
-    "count": 333,
+    "count": 335,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
@@ -2260,6 +2260,36 @@
       "tnc_summary": "10% off with a minimum spend of RM100",
       "summary_source": "bank",
       "end_date": "2026-12-31"
+    },
+    {
+      "id": "1649f8ca42",
+      "bank": "uob",
+      "title": "Sa Sa Malaysia",
+      "link": "https://www.uob.com.my/personal/promotions/sasa-malaysia.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/sasa-malaysia/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 December 2026 to 31 March 2027",
+      "first_seen": "2026-12-10",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/sasa-malaysia.page",
+      "tnc_summary": "Mastercard Exclusive · Enjoy RM10 off with a minimum spend of RM80 in a single receipt at Sa Sa Malaysia",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "96ecfbf39f",
+      "bank": "uob",
+      "title": "Guardian Malaysia",
+      "link": "https://www.uob.com.my/personal/promotions/guardian.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/guardian/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 December 2026 to 31 March 2027",
+      "first_seen": "2026-12-10",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/guardian.page",
+      "tnc_summary": "Mastercard Exclusive · Enjoy RM20 off with a minimum spend of RM120 in a single receipt in-stores at Guardian Malaysia in-stores. · Terms and conditions apply.",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
     },
     {
       "id": "fa07e14562",

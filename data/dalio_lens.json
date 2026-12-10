@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T21:22:10+00:00",
+  "generated_at": "2026-12-10T23:05:39+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -25,8 +25,8 @@
    "inflation_level": 3.61,
    "core_pce_yoy": 3.26,
    "core_pce_as_of": "2026-10",
-   "cpi_yoy": 3.95,
-   "cpi_as_of": "2026-10",
+   "cpi_yoy": 3.73,
+   "cpi_as_of": "2026-11",
    "months_in_quadrant": 1
   },
   "trail": [
@@ -1814,7 +1814,7 @@
     },
     "coefficients": [
      -0.226,
-     1.617,
+     1.616,
      -0.001
     ],
     "history": [
@@ -2040,7 +2040,7 @@
      },
      {
       "date": "2020-01",
-      "p": 0.324,
+      "p": 0.325,
       "actual": 0
      },
      {
@@ -2105,7 +2105,7 @@
      },
      {
       "date": "2021-02",
-      "p": 0.393,
+      "p": 0.392,
       "actual": 1
      },
      {
@@ -2185,7 +2185,7 @@
      },
      {
       "date": "2022-06",
-      "p": 0.55,
+      "p": 0.551,
       "actual": 0
      },
      {
@@ -2285,7 +2285,7 @@
      },
      {
       "date": "2024-02",
-      "p": 0.311,
+      "p": 0.312,
       "actual": 0
      },
      {
@@ -2345,7 +2345,7 @@
      },
      {
       "date": "2025-02",
-      "p": 0.364,
+      "p": 0.365,
       "actual": 0
      },
      {
@@ -2355,7 +2355,7 @@
      },
      {
       "date": "2025-04",
-      "p": 0.287,
+      "p": 0.288,
       "actual": 0
      },
      {
@@ -2622,7 +2622,7 @@
      },
      {
       "date": "2019-05",
-      "p": 0.368,
+      "p": 0.369,
       "actual": 0
      },
      {
@@ -3055,8 +3055,8 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
-     "value": 0.69,
-     "z": -0.67,
+     "value": 0.66,
+     "z": -0.7,
      "pushing": "down"
     },
     {
@@ -3070,9 +3070,9 @@
     {
      "sid": "ICSA",
      "label": "Initial jobless claims, YoY (inverted)",
-     "date": "2026-11",
-     "value": -12.77,
-     "z": 0.22,
+     "date": "2026-12",
+     "value": -11.97,
+     "z": 0.21,
      "pushing": "flat"
     },
     {
@@ -3080,7 +3080,7 @@
      "label": "Baa credit spread, 6m change (inverted)",
      "date": "2026-12",
      "value": 0.02,
-     "z": -0.06,
+     "z": -0.07,
      "pushing": "flat"
     }
    ],
@@ -3097,8 +3097,8 @@
      "sid": "T10YIE",
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
-     "value": -0.15,
-     "z": -0.42,
+     "value": -0.16,
+     "z": -0.43,
      "pushing": "down"
     },
     {
@@ -3140,7 +3140,7 @@
    "interest_to_receipts_percentile": 0.796,
    "interest_pct_gdp": 4.02,
    "effective_rate": 3.24,
-   "ten_year_q": 5.05,
+   "ten_year_q": 5.04,
    "r_minus_g": -3.07,
    "deficit_pct_gdp": 5.75,
    "deficit_year": "2025",
@@ -5392,7 +5392,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 5.04,
+  "ten_year": 5.02,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5685,8 +5685,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 3.57,
   "gold_as_of": "2026-12",
-  "gold_12m": -11.06,
-  "gold": 3861.0,
+  "gold_12m": -14.64,
+  "gold": 3705.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5759,15 +5759,15 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
-   "Yield curve (10Y-3M) level (-0.67σ, pushing growth down)",
+   "Yield curve (10Y-3M) level (-0.7σ, pushing growth down)",
    "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)",
-   "10Y breakeven, 6m change (-0.42σ, pushing inflation down)"
+   "10Y breakeven, 6m change (-0.43σ, pushing inflation down)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-09",
+  "engine_as_of": "2026-12-10",
   "rows": [
    {
     "topic": "Cycle position",
