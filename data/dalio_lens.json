@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T23:05:39+00:00",
+  "generated_at": "2026-12-11T23:45:48+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3055,8 +3055,8 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
-     "value": 0.66,
-     "z": -0.7,
+     "value": 0.64,
+     "z": -0.71,
      "pushing": "down"
     },
     {
@@ -3098,7 +3098,7 @@
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
      "value": -0.16,
-     "z": -0.43,
+     "z": -0.45,
      "pushing": "down"
     },
     {
@@ -3225,8 +3225,8 @@
    "stage": "Mid — steady",
    "detail": "Credit is growing and policy is steady.",
    "fed_funds_12m_change": 0.0,
-   "bank_credit_yoy": 6.65,
-   "bank_credit_yoy_6m_ago": 6.5,
+   "bank_credit_yoy": 6.5,
+   "bank_credit_yoy_6m_ago": 6.55,
    "in_recession": false
   },
   "history": {
@@ -5392,7 +5392,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 5.02,
+  "ten_year": 5.01,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5685,8 +5685,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 3.57,
   "gold_as_of": "2026-12",
-  "gold_12m": -14.64,
-  "gold": 3705.0,
+  "gold_12m": -13.54,
+  "gold": 3753.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5759,15 +5759,15 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
-   "Yield curve (10Y-3M) level (-0.7σ, pushing growth down)",
+   "Yield curve (10Y-3M) level (-0.71σ, pushing growth down)",
    "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)",
-   "10Y breakeven, 6m change (-0.43σ, pushing inflation down)"
+   "10Y breakeven, 6m change (-0.45σ, pushing inflation down)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-10",
+  "engine_as_of": "2026-12-11",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5777,7 +5777,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.08",
+    "engine": "Sluggish · composite momentum -0.11",
     "dalio": "Flat now (+0.05σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },

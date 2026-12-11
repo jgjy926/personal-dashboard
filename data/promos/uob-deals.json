@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-10T00:00:00+00:00",
-    "today": "2026-12-10",
-    "new_today": 2,
-    "count": 335,
+    "generated_at": "2026-12-11T00:00:00+00:00",
+    "today": "2026-12-11",
+    "new_today": 1,
+    "count": 336,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
@@ -2260,6 +2260,21 @@
       "tnc_summary": "10% off with a minimum spend of RM100",
       "summary_source": "bank",
       "end_date": "2026-12-31"
+    },
+    {
+      "id": "366427cb35",
+      "bank": "uob",
+      "title": "Sephora Malaysia",
+      "link": "https://www.uob.com.my/personal/promotions/sephora.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/sephora/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "Online",
+      "period": "1 December 2026 to 31 January 2027",
+      "first_seen": "2026-12-11",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/sephora.page",
+      "tnc_summary": "Mastercard Exclusive · Enjoy RM50 off with a minimum spend of RM350 in a single receipt at Sephora Online Malaysia. Valid for Sephora Beauty Pass Members only.",
+      "summary_source": "bank",
+      "end_date": "2027-01-31"
     },
     {
       "id": "1649f8ca42",
