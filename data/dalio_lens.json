@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T01:47:42+00:00",
+  "generated_at": "2026-12-12T22:29:42+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -5685,8 +5685,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 3.57,
   "gold_as_of": "2026-12",
-  "gold_12m": -13.54,
-  "gold": 3753.0,
+  "gold_12m": -13.76,
+  "gold": 3744.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5767,7 +5767,7 @@
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-11",
+  "engine_as_of": "2026-12-12",
   "rows": [
    {
     "topic": "Cycle position",
