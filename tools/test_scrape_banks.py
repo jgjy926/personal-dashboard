@@ -95,6 +95,16 @@ class TestUobFeatured(unittest.TestCase):
                          ["plain.page", "blank-name.page", "named.page"])
 
 
+class TestUobNotMalaysian(unittest.TestCase):
+    def test_link_that_lands_on_another_market(self):
+        self.assertIn("uob.com.sg", uob.not_malaysian("https://www.uob.com.sg/general/index.page"))
+        self.assertIn("uobgroup.com", uob.not_malaysian("https://www.uobgroup.com/uobgroup/default.page"))
+
+    def test_malaysian_campaign(self):
+        self.assertEqual(uob.not_malaysian(
+            "https://www.uob.com.my/personal/promotions/japanese-cuisine.page"), "")
+
+
 class TestUobStillRunning(unittest.TestCase):
     TODAY = "2026-11-01"
     PRIOR = {"on": {"id": "on", "link": "u/on", "end_date": "2027-11-30"},
