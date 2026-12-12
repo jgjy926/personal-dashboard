@@ -34,7 +34,7 @@ import html as htmllib
 import re
 import sys
 from datetime import date
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 try:
     import requests
@@ -98,6 +98,22 @@ def featured_links(landing_html: str) -> list[dict]:
     return out
 
 
+# The landing page sometimes carries a tile staged for another UOB market: e.g. on
+# 2026-12-09 "Capture magical moments with UOB Cards" (a Singapore campaign) whose
+# go.uob.com/DisneyMY shortlink was never set up and so bounced to uobgroup.com and
+# on to uob.com.sg. A tile whose link leaves uob.com.my is not a Malaysian campaign.
+_MY_HOST = re.compile(r"(^|\.)uob\.com\.my$", re.I)
+
+
+def not_malaysian(final_url: str) -> str:
+    """Why a featured tile is not a UOB Malaysia campaign, or "" when it is:
+    its link ends up outside uob.com.my."""
+    host = urlsplit(final_url or "").hostname or ""
+    if host and not _MY_HOST.search(host):
+        return f"link lands on {host}"
+    return ""
+
+
 def parse_campaign(page_html: str) -> dict:
     soup = BeautifulSoup(page_html, "html.parser")
     meta = lambda prop: (soup.find("meta", property=prop) or {}).get("content", "")  # noqa: E731
@@ -142,11 +158,20 @@ def scrape_campaigns(session, today: str) -> list[dict]:
     if not featured:   # a layout change, not an empty campaign list: leave the feed alone
         return []
     for f in featured:
+        final_url = f["link"]
         try:
-            c = parse_campaign(_get(session, f["link"]))
+            r = session.get(f["link"], headers=HEADERS, timeout=60)
+            r.raise_for_status()
+            r.encoding = "utf-8"
+            final_url = r.url
+            c = parse_campaign(r.text)
         except Exception as e:  # noqa: BLE001
             print(f"   ! {f['link']}: {type(e).__name__}")
             c = {"title": "", "image": "", "tnc_link": "", "period": ""}
+        why = not_malaysian(final_url)
+        if why:
+            print(f"   - skip {f['link']}  {f['title'][:50]} [not a UOB Malaysia campaign: {why}]")
+            continue
         pid = promo_id(f["link"])
         title = f["title"] or c["title"]
         promos.append({

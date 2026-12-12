@@ -7,25 +7,10 @@
     "generated_at": "2026-12-11T00:00:00+00:00",
     "today": "2026-12-11",
     "new_today": 0,
-    "count": 5,
+    "count": 4,
     "note": "UOB's featured card campaigns. tnc_summary is written from the banner + T&C by summarize_campaign.py or the Console."
   },
   "promotions": [
-    {
-      "id": "b9d78d5f0c",
-      "bank": "uob",
-      "title": "Capture magical moments with UOB Cards",
-      "desc": "Spend and redeem a limited-edition Leica SOFORT 2 | Disney Cruise Line camera set (worth SGD1,100). T&C apply",
-      "link": "https://go.uob.com/DisneyMY",
-      "image": "https://www.uob.com.sg/assets/web-resources/general/images/uob-right-by-you-1200x630.jpg",
-      "category": "Credit Card",
-      "period": "",
-      "first_seen": "2026-12-09",
-      "tnc_link": "",
-      "tnc_summary": "",
-      "summary_source": "",
-      "end_date": ""
-    },
     {
       "id": "83e8f0c93f",
       "bank": "uob",
