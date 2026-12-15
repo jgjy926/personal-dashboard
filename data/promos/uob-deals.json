@@ -4,13 +4,28 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-13T00:00:00+00:00",
-    "today": "2026-12-13",
-    "new_today": 0,
-    "count": 336,
+    "generated_at": "2026-12-15T00:00:00+00:00",
+    "today": "2026-12-15",
+    "new_today": 2,
+    "count": 337,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
+    {
+      "id": "919396738e",
+      "bank": "uob",
+      "title": "Exclusive access to dining experiences at Marina Bay Sands",
+      "link": "https://www.uob.com.my/personal/promotions/marina-bay-sands-culinary.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/marina-bay-sands-culinary/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "14 December 2026 to 31 March 2027",
+      "first_seen": "2026-12-15",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/marina-bay-sands-culinary.page",
+      "tnc_summary": "A Moment to Savour at Marina Bay",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
     {
       "id": "57aacb0535",
       "bank": "uob",
@@ -880,21 +895,6 @@
       "tnc_summary": "Buy 1, and get 1 complimentary Signature Kopi/Teh every Wednesday",
       "summary_source": "bank",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "5399dd3199",
-      "bank": "uob",
-      "title": "Tea Garden",
-      "link": "https://www.uob.com.my/personal/promotions/tea-garden.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/tea-garden/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "15 September 2026 to 14 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/tea-garden.page",
-      "tnc_summary": "Complimentary Siew Mai with a min. spend of RM80",
-      "summary_source": "bank",
-      "end_date": "2026-12-14"
     },
     {
       "id": "baaadfdcfa",
@@ -2260,6 +2260,21 @@
       "tnc_summary": "10% off with a minimum spend of RM100",
       "summary_source": "bank",
       "end_date": "2026-12-31"
+    },
+    {
+      "id": "3d651417a8",
+      "bank": "uob",
+      "title": "Levive Labs",
+      "link": "https://www.uob.com.my/personal/promotions/levive-labs.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/levive-labs/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "Online",
+      "period": "15 December 2026 to 31 May 2027",
+      "first_seen": "2026-12-15",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/levive-labs.page",
+      "tnc_summary": "20% off with a minimum spend of RM300 · Terms and conditions apply.",
+      "summary_source": "bank",
+      "end_date": "2027-05-31"
     },
     {
       "id": "366427cb35",

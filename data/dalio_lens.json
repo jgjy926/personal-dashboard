@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T21:56:58+00:00",
+  "generated_at": "2026-12-15T02:09:14+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -1814,7 +1814,7 @@
     },
     "coefficients": [
      -0.226,
-     1.616,
+     1.617,
      -0.001
     ],
     "history": [
@@ -2230,7 +2230,7 @@
      },
      {
       "date": "2023-03",
-      "p": 0.18,
+      "p": 0.181,
       "actual": 1
      },
      {
@@ -3055,8 +3055,8 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
-     "value": 0.64,
-     "z": -0.71,
+     "value": 0.63,
+     "z": -0.73,
      "pushing": "down"
     },
     {
@@ -3079,12 +3079,20 @@
      "sid": "BAA10Y",
      "label": "Baa credit spread, 6m change (inverted)",
      "date": "2026-12",
-     "value": 0.02,
-     "z": -0.07,
+     "value": 0.03,
+     "z": -0.08,
      "pushing": "flat"
     }
    ],
    "inflation_components": [
+    {
+     "sid": "T10YIE",
+     "label": "10Y breakeven, 6m change",
+     "date": "2026-12",
+     "value": -0.17,
+     "z": -0.46,
+     "pushing": "down"
+    },
     {
      "sid": "PCEPILFE",
      "label": "Core PCE 3m annualised minus YoY",
@@ -3092,14 +3100,6 @@
      "value": 0.36,
      "z": 0.46,
      "pushing": "up"
-    },
-    {
-     "sid": "T10YIE",
-     "label": "10Y breakeven, 6m change",
-     "date": "2026-12",
-     "value": -0.16,
-     "z": -0.45,
-     "pushing": "down"
     },
     {
      "sid": "M2SL",
@@ -3140,7 +3140,7 @@
    "interest_to_receipts_percentile": 0.796,
    "interest_pct_gdp": 4.02,
    "effective_rate": 3.24,
-   "ten_year_q": 5.04,
+   "ten_year_q": 5.03,
    "r_minus_g": -3.07,
    "deficit_pct_gdp": 5.75,
    "deficit_year": "2025",
@@ -5392,7 +5392,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 5.01,
+  "ten_year": 5.0,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5683,10 +5683,10 @@
  "external": {
   "available": true,
   "usd_as_of": "2026-12",
-  "usd_12m": 3.57,
+  "usd_12m": 3.74,
   "gold_as_of": "2026-12",
-  "gold_12m": -13.76,
-  "gold": 3744.0,
+  "gold_12m": -14.97,
+  "gold": 3691.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5759,15 +5759,15 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
-   "Yield curve (10Y-3M) level (-0.71σ, pushing growth down)",
-   "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)",
-   "10Y breakeven, 6m change (-0.45σ, pushing inflation down)"
+   "Yield curve (10Y-3M) level (-0.73σ, pushing growth down)",
+   "10Y breakeven, 6m change (-0.46σ, pushing inflation down)",
+   "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-13",
+  "engine_as_of": "2026-12-15",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5777,7 +5777,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.11",
+    "engine": "Sluggish · composite momentum -0.10",
     "dalio": "Flat now (+0.05σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
