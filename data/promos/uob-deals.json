@@ -4,13 +4,43 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-15T00:00:00+00:00",
-    "today": "2026-12-15",
+    "generated_at": "2026-12-16T00:00:00+00:00",
+    "today": "2026-12-16",
     "new_today": 2,
-    "count": 337,
+    "count": 338,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
+    {
+      "id": "034aeaa103",
+      "bank": "uob",
+      "title": "Intercontinental Kuala Lumpur",
+      "link": "https://www.uob.com.my/personal/promotions/intercontinental-kl-20percent.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/intercontinental-kl-20percent/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "15 December 2026 to 31 March 2027",
+      "first_seen": "2026-12-16",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/intercontinental-kl-20percent.page",
+      "tnc_summary": "20% off total dining bill",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "927aee1265",
+      "bank": "uob",
+      "title": "Wyndham Acmar Klang Hotel",
+      "link": "https://www.uob.com.my/personal/promotions/wyndham-acmar-klang-buffet.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/wyndham-acmar-klang-buffet/360x240.gif",
+      "category": "Dining",
+      "subcategory": "Hotel Dining",
+      "period": "15 December 2026 to 31 March 2027",
+      "first_seen": "2026-12-16",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/wyndham-acmar-klang-buffet.page",
+      "tnc_summary": "20% off Adult Barbeque Dinner Buffet",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
+    },
     {
       "id": "919396738e",
       "bank": "uob",
@@ -117,21 +147,6 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "675ff51c6c",
-      "bank": "uob",
-      "title": "Dragon-i Group",
-      "link": "https://www.uob.com.my/personal/promotions/dragon-i-group.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/dragon-i-group/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Asian",
-      "period": "1 December 2026 to 20 February 2027",
-      "first_seen": "2026-11-24",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/dragon-i-group.page",
-      "tnc_summary": "RM40 off with purchase of RM328nett Treasure Pot voucher",
-      "summary_source": "bank",
-      "end_date": "2027-02-20"
-    },
-    {
       "id": "a6fa2a6004",
       "bank": "uob",
       "title": "Hai Kah Lang",
@@ -175,6 +190,21 @@
       "tnc_summary": "Complimentary Deep-fried Beancurd Shrimp Rolls with a min. spend of RM150",
       "summary_source": "bank",
       "end_date": "2027-03-31"
+    },
+    {
+      "id": "675ff51c6c",
+      "bank": "uob",
+      "title": "Dragon-i Group",
+      "link": "https://www.uob.com.my/personal/promotions/dragon-i-group.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/dragon-i-group/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Asian",
+      "period": "1 December 2026 to 20 February 2027",
+      "first_seen": "2026-11-24",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/dragon-i-group.page",
+      "tnc_summary": "RM40 off with purchase of RM328nett Prosperity Reunion Treasure Pot voucher",
+      "summary_source": "bank",
+      "end_date": "2027-02-20"
     },
     {
       "id": "5c1d221ab7",
@@ -4885,21 +4915,6 @@
       "tnc_summary": "Exclusive first trial offer for UOB Cardmembers · Pico Laser / Cells Laser / Carbon Peel Laser at RM99 (Normal Price: RM388); OR · 10 Sono Nano Bubble at RM199 (Normal Price: RM428) with a complimentary AI face scan and consultation worth RM99.",
       "summary_source": "bank",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "79f14fa52e",
-      "bank": "uob",
-      "title": "OpenBay",
-      "link": "https://www.uob.com.my/personal/promotions/open-bay.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/open-bay/360x240.jpg",
-      "category": "Lifestyle",
-      "subcategory": "Wellness",
-      "period": "Now to 14 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/open-bay.page",
-      "tnc_summary": "Visa Exclusive · Up to 15% off at leading health screening centers, dental clinics, wellness clinics, beauty and dermatology specialists, and top spas in Korea.",
-      "summary_source": "bank",
-      "end_date": "2026-12-14"
     },
     {
       "id": "ede9f0ff01",

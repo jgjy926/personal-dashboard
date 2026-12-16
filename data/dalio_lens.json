@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T02:09:14+00:00",
+  "generated_at": "2026-12-16T02:32:28+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3055,8 +3055,8 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
-     "value": 0.63,
-     "z": -0.73,
+     "value": 0.61,
+     "z": -0.74,
      "pushing": "down"
     },
     {
@@ -3080,7 +3080,7 @@
      "label": "Baa credit spread, 6m change (inverted)",
      "date": "2026-12",
      "value": 0.03,
-     "z": -0.08,
+     "z": -0.09,
      "pushing": "flat"
     }
    ],
@@ -3090,7 +3090,7 @@
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
      "value": -0.17,
-     "z": -0.46,
+     "z": -0.47,
      "pushing": "down"
     },
     {
@@ -5392,7 +5392,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 5.0,
+  "ten_year": 4.98,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5685,8 +5685,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 3.74,
   "gold_as_of": "2026-12",
-  "gold_12m": -14.97,
-  "gold": 3691.0,
+  "gold_12m": -14.89,
+  "gold": 3695.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5759,15 +5759,15 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
-   "Yield curve (10Y-3M) level (-0.73σ, pushing growth down)",
-   "10Y breakeven, 6m change (-0.46σ, pushing inflation down)",
+   "Yield curve (10Y-3M) level (-0.74σ, pushing growth down)",
+   "10Y breakeven, 6m change (-0.47σ, pushing inflation down)",
    "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-15",
+  "engine_as_of": "2026-12-16",
   "rows": [
    {
     "topic": "Cycle position",
