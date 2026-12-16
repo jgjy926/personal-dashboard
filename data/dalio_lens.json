@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T02:32:28+00:00",
+  "generated_at": "2026-12-16T17:27:58+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -16,7 +16,7 @@
    "growth": "up",
    "inflation": "up",
    "as_of": "2026-10",
-   "growth_momentum": 0.054,
+   "growth_momentum": 0.059,
    "inflation_momentum": 0.304,
    "growth_word": "flat",
    "inflation_word": "rising",
@@ -158,19 +158,19 @@
    },
    {
     "date": "2026-08",
-    "g": -0.01,
+    "g": -0.008,
     "i": 0.493,
     "q": "stagflation"
    },
    {
     "date": "2026-09",
-    "g": -0.009,
+    "g": -0.005,
     "i": 0.408,
     "q": "stagflation"
    },
    {
     "date": "2026-10",
-    "g": 0.054,
+    "g": 0.059,
     "i": 0.304,
     "q": "reflation"
    }
@@ -278,7 +278,7 @@
    },
    {
     "date": "2001-09",
-    "g": -0.69,
+    "g": -0.691,
     "i": -0.465
    },
    {
@@ -738,7 +738,7 @@
    },
    {
     "date": "2009-05",
-    "g": -1.138,
+    "g": -1.139,
     "i": -2.396
    },
    {
@@ -758,7 +758,7 @@
    },
    {
     "date": "2009-09",
-    "g": -0.176,
+    "g": -0.175,
     "i": -0.804
    },
    {
@@ -778,7 +778,7 @@
    },
    {
     "date": "2010-01",
-    "g": 0.466,
+    "g": 0.467,
     "i": 2.327
    },
    {
@@ -818,7 +818,7 @@
    },
    {
     "date": "2010-09",
-    "g": 1.145,
+    "g": 1.146,
     "i": -0.738
    },
    {
@@ -963,7 +963,7 @@
    },
    {
     "date": "2013-02",
-    "g": -0.06,
+    "g": -0.061,
     "i": 0.053
    },
    {
@@ -1463,7 +1463,7 @@
    },
    {
     "date": "2021-06",
-    "g": 3.179,
+    "g": 3.18,
     "i": 2.754
    },
    {
@@ -1773,17 +1773,17 @@
    },
    {
     "date": "2026-08",
-    "g": -0.01,
+    "g": -0.008,
     "i": 0.493
    },
    {
     "date": "2026-09",
-    "g": -0.009,
+    "g": -0.005,
     "i": 0.408
    },
    {
     "date": "2026-10",
-    "g": 0.054,
+    "g": 0.059,
     "i": 0.304
    }
   ],
@@ -1804,7 +1804,7 @@
     "method": "persistence",
     "p_model": 0.522,
     "lead": 0.19,
-    "momentum": 0.054,
+    "momentum": 0.059,
     "skill": {
      "n": 316,
      "hit_rate": 0.617,
@@ -1814,7 +1814,7 @@
     },
     "coefficients": [
      -0.226,
-     1.617,
+     1.616,
      -0.001
     ],
     "history": [
@@ -2080,7 +2080,7 @@
      },
      {
       "date": "2020-09",
-      "p": 0.149,
+      "p": 0.148,
       "actual": 1
      },
      {
@@ -2185,7 +2185,7 @@
      },
      {
       "date": "2022-06",
-      "p": 0.551,
+      "p": 0.55,
       "actual": 0
      },
      {
@@ -5685,8 +5685,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 3.74,
   "gold_as_of": "2026-12",
-  "gold_12m": -14.89,
-  "gold": 3695.0,
+  "gold_12m": -16.01,
+  "gold": 3646.0,
   "foreign_share": 23.9,
   "foreign_share_5y_change": -1.1,
   "read": "No external stress signal from the dollar, gold or foreign holdings."
@@ -5777,8 +5777,8 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.10",
-    "dalio": "Flat now (+0.05σ over 6m) · 50% odds of rising in 6m",
+    "engine": "Sluggish · composite momentum -0.11",
+    "dalio": "Flat now (+0.06σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
    {
