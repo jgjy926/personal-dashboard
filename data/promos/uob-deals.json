@@ -4,13 +4,28 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-17T00:00:00+00:00",
-    "today": "2026-12-17",
+    "generated_at": "2026-12-18T00:00:00+00:00",
+    "today": "2026-12-18",
     "new_today": 3,
-    "count": 341,
+    "count": 344,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
+    {
+      "id": "f307970cd7",
+      "bank": "uob",
+      "title": "Christoph's",
+      "link": "https://www.uob.com.my/personal/promotions/christophs.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/christophs/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "1 November 2026 to 28 February 2027",
+      "first_seen": "2026-12-18",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/christophs.page",
+      "tnc_summary": "10% off with a minimum spend of RM300",
+      "summary_source": "bank",
+      "end_date": "2027-02-28"
+    },
     {
       "id": "9cd3949bca",
       "bank": "uob",
@@ -2337,6 +2352,21 @@
       "end_date": "2026-12-31"
     },
     {
+      "id": "4ebab6c509",
+      "bank": "uob",
+      "title": "Vivo Malaysia",
+      "link": "https://www.uob.com.my/personal/promotions/vivo.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/vivo/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "15 December 2026 to 28 February 2027",
+      "first_seen": "2026-12-18",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/vivo.page",
+      "tnc_summary": "RM100 off vivo V80 series",
+      "summary_source": "bank",
+      "end_date": "2027-02-28"
+    },
+    {
       "id": "3d651417a8",
       "bank": "uob",
       "title": "Levive Labs",
@@ -3505,6 +3535,21 @@
       "tnc_summary": "12% off with a minimum spend of RM250 (capped at RM100) · Promo code: UOBZAL2026",
       "summary_source": "bank",
       "end_date": "2026-12-31"
+    },
+    {
+      "id": "3424b4084b",
+      "bank": "uob",
+      "title": "1975 Avenue & Hotel",
+      "link": "https://www.uob.com.my/personal/promotions/1975-avenue-hotel.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/1975-avenue-hotel/360x240.jpg",
+      "category": "Travel",
+      "subcategory": "Hotel",
+      "period": "15 December 2026 to 31 March 2027",
+      "first_seen": "2026-12-18",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/1975-avenue-hotel.page",
+      "tnc_summary": "15% off Best Available Room Rates",
+      "summary_source": "bank",
+      "end_date": "2027-03-31"
     },
     {
       "id": "224c6f9960",

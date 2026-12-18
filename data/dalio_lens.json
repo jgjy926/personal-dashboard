@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T13:26:45+00:00",
+  "generated_at": "2026-12-18T13:02:44+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -1813,7 +1813,7 @@
      "test_from": "2000-01"
     },
     "coefficients": [
-     -0.226,
+     -0.227,
      1.616,
      -0.001
     ],
@@ -1845,12 +1845,12 @@
      },
      {
       "date": "2016-10",
-      "p": 0.419,
+      "p": 0.418,
       "actual": 1
      },
      {
       "date": "2016-11",
-      "p": 0.414,
+      "p": 0.413,
       "actual": 1
      },
      {
@@ -2160,7 +2160,7 @@
      },
      {
       "date": "2022-01",
-      "p": 0.673,
+      "p": 0.672,
       "actual": 0
      },
      {
@@ -2185,7 +2185,7 @@
      },
      {
       "date": "2022-06",
-      "p": 0.551,
+      "p": 0.55,
       "actual": 0
      },
      {
@@ -2345,7 +2345,7 @@
      },
      {
       "date": "2025-02",
-      "p": 0.365,
+      "p": 0.364,
       "actual": 0
      },
      {
@@ -3052,6 +3052,14 @@
      "pushing": "up"
     },
     {
+     "sid": "PERMIT",
+     "label": "Building permits, YoY",
+     "date": "2026-11",
+     "value": -15.77,
+     "z": -0.85,
+     "pushing": "down"
+    },
+    {
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
@@ -3060,27 +3068,19 @@
      "pushing": "down"
     },
     {
-     "sid": "PERMIT",
-     "label": "Building permits, YoY",
-     "date": "2026-10",
-     "value": -8.53,
-     "z": -0.52,
-     "pushing": "down"
-    },
-    {
      "sid": "ICSA",
      "label": "Initial jobless claims, YoY (inverted)",
      "date": "2026-12",
-     "value": -11.97,
-     "z": 0.21,
+     "value": -14.25,
+     "z": 0.23,
      "pushing": "flat"
     },
     {
      "sid": "BAA10Y",
      "label": "Baa credit spread, 6m change (inverted)",
      "date": "2026-12",
-     "value": 0.04,
-     "z": -0.1,
+     "value": 0.05,
+     "z": -0.12,
      "pushing": "flat"
     }
    ],
@@ -3139,15 +3139,15 @@
    "interest_to_receipts_2y_change": -0.2,
    "interest_to_receipts_percentile": 0.796,
    "interest_pct_gdp": 4.02,
-   "effective_rate": 3.24,
+   "effective_rate": 3.31,
    "ten_year_q": 5.02,
-   "r_minus_g": -3.07,
+   "r_minus_g": -2.71,
    "deficit_pct_gdp": 5.75,
    "deficit_year": "2025",
    "primary_balance_pct_gdp": -1.81,
-   "debt_stabilising_primary": -3.5,
-   "foreign_share": 23.9,
-   "foreign_share_5y_change": -1.1,
+   "debt_stabilising_primary": -3.1,
+   "foreign_share": 23.6,
+   "foreign_share_5y_change": -2.8,
    "household_debt_service": 11.1
   },
   "long_term": {
@@ -3155,13 +3155,13 @@
    "detail": "Debt is shrinking relative to income because nominal growth (much of it inflation) is running above the interest rate on the debt, not because debt is being repaid.",
    "rules_fired": [
     "debt/GDP 5y change -20.4pp (≤ -10pp)",
-    "effective rate 3.07pp below nominal growth"
+    "effective rate 2.71pp below nominal growth"
    ],
    "warnings": [
     "Debt is still at the 90th percentile of its history (264% of GDP).",
     "The 2025 deficit was 5.8% of GDP, against Dalio's 3% marker."
    ],
-   "pressure": 0.498,
+   "pressure": 0.523,
    "components": [
     {
      "key": "level",
@@ -3190,8 +3190,8 @@
     {
      "key": "r_minus_g",
      "label": "Effective rate minus nominal growth",
-     "value": -3.07,
-     "display": "-3.07pp",
+     "value": -2.71,
+     "display": "-2.71pp",
      "score": 0.0,
      "note": "When the rate paid on debt exceeds income growth, debt/income rises on its own. +2pp scores 1."
     },
@@ -3206,9 +3206,9 @@
     {
      "key": "foreign",
      "label": "Foreign share of federal debt, 5y change",
-     "value": -1.07,
-     "display": "23.9% (-1.1pp)",
-     "score": 0.607,
+     "value": -2.79,
+     "display": "23.6% (-2.8pp)",
+     "score": 0.779,
      "note": "Falling foreign demand means more debt must be absorbed at home, or by the central bank."
     },
     {
@@ -4358,7 +4358,8 @@
     "2025-07",
     "2025-10",
     "2026-01",
-    "2026-04"
+    "2026-04",
+    "2026-07"
    ],
    "effective_rate": [
     11.84,
@@ -4546,7 +4547,8 @@
     3.29,
     3.28,
     3.21,
-    3.24
+    3.24,
+    3.31
    ],
    "nominal_growth": [
     10.42,
@@ -4734,7 +4736,8 @@
     5.45,
     5.12,
     5.75,
-    6.31
+    6.31,
+    6.02
    ],
    "ten_year": [
     11.99,
@@ -4922,7 +4925,8 @@
     4.26,
     4.1,
     4.2,
-    4.42
+    4.42,
+    4.76
    ]
   },
   "interest_history": {
@@ -5392,7 +5396,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 4.97,
+  "ten_year": 4.96,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5685,38 +5689,38 @@
   "usd_as_of": "2026-12",
   "usd_12m": 3.74,
   "gold_as_of": "2026-12",
-  "gold_12m": -14.75,
-  "gold": 3701.0,
-  "foreign_share": 23.9,
-  "foreign_share_5y_change": -1.1,
-  "read": "No external stress signal from the dollar, gold or foreign holdings."
+  "gold_12m": -15.34,
+  "gold": 3675.0,
+  "foreign_share": 23.6,
+  "foreign_share_5y_change": -2.8,
+  "read": "Foreigners hold a shrinking share of US federal debt."
  },
  "outlook": {
   "headline": "Inflationary boom now (borderline) · no clear lead for the next 6m",
   "clear_signal": false,
-  "narrative": "The economy reads as inflationary boom (growth flat, inflation rising) for 1 month(s) — borderline, since one axis is barely moving. Over the next 6 months the leading indicators give no clear lead: every quadrant sits between 23% and 27%. Long-term debt cycle: deleveraging via nominal growth, pressure 0.50 of 1. Short-term credit cycle: mid — steady. Policy lever: MP1 → MP2 — Rates could fall 3.9pp, short of the 5.8pp a typical recession has needed. A deep downturn would likely push the Fed back to balance-sheet tools.",
+  "narrative": "The economy reads as inflationary boom (growth flat, inflation rising) for 1 month(s) — borderline, since one axis is barely moving. Over the next 6 months the leading indicators give no clear lead: every quadrant sits between 23% and 27%. Long-term debt cycle: deleveraging via nominal growth, pressure 0.52 of 1. Short-term credit cycle: mid — steady. Policy lever: MP1 → MP2 — Rates could fall 3.9pp, short of the 5.8pp a typical recession has needed. A deep downturn would likely push the Fed back to balance-sheet tools.",
   "assets": [
    {
     "asset": "Inflation-linked (TIPS)",
-    "score": 0.378,
+    "score": 0.386,
     "base": 0.379,
-    "overlay": -0.001,
+    "overlay": 0.007,
     "stance": "FAVOURED",
     "why": "Stagflation (27%) helps"
    },
    {
     "asset": "Gold",
-    "score": 0.301,
+    "score": 0.316,
     "base": 0.302,
-    "overlay": -0.001,
+    "overlay": 0.014,
     "stance": "TILT UP",
     "why": "Stagflation (27%) helps"
    },
    {
     "asset": "Commodities",
-    "score": 0.144,
+    "score": 0.149,
     "base": 0.145,
-    "overlay": -0.0,
+    "overlay": 0.005,
     "stance": "TILT UP",
     "why": "Inflationary boom (27%) helps"
    },
@@ -5724,7 +5728,7 @@
     "asset": "Cash / T-bills",
     "score": -0.02,
     "base": -0.02,
-    "overlay": -0.0,
+    "overlay": 0.0,
     "stance": "NEUTRAL",
     "why": "Goldilocks (23%) hurts"
    },
@@ -5732,15 +5736,15 @@
     "asset": "Corporate Credit",
     "score": -0.036,
     "base": -0.036,
-    "overlay": -0.0,
+    "overlay": 0.0,
     "stance": "NEUTRAL",
     "why": "Stagflation (27%) hurts"
    },
    {
     "asset": "Nominal Treasuries",
-    "score": -0.047,
+    "score": -0.062,
     "base": -0.048,
-    "overlay": 0.001,
+    "overlay": -0.014,
     "stance": "NEUTRAL",
     "why": "Inflationary boom (27%) hurts"
    },
@@ -5748,7 +5752,7 @@
     "asset": "US Equities",
     "score": -0.086,
     "base": -0.086,
-    "overlay": -0.0,
+    "overlay": 0.0,
     "stance": "NEUTRAL",
     "why": "Stagflation (27%) hurts"
    }
@@ -5759,7 +5763,7 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
-   "Yield curve (10Y-3M) level (-0.75σ, pushing growth down)",
+   "Building permits, YoY (-0.85σ, pushing growth down)",
    "10Y breakeven, 6m change (-0.48σ, pushing inflation down)",
    "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)"
   ],
@@ -5767,7 +5771,7 @@
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-17",
+  "engine_as_of": "2026-12-18",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5777,7 +5781,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.11",
+    "engine": "Sluggish · composite momentum -0.10",
     "dalio": "Flat now (+0.06σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
@@ -5802,7 +5806,7 @@
    {
     "topic": "Long-term debt cycle",
     "engine": "Not modelled",
-    "dalio": "Deleveraging via nominal growth · pressure 0.50",
+    "dalio": "Deleveraging via nominal growth · pressure 0.52",
     "agree": null
    }
   ],
