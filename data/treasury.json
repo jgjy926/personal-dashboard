@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T12:57:53+00:00",
+    "generated_at": "2026-12-19T12:27:29+00:00",
     "sources": {
       "auctions": "TreasuryDirect (upcoming auctions)",
       "results": "TreasuryDirect (auction results)",
@@ -68,6 +68,16 @@
   ],
   "recent_buybacks": [
     {
+      "operation_date": "2026-12-17",
+      "settlement_date": "2026-12-18",
+      "operation_type": "Liquidity Support",
+      "security_type": "Nominal Coupons",
+      "maturity_bucket": "5Y to 7Y",
+      "par_offered": 4893000000.0,
+      "par_accepted": 897000000.0,
+      "par_cap": 4000000000.0
+    },
+    {
       "operation_date": "2026-12-16",
       "settlement_date": "2026-12-17",
       "operation_type": "Cash Management",
@@ -116,16 +126,6 @@
       "par_offered": 3078000000.0,
       "par_accepted": 254000000.0,
       "par_cap": 4000000000.0
-    },
-    {
-      "operation_date": "2026-11-17",
-      "settlement_date": "2026-11-18",
-      "operation_type": "Liquidity Support",
-      "security_type": "Nominal Coupons",
-      "maturity_bucket": "20Y to 30Y",
-      "par_offered": 4548000000.0,
-      "par_accepted": 1183000000.0,
-      "par_cap": 6000000000.0
     }
   ]
 }
