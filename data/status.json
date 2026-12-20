@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-19T12:30:58+00:00",
+  "generated_at": "2026-12-20T12:37:08+00:00",
   "run": {
     "trigger": "schedule",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/50487282428"
+    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/50625660006"
   },
   "sources": {
     "apims": {
       "result": "ok",
-      "at": "2026-12-19T12:30:58+00:00",
-      "last_ok_at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
+      "last_ok_at": "2026-12-20T12:37:08+00:00",
       "fail_streak": 0,
-      "note": "[fetch_apims] 68/68 stations reporting, as of 2026-12-19T20:00:00+08:00 -> data/apims.json"
+      "note": "[fetch_apims] 68/68 stations reporting, as of 2026-12-20T20:00:00+08:00 -> data/apims.json"
     },
     "aqforecast": {
       "result": "ok",
-      "at": "2026-12-19T12:30:58+00:00",
-      "last_ok_at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
+      "last_ok_at": "2026-12-20T12:37:08+00:00",
       "fail_streak": 0,
-      "note": "[aq_forecast] PM25_TOT_d02_20261220_20LST.png: The read operation timed out"
+      "note": "[aq_forecast] O3_d02_20261220_12LST.png: The read operation timed out"
     },
     "dalio": {
       "result": "fail",
-      "at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
       "last_ok_at": "2026-12-18T13:02:45+00:00",
-      "fail_streak": 1,
-      "error": "[dalio] refusing to overwrite: missing INDPRO, PAYEMS, W875RX1, PCEPILFE, CPIAUCSL, T10Y3M, NEWORDER, ICSA, PERMIT, BAA10Y, DCOILWTICO, T10YIE, QUSPAM770A, QUSHAM770A, QUSNAM770A, CRDQUSAPABIS, GFDEGDQ188S, GFDEBTN, A091RC1Q027SBEA, W018RC1Q027SBEA, FYFSGDA188S, FYOIGDA188S, FDHBFIN, TDSP, TOTBKCR, "
+      "fail_streak": 2,
+      "error": "[dalio] refusing to overwrite: missing PAYEMS, W875RX1, PCEPILFE, CPIAUCSL, T10Y3M, NEWORDER, ICSA, BAA10Y, DCOILWTICO, T10YIE, M2SL, QUSPAM770A, QUSHAM770A, QUSNAM770A, CRDQUSAPABIS, GFDEGDQ188S, GFDEBTN, A091RC1Q027SBEA, W018RC1Q027SBEA, FYFSGDA188S, FYOIGDA188S, FDHBFIN, TDSP, TOTBKCR, GDP, GDPC1"
     },
     "engine": {
       "result": "degraded",
-      "at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
       "last_ok_at": "2026-12-18T13:02:45+00:00",
-      "fail_streak": 1,
-      "error": "only 3/84 series ingested: HOUST: FRED HOUST: HTTPError: HTTP Error 403: Forbidden"
+      "fail_streak": 2,
+      "error": "only 25/84 series ingested: MSACSR: FRED MSACSR: HTTPError: HTTP Error 403: Forbidden"
     },
     "hlb": {
       "result": "fail",
-      "at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
       "last_ok_at": "2026-12-18T13:02:45+00:00",
-      "fail_streak": 1,
-      "error": "requests.exceptions.HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.hlb.com.my/bin/hlb/PromotionTeaserUtil?locale=en&targetedSection=%2Fcontent%2Fhlb%2Fmy%2Fen%2Fpersonal-banking%2Fpromotions&targetedCategory=all&targetedPillar=%2Fcontent%2Fsite-configuration%2Fhlb-"
+      "fail_streak": 2,
+      "error": "requests.exceptions.HTTPError: 567 Server Error: Unknown Status for url: https://www.hlb.com.my/bin/hlb/PromotionTeaserUtil?locale=en&targetedSection=%2Fcontent%2Fhlb%2Fmy%2Fen%2Fpersonal-banking%2Fpromotions&targetedCategory=all&targetedPillar=%2Fcontent%2Fsite-configuration%2Fhlb-site%2Fmy%2Fdialo"
     },
     "macro": {
       "result": "ok",
-      "at": "2026-12-19T12:30:58+00:00",
-      "last_ok_at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
+      "last_ok_at": "2026-12-20T12:37:08+00:00",
       "fail_streak": 0,
       "note": "[fetch_macro] T10YIE: FAILED all candidates — T10YIE: HTTP Error 403: Forbidden"
     },
     "pbb": {
       "result": "fail",
-      "at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
       "last_ok_at": "2026-12-17T13:26:46+00:00",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "error": "requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "summarize": {
       "result": "ok",
-      "at": "2026-12-19T12:30:58+00:00",
-      "last_ok_at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
+      "last_ok_at": "2026-12-20T12:37:08+00:00",
       "fail_streak": 0,
       "note": "[summarize] 6 promo(s) need a summary but no ANTHROPIC_API_KEY is set - skipping. Use the Card Promos Console, or --apply a summary map."
     },
     "treasury": {
       "result": "ok",
-      "at": "2026-12-19T12:30:58+00:00",
-      "last_ok_at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
+      "last_ok_at": "2026-12-20T12:37:08+00:00",
       "fail_streak": 0,
       "note": "[fetch_treasury] upcoming auctions: 0"
     },
     "uob": {
       "result": "ok",
-      "at": "2026-12-19T12:30:58+00:00",
-      "last_ok_at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
+      "last_ok_at": "2026-12-20T12:37:08+00:00",
       "fail_streak": 0,
       "note": "[uob] 4 campaigns -> data/promos/uob.draft.json. Next: python tools/merge_campaign.py"
     },
     "uob-deals": {
       "result": "ok",
-      "at": "2026-12-19T12:30:58+00:00",
-      "last_ok_at": "2026-12-19T12:30:58+00:00",
+      "at": "2026-12-20T12:37:08+00:00",
+      "last_ok_at": "2026-12-20T12:37:08+00:00",
       "fail_streak": 0,
       "note": "[uob] 344 deals -> data/promos/uob-deals.draft.json. Next: python tools/merge_campaign.py"
     }
