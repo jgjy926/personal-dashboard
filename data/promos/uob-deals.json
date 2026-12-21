@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-20T00:00:00+00:00",
-    "today": "2026-12-20",
-    "new_today": 0,
-    "count": 344,
+    "generated_at": "2026-12-21T00:00:00+00:00",
+    "today": "2026-12-21",
+    "new_today": 1,
+    "count": 343,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
@@ -2367,6 +2367,21 @@
       "end_date": "2027-02-28"
     },
     {
+      "id": "1987700946",
+      "bank": "uob",
+      "title": "Mika Premium Gift Shop",
+      "link": "https://www.uob.com.my/personal/promotions/mika-premium.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/mika-premium/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "Online",
+      "period": "1 August 2026 - 31 January 2027",
+      "first_seen": "2026-12-21",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/mika-premium.page",
+      "tnc_summary": "10% off for Mika Wedding Products only",
+      "summary_source": "bank",
+      "end_date": "2027-01-31"
+    },
+    {
       "id": "3d651417a8",
       "bank": "uob",
       "title": "Levive Labs",
@@ -2455,21 +2470,6 @@
       "tnc_summary": "10% discount on Normal-priced Items / Discounted items of up to 10%",
       "summary_source": "bank",
       "end_date": "2027-12-31"
-    },
-    {
-      "id": "66bbacd1d7",
-      "bank": "uob",
-      "title": "BROS",
-      "link": "https://www.uob.com.my/personal/promotions/bros.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/bros/360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "11 December 2026 to 20 December 2026",
-      "first_seen": "2026-12-04",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/bros.page",
-      "tnc_summary": "Offer 1 : up to 40% off with trade-in, + 10% off when purchase 3 items or more · Offer 2 : Exclusive UOB deal: BROS TUGO Flass (1200ml) at RM45 + free name printing for UOB customers (NP: RM129.90)",
-      "summary_source": "bank",
-      "end_date": "2026-12-20"
     },
     {
       "id": "70f335cfa4",
@@ -3970,21 +3970,6 @@
       "tnc_summary": "Visa Exclusive · 30% off on Grab Transport · Promo code: VISATH",
       "summary_source": "bank",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "cab7ae8354",
-      "bank": "uob",
-      "title": "Chiva-Som",
-      "link": "https://www.uob.com.my/personal/promotions/chiva-som.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/chiva-som/360x240.jpg",
-      "category": "Travel",
-      "subcategory": "Hotel",
-      "period": "Now to 20 Dec 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/chiva-som.page",
-      "tnc_summary": "10% off and complimentary lunch · Visa Exclusive · Enjoy 10% off and complimentary lunch at Chiva-Som · Promo code: CSxVISA2026",
-      "summary_source": "bank",
-      "end_date": "2026-12-20"
     },
     {
       "id": "231939b744",
