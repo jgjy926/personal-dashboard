@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T15:43:32+00:00",
+    "generated_at": "2026-12-22T14:17:51+00:00",
     "sources": {
       "auctions": "TreasuryDirect (upcoming auctions)",
       "results": "TreasuryDirect (auction results)",
@@ -10,7 +10,62 @@
     "results_note": "Every winning bidder pays the same stop-out rate. 'Allotted at high' is the share of bids AT that rate which were filled — the informative number, since accepted/tendered sits near 35% by construction (Treasury fixes the size; bidders over-bid ~3x). The tail (stop-out vs when-issued) is not published in this feed and is deliberately not estimated."
   },
   "upcoming_auctions": [],
-  "recent_results": [],
+  "recent_results": [
+    {
+      "auction_date": "",
+      "issue_date": "2026-12-15",
+      "security_type": "Note",
+      "term": "9-Year 11-Month",
+      "cusip": "91282CRX1",
+      "stop_rate": 4.977,
+      "investment_rate": null,
+      "coupon": 5.0,
+      "median_rate": null,
+      "bid_to_cover": 2.64,
+      "allotted_at_high": null,
+      "tendered": null,
+      "accepted": null,
+      "indirect_accepted": null,
+      "direct_accepted": null,
+      "dealer_accepted": null
+    },
+    {
+      "auction_date": "",
+      "issue_date": "2026-12-15",
+      "security_type": "Note",
+      "term": "3-Year",
+      "cusip": "91282CSB8",
+      "stop_rate": 4.819,
+      "investment_rate": null,
+      "coupon": 4.75,
+      "median_rate": null,
+      "bid_to_cover": 2.74,
+      "allotted_at_high": null,
+      "tendered": null,
+      "accepted": null,
+      "indirect_accepted": null,
+      "direct_accepted": null,
+      "dealer_accepted": null
+    },
+    {
+      "auction_date": "",
+      "issue_date": "2026-12-15",
+      "security_type": "Bond",
+      "term": "29-Year 11-Month",
+      "cusip": "912810UY2",
+      "stop_rate": 5.3,
+      "investment_rate": null,
+      "coupon": 5.375,
+      "median_rate": null,
+      "bid_to_cover": 2.57,
+      "allotted_at_high": null,
+      "tendered": null,
+      "accepted": null,
+      "indirect_accepted": null,
+      "direct_accepted": null,
+      "dealer_accepted": null
+    }
+  ],
   "recent_buybacks": [
     {
       "operation_date": "2026-12-17",

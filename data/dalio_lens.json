@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T13:02:44+00:00",
+  "generated_at": "2026-12-22T14:21:15+00:00",
   "as_of": "2026-10",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3090,7 +3090,7 @@
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
      "value": -0.17,
-     "z": -0.48,
+     "z": -0.47,
      "pushing": "down"
     },
     {
@@ -3225,8 +3225,8 @@
    "stage": "Mid — steady",
    "detail": "Credit is growing and policy is steady.",
    "fed_funds_12m_change": 0.0,
-   "bank_credit_yoy": 6.5,
-   "bank_credit_yoy_6m_ago": 6.55,
+   "bank_credit_yoy": 6.84,
+   "bank_credit_yoy_6m_ago": 6.56,
    "in_recession": false
   },
   "history": {
@@ -5396,7 +5396,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.62,
-  "ten_year": 4.96,
+  "ten_year": 4.97,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5687,10 +5687,10 @@
  "external": {
   "available": true,
   "usd_as_of": "2026-12",
-  "usd_12m": 3.74,
+  "usd_12m": 4.07,
   "gold_as_of": "2026-12",
-  "gold_12m": -15.34,
-  "gold": 3675.0,
+  "gold_12m": -16.92,
+  "gold": 3606.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
@@ -5764,14 +5764,14 @@
   "watch": [
    "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
    "Building permits, YoY (-0.85σ, pushing growth down)",
-   "10Y breakeven, 6m change (-0.48σ, pushing inflation down)",
+   "10Y breakeven, 6m change (-0.47σ, pushing inflation down)",
    "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-18",
+  "engine_as_of": "2026-12-22",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5781,7 +5781,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.10",
+    "engine": "Sluggish · composite momentum -0.09",
     "dalio": "Flat now (+0.06σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
