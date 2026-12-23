@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T14:17:51+00:00",
+    "generated_at": "2026-12-23T13:59:02+00:00",
     "sample": false,
     "source": "FRED (keyless CSV) + Yahoo Finance + Japan MoF + NY Fed",
     "data_note": "Live data. Freshness shows the DATA date, not the fetch date. FRED supplies each series' settled history; the US Treasury's own daily curve extends the nominal and TIPS yields, and Yahoo Finance extends the market-traded series, over the days FRED has not published yet (FRED batches the curve series, the Fed's H.10 dollar release is weekly, the EIA crude series are batched). Every card names the source behind its latest point, and the ones with no faster publisher carry their release cadence instead.",
     "disclaimer": "For monitoring context only. The regime flag is a heuristic, not a signal.",
     "missing_series": [],
-    "latest_observation": "2026-12-22"
+    "latest_observation": "2026-12-23"
   },
   "snapshot": [
     {
@@ -14,8 +14,8 @@
       "label": "10Y Nominal Yield",
       "value": 5.02,
       "unit": "%",
-      "change": 0.04,
-      "as_of": "2026-12-21",
+      "change": 0.0,
+      "as_of": "2026-12-22",
       "freq": "daily",
       "source": "FRED DGS10 + US Treasury"
     },
@@ -24,58 +24,58 @@
       "label": "30Y Nominal Yield",
       "value": 5.41,
       "unit": "%",
-      "change": 0.04,
-      "as_of": "2026-12-21",
+      "change": 0.0,
+      "as_of": "2026-12-22",
       "freq": "daily",
       "source": "FRED DGS30 + US Treasury"
     },
     {
       "id": "DFII10",
       "label": "Real 10Y Yield (TIPS)",
-      "value": 2.87,
+      "value": 2.86,
       "unit": "%",
-      "change": 0.03,
-      "as_of": "2026-12-21",
+      "change": -0.01,
+      "as_of": "2026-12-22",
       "freq": "daily",
       "source": "FRED DFII10 + US Treasury"
     },
     {
       "id": "DFII30",
       "label": "Real 30Y Yield (TIPS)",
-      "value": 3.26,
+      "value": 3.25,
       "unit": "%",
-      "change": 0.04,
-      "as_of": "2026-12-21",
+      "change": -0.01,
+      "as_of": "2026-12-22",
       "freq": "daily",
       "source": "FRED DFII30 + US Treasury"
     },
     {
       "id": "T10YIE",
       "label": "Breakeven Inflation",
-      "value": 2.15,
+      "value": 2.16,
       "unit": "%",
       "change": 0.01,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "freq": "daily",
       "source": "FRED T10YIE"
     },
     {
       "id": "SP500",
       "label": "S&P 500",
-      "value": 7349.16,
+      "value": 7318.07,
       "unit": "",
-      "change": 47.83,
-      "as_of": "2026-12-21",
+      "change": -31.09,
+      "as_of": "2026-12-22",
       "freq": "daily",
-      "source": "FRED SP500 + Yahoo ^GSPC"
+      "source": "FRED SP500"
     },
     {
       "id": "GOLD",
       "label": "Gold (LBMA)",
-      "value": 3602.7,
+      "value": 3596.4,
       "unit": "$",
-      "change": -33.2,
-      "as_of": "2026-12-22",
+      "change": -10.9,
+      "as_of": "2026-12-23",
       "freq": "daily",
       "source": "Yahoo GC=F",
       "provisional": true
@@ -83,10 +83,10 @@
     {
       "id": "BRENT",
       "label": "Brent Crude",
-      "value": 91.36,
+      "value": 89.06,
       "unit": "$",
-      "change": 0.75,
-      "as_of": "2026-12-22",
+      "change": -4.84,
+      "as_of": "2026-12-23",
       "freq": "daily",
       "source": "FRED DCOILBRENTEU + Yahoo BZ=F",
       "provisional": true
@@ -94,10 +94,10 @@
     {
       "id": "WTI",
       "label": "WTI Crude",
-      "value": 84.49,
+      "value": 82.03,
       "unit": "$",
-      "change": 2.55,
-      "as_of": "2026-12-22",
+      "change": -2.31,
+      "as_of": "2026-12-23",
       "freq": "daily",
       "source": "FRED DCOILWTICO + Yahoo CL=F",
       "provisional": true
@@ -129,10 +129,10 @@
     {
       "id": "DXY",
       "label": "Dollar Index (ICE DXY)",
-      "value": 106.14,
+      "value": 106.39,
       "unit": "",
-      "change": -0.02,
-      "as_of": "2026-12-22",
+      "change": 0.23,
+      "as_of": "2026-12-23",
       "freq": "daily",
       "source": "Yahoo DX-Y.NYB",
       "provisional": true,
@@ -141,10 +141,10 @@
     {
       "id": "USDJPY",
       "label": "USD/JPY",
-      "value": 161.65,
+      "value": 161.84,
       "unit": "¥",
-      "change": -0.04,
-      "as_of": "2026-12-22",
+      "change": 0.15,
+      "as_of": "2026-12-23",
       "freq": "daily",
       "source": "FRED DEXJPUS + Yahoo JPY=X",
       "provisional": true
@@ -164,20 +164,20 @@
     {
       "id": "JP10Y",
       "label": "Japan 10Y Nominal Yield",
-      "value": 2.74,
+      "value": 2.75,
       "unit": "%",
       "change": 0.01,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "freq": "daily",
       "source": "MoF JGB curve"
     },
     {
       "id": "JP30Y",
       "label": "Japan 30Y Nominal Yield",
-      "value": 3.98,
+      "value": 4.0,
       "unit": "%",
       "change": 0.02,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "freq": "daily",
       "source": "MoF JGB curve"
     },
@@ -187,7 +187,7 @@
       "value": 0.0,
       "unit": "$bn",
       "change": -0.0,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "freq": "daily",
       "source": "NY Fed Markets API",
       "release": "NY Fed, 2× daily (08:30 / 13:45 ET)",
@@ -198,8 +198,8 @@
       "label": "SOFR − SRF rate",
       "value": -8,
       "unit": "bp",
-      "change": -1,
-      "as_of": "2026-12-21",
+      "change": 0,
+      "as_of": "2026-12-22",
       "freq": "daily",
       "source": "NY Fed Markets API",
       "release": "NY Fed, next morning 08:00 ET",
@@ -330,7 +330,7 @@
         2.93,
         2.6,
         2.78,
-        2.87
+        2.86
       ],
       "gold": [
         1795.0,
@@ -392,7 +392,7 @@
         4202.3,
         3898.9,
         3665.8,
-        3602.7
+        3596.4
       ],
       "sp500": [
         4515.6,
@@ -454,7 +454,7 @@
         7651.5,
         7580.1,
         7344.7,
-        7349.2
+        7318.1
       ]
     },
     "note": "Real yield / gold / S&P 500 each scaled to its own 0–100 range so co-movement is comparable (min→max of the window, not indexed to the first point — robust to a series like real yield opening the window near/below zero)."
@@ -583,7 +583,7 @@
         115.91,
         120.15,
         99.13,
-        91.36
+        89.06
       ],
       "wti": [
         89.16,
@@ -645,7 +645,7 @@
         97.18,
         107.56,
         82.77,
-        84.49
+        82.03
       ]
     },
     "unit": "$/bbl",
@@ -775,7 +775,7 @@
         157.25,
         157.47,
         159.74,
-        161.65
+        161.84
       ]
     },
     "unit": "JPY per USD",
@@ -933,7 +933,6 @@
   },
   "funding": {
     "dates": [
-      "2025-12-08",
       "2025-12-09",
       "2025-12-10",
       "2025-12-11",
@@ -1192,11 +1191,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "series": {
       "srf_bn": [
-        0.0,
         0.107,
         0.001,
         0.001,
@@ -1455,12 +1454,12 @@
         0.001,
         1.002,
         0.002,
-        0.0
+        0.002,
+        0.001
       ],
       "srf_rate": [
         4.0,
         4.0,
-        4.0,
         3.75,
         3.75,
         3.75,
@@ -1709,6 +1708,7 @@
         4.0,
         4.0,
         4.0,
+        4.25,
         4.25,
         4.25,
         4.25,
@@ -1720,7 +1720,6 @@
         4.25
       ],
       "sofr": [
-        3.95,
         3.93,
         3.9,
         3.66,
@@ -1979,10 +1978,10 @@
         4.17,
         4.18,
         4.17,
+        4.17,
         null
       ],
       "sofr_p99": [
-        4.05,
         4.02,
         3.98,
         3.9,
@@ -2241,12 +2240,12 @@
         4.24,
         4.24,
         4.24,
+        4.25,
         null
       ],
       "rrp_rate": [
         3.75,
         3.75,
-        3.75,
         3.5,
         3.5,
         3.5,
@@ -2495,6 +2494,7 @@
         3.75,
         3.75,
         3.75,
+        4.0,
         4.0,
         4.0,
         4.0,
@@ -2512,8 +2512,8 @@
       "peak_date": "2026-12-18",
       "peak_rate": 4.25,
       "calendar": null,
-      "latest_bn": 0.0,
-      "latest_date": "2026-12-22",
+      "latest_bn": 0.001,
+      "latest_date": "2026-12-23",
       "window_days": 5,
       "watch_bn": 50.0,
       "breach_bn": 100.0

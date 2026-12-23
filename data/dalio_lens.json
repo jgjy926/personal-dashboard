@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T14:21:15+00:00",
-  "as_of": "2026-10",
+  "generated_at": "2026-12-23T14:02:19+00:00",
+  "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
   "source": "FRED keyless CSV (BEA, BLS, Fed, BIS, Treasury); gold via Yahoo Finance",
@@ -15,27 +15,21 @@
    "detail": "Rising growth · rising inflation",
    "growth": "up",
    "inflation": "up",
-   "as_of": "2026-10",
-   "growth_momentum": 0.059,
-   "inflation_momentum": 0.304,
+   "as_of": "2026-11",
+   "growth_momentum": 0.081,
+   "inflation_momentum": 0.122,
    "growth_word": "flat",
-   "inflation_word": "rising",
+   "inflation_word": "flat",
    "borderline": true,
-   "growth_level_z": -0.5,
-   "inflation_level": 3.61,
-   "core_pce_yoy": 3.26,
-   "core_pce_as_of": "2026-10",
+   "growth_level_z": -0.48,
+   "inflation_level": 3.57,
+   "core_pce_yoy": 3.41,
+   "core_pce_as_of": "2026-11",
    "cpi_yoy": 3.73,
    "cpi_as_of": "2026-11",
-   "months_in_quadrant": 1
+   "months_in_quadrant": 2
   },
   "trail": [
-   {
-    "date": "2024-11",
-    "g": -0.204,
-    "i": -0.454,
-    "q": "deflation"
-   },
    {
     "date": "2024-12",
     "g": -0.222,
@@ -152,26 +146,32 @@
    },
    {
     "date": "2026-07",
-    "g": -0.044,
-    "i": 0.643,
+    "g": -0.045,
+    "i": 0.644,
     "q": "stagflation"
    },
    {
     "date": "2026-08",
-    "g": -0.008,
-    "i": 0.493,
+    "g": -0.011,
+    "i": 0.495,
     "q": "stagflation"
    },
    {
     "date": "2026-09",
-    "g": -0.005,
-    "i": 0.408,
+    "g": -0.011,
+    "i": 0.416,
     "q": "stagflation"
    },
    {
     "date": "2026-10",
-    "g": 0.059,
-    "i": 0.304,
+    "g": 0.051,
+    "i": 0.321,
+    "q": "reflation"
+   },
+   {
+    "date": "2026-11",
+    "g": 0.081,
+    "i": 0.122,
     "q": "reflation"
    }
   ],
@@ -558,7 +558,7 @@
    },
    {
     "date": "2006-05",
-    "g": 0.36,
+    "g": 0.361,
     "i": -0.208
    },
    {
@@ -673,7 +673,7 @@
    },
    {
     "date": "2008-04",
-    "g": -0.435,
+    "g": -0.436,
     "i": 0.622
    },
    {
@@ -758,7 +758,7 @@
    },
    {
     "date": "2009-09",
-    "g": -0.175,
+    "g": -0.176,
     "i": -0.804
    },
    {
@@ -988,7 +988,7 @@
    },
    {
     "date": "2013-07",
-    "g": -0.538,
+    "g": -0.539,
     "i": -0.161
    },
    {
@@ -1408,7 +1408,7 @@
    },
    {
     "date": "2020-07",
-    "g": -2.013,
+    "g": -2.014,
     "i": -1.092
    },
    {
@@ -1453,7 +1453,7 @@
    },
    {
     "date": "2021-04",
-    "g": 1.592,
+    "g": 1.593,
     "i": 1.187
    },
    {
@@ -1768,61 +1768,61 @@
    },
    {
     "date": "2026-07",
-    "g": -0.044,
-    "i": 0.643
+    "g": -0.045,
+    "i": 0.644
    },
    {
     "date": "2026-08",
-    "g": -0.008,
-    "i": 0.493
+    "g": -0.011,
+    "i": 0.495
    },
    {
     "date": "2026-09",
-    "g": -0.005,
-    "i": 0.408
+    "g": -0.011,
+    "i": 0.416
    },
    {
     "date": "2026-10",
-    "g": 0.059,
-    "i": 0.304
+    "g": 0.051,
+    "i": 0.321
+   },
+   {
+    "date": "2026-11",
+    "g": 0.081,
+    "i": 0.122
    }
   ],
   "forward": {
    "horizon_m": 6,
    "p_growth_up": 0.5,
-   "p_inflation_up": 0.531,
+   "p_inflation_up": 0.419,
    "probs": {
-    "goldilocks": 0.234,
-    "reflation": 0.266,
-    "stagflation": 0.266,
-    "deflation": 0.234
+    "goldilocks": 0.29,
+    "reflation": 0.209,
+    "stagflation": 0.209,
+    "deflation": 0.29
    },
-   "most_likely": "reflation",
+   "most_likely": "goldilocks",
    "growth": {
     "p_up": 0.5,
-    "as_of": "2026-10",
+    "as_of": "2026-11",
     "method": "persistence",
-    "p_model": 0.522,
-    "lead": 0.19,
-    "momentum": 0.059,
+    "p_model": 0.428,
+    "lead": -0.04,
+    "momentum": 0.081,
     "skill": {
-     "n": 316,
-     "hit_rate": 0.617,
-     "persistence_hit_rate": 0.636,
-     "base_rate_up": 0.463,
+     "n": 317,
+     "hit_rate": 0.615,
+     "persistence_hit_rate": 0.634,
+     "base_rate_up": 0.464,
      "test_from": "2000-01"
     },
     "coefficients": [
-     -0.227,
-     1.616,
-     -0.001
+     -0.223,
+     1.618,
+     -0.005
     ],
     "history": [
-     {
-      "date": "2016-05",
-      "p": 0.354,
-      "actual": 1
-     },
      {
       "date": "2016-06",
       "p": 0.295,
@@ -1830,7 +1830,7 @@
      },
      {
       "date": "2016-07",
-      "p": 0.444,
+      "p": 0.443,
       "actual": 1
      },
      {
@@ -1840,7 +1840,7 @@
      },
      {
       "date": "2016-09",
-      "p": 0.488,
+      "p": 0.487,
       "actual": 1
      },
      {
@@ -1870,7 +1870,7 @@
      },
      {
       "date": "2017-03",
-      "p": 0.601,
+      "p": 0.6,
       "actual": 1
      },
      {
@@ -1920,7 +1920,7 @@
      },
      {
       "date": "2018-01",
-      "p": 0.53,
+      "p": 0.529,
       "actual": 0
      },
      {
@@ -2040,7 +2040,7 @@
      },
      {
       "date": "2020-01",
-      "p": 0.325,
+      "p": 0.324,
       "actual": 0
      },
      {
@@ -2110,7 +2110,7 @@
      },
      {
       "date": "2021-03",
-      "p": 0.778,
+      "p": 0.777,
       "actual": 1
      },
      {
@@ -2150,12 +2150,12 @@
      },
      {
       "date": "2021-11",
-      "p": 0.657,
+      "p": 0.656,
       "actual": 0
      },
      {
       "date": "2021-12",
-      "p": 0.621,
+      "p": 0.62,
       "actual": 0
      },
      {
@@ -2230,7 +2230,7 @@
      },
      {
       "date": "2023-03",
-      "p": 0.181,
+      "p": 0.18,
       "actual": 1
      },
      {
@@ -2355,7 +2355,7 @@
      },
      {
       "date": "2025-04",
-      "p": 0.288,
+      "p": 0.287,
       "actual": 0
      },
      {
@@ -2417,34 +2417,34 @@
       "date": "2026-04",
       "p": 0.451,
       "actual": 1
+     },
+     {
+      "date": "2026-05",
+      "p": 0.494,
+      "actual": 1
      }
     ]
    },
    "inflation": {
-    "p_up": 0.531,
-    "as_of": "2026-10",
+    "p_up": 0.419,
+    "as_of": "2026-11",
     "method": "model",
-    "p_model": 0.531,
-    "lead": -0.01,
-    "momentum": 0.304,
+    "p_model": 0.419,
+    "lead": -0.29,
+    "momentum": 0.122,
     "skill": {
-     "n": 316,
-     "hit_rate": 0.604,
-     "persistence_hit_rate": 0.544,
-     "base_rate_up": 0.5,
+     "n": 317,
+     "hit_rate": 0.606,
+     "persistence_hit_rate": 0.546,
+     "base_rate_up": 0.501,
      "test_from": "2000-01"
     },
     "coefficients": [
-     -0.033,
-     1.242,
-     0.558
+     -0.031,
+     1.245,
+     0.56
     ],
     "history": [
-     {
-      "date": "2016-05",
-      "p": 0.651,
-      "actual": 1
-     },
      {
       "date": "2016-06",
       "p": 0.678,
@@ -2592,7 +2592,7 @@
      },
      {
       "date": "2018-11",
-      "p": 0.333,
+      "p": 0.334,
       "actual": 0
      },
      {
@@ -2692,7 +2692,7 @@
      },
      {
       "date": "2020-07",
-      "p": 0.611,
+      "p": 0.612,
       "actual": 1
      },
      {
@@ -3039,6 +3039,11 @@
       "date": "2026-04",
       "p": 0.706,
       "actual": 1
+     },
+     {
+      "date": "2026-05",
+      "p": 0.774,
+      "actual": 1
      }
     ]
    },
@@ -3046,9 +3051,9 @@
     {
      "sid": "NEWORDER",
      "label": "Core capital goods orders, YoY",
-     "date": "2026-10",
-     "value": 14.79,
-     "z": 1.32,
+     "date": "2026-11",
+     "value": 11.95,
+     "z": 1.0,
      "pushing": "up"
     },
     {
@@ -3063,7 +3068,7 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
-     "value": 0.6,
+     "value": 0.59,
      "z": -0.75,
      "pushing": "down"
     },
@@ -3080,7 +3085,7 @@
      "label": "Baa credit spread, 6m change (inverted)",
      "date": "2026-12",
      "value": 0.05,
-     "z": -0.12,
+     "z": -0.11,
      "pushing": "flat"
     }
    ],
@@ -3090,15 +3095,15 @@
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
      "value": -0.17,
-     "z": -0.47,
+     "z": -0.46,
      "pushing": "down"
     },
     {
      "sid": "PCEPILFE",
      "label": "Core PCE 3m annualised minus YoY",
-     "date": "2026-10",
-     "value": 0.36,
-     "z": 0.46,
+     "date": "2026-11",
+     "value": 0.3,
+     "z": 0.37,
      "pushing": "up"
     },
     {
@@ -3112,9 +3117,9 @@
     {
      "sid": "M2SL",
      "label": "M2 money supply, YoY",
-     "date": "2026-10",
-     "value": 5.89,
-     "z": -0.24,
+     "date": "2026-11",
+     "value": 6.16,
+     "z": -0.17,
      "pushing": "flat"
     }
    ],
@@ -3134,18 +3139,18 @@
    "change_3y": -5.3,
    "change_5y": -20.4,
    "private_credit_yoy": 4.62,
-   "nominal_gdp_yoy": 6.02,
+   "nominal_gdp_yoy": 6.05,
    "interest_to_receipts": 21.6,
    "interest_to_receipts_2y_change": -0.2,
    "interest_to_receipts_percentile": 0.796,
    "interest_pct_gdp": 4.02,
    "effective_rate": 3.31,
    "ten_year_q": 5.02,
-   "r_minus_g": -2.71,
+   "r_minus_g": -2.75,
    "deficit_pct_gdp": 5.75,
    "deficit_year": "2025",
    "primary_balance_pct_gdp": -1.81,
-   "debt_stabilising_primary": -3.1,
+   "debt_stabilising_primary": -3.15,
    "foreign_share": 23.6,
    "foreign_share_5y_change": -2.8,
    "household_debt_service": 11.1
@@ -3155,7 +3160,7 @@
    "detail": "Debt is shrinking relative to income because nominal growth (much of it inflation) is running above the interest rate on the debt, not because debt is being repaid.",
    "rules_fired": [
     "debt/GDP 5y change -20.4pp (≤ -10pp)",
-    "effective rate 2.71pp below nominal growth"
+    "effective rate 2.75pp below nominal growth"
    ],
    "warnings": [
     "Debt is still at the 90th percentile of its history (264% of GDP).",
@@ -3182,7 +3187,7 @@
     {
      "key": "interest",
      "label": "Federal interest / receipts vs history",
-     "value": 21.63,
+     "value": 21.61,
      "display": "21.6% · 80th pct",
      "score": 0.796,
      "note": "The share of federal revenue that goes to interest before anything else is paid for, ranked against every quarter since 1947."
@@ -3190,8 +3195,8 @@
     {
      "key": "r_minus_g",
      "label": "Effective rate minus nominal growth",
-     "value": -2.71,
-     "display": "-2.71pp",
+     "value": -2.75,
+     "display": "-2.75pp",
      "score": 0.0,
      "note": "When the rate paid on debt exceeds income growth, debt/income rises on its own. +2pp scores 1."
     },
@@ -4737,7 +4742,7 @@
     5.12,
     5.75,
     6.31,
-    6.02
+    6.05
    ],
    "ten_year": [
     11.99,
@@ -5395,7 +5400,7 @@
   "as_of": "2026-11",
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
-  "real_rate": 0.62,
+  "real_rate": 0.47,
   "ten_year": 4.97,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
@@ -5689,8 +5694,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 4.07,
   "gold_as_of": "2026-12",
-  "gold_12m": -16.92,
-  "gold": 3606.0,
+  "gold_12m": -17.13,
+  "gold": 3597.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
@@ -5698,63 +5703,63 @@
  "outlook": {
   "headline": "Inflationary boom now (borderline) · no clear lead for the next 6m",
   "clear_signal": false,
-  "narrative": "The economy reads as inflationary boom (growth flat, inflation rising) for 1 month(s) — borderline, since one axis is barely moving. Over the next 6 months the leading indicators give no clear lead: every quadrant sits between 23% and 27%. Long-term debt cycle: deleveraging via nominal growth, pressure 0.52 of 1. Short-term credit cycle: mid — steady. Policy lever: MP1 → MP2 — Rates could fall 3.9pp, short of the 5.8pp a typical recession has needed. A deep downturn would likely push the Fed back to balance-sheet tools.",
+  "narrative": "The economy reads as inflationary boom (growth flat, inflation flat) for 2 month(s) — borderline, since one axis is barely moving. Over the next 6 months the leading indicators give no clear lead: every quadrant sits between 21% and 29%. Long-term debt cycle: deleveraging via nominal growth, pressure 0.52 of 1. Short-term credit cycle: mid — steady. Policy lever: MP1 → MP2 — Rates could fall 3.9pp, short of the 5.8pp a typical recession has needed. A deep downturn would likely push the Fed back to balance-sheet tools.",
   "assets": [
    {
     "asset": "Inflation-linked (TIPS)",
-    "score": 0.386,
-    "base": 0.379,
+    "score": 0.283,
+    "base": 0.276,
     "overlay": 0.007,
-    "stance": "FAVOURED",
-    "why": "Stagflation (27%) helps"
+    "stance": "TILT UP",
+    "why": "Stagflation (21%) helps"
    },
    {
     "asset": "Gold",
-    "score": 0.316,
-    "base": 0.302,
+    "score": 0.219,
+    "base": 0.206,
     "overlay": 0.014,
     "stance": "TILT UP",
-    "why": "Stagflation (27%) helps"
-   },
-   {
-    "asset": "Commodities",
-    "score": 0.149,
-    "base": 0.145,
-    "overlay": 0.005,
-    "stance": "TILT UP",
-    "why": "Inflationary boom (27%) helps"
-   },
-   {
-    "asset": "Cash / T-bills",
-    "score": -0.02,
-    "base": -0.02,
-    "overlay": 0.0,
-    "stance": "NEUTRAL",
-    "why": "Goldilocks (23%) hurts"
-   },
-   {
-    "asset": "Corporate Credit",
-    "score": -0.036,
-    "base": -0.036,
-    "overlay": 0.0,
-    "stance": "NEUTRAL",
-    "why": "Stagflation (27%) hurts"
+    "why": "Stagflation (21%) helps"
    },
    {
     "asset": "Nominal Treasuries",
-    "score": -0.062,
-    "base": -0.048,
+    "score": 0.108,
+    "base": 0.121,
     "overlay": -0.014,
+    "stance": "TILT UP",
+    "why": "Deflationary slowdown (29%) helps"
+   },
+   {
+    "asset": "Corporate Credit",
+    "score": 0.003,
+    "base": 0.003,
+    "overlay": 0.0,
     "stance": "NEUTRAL",
-    "why": "Inflationary boom (27%) hurts"
+    "why": "Goldilocks (29%) helps"
+   },
+   {
+    "asset": "Commodities",
+    "score": -0.009,
+    "base": -0.014,
+    "overlay": 0.005,
+    "stance": "NEUTRAL",
+    "why": "Deflationary slowdown (29%) hurts"
+   },
+   {
+    "asset": "Cash / T-bills",
+    "score": -0.037,
+    "base": -0.037,
+    "overlay": 0.0,
+    "stance": "NEUTRAL",
+    "why": "Goldilocks (29%) hurts"
    },
    {
     "asset": "US Equities",
-    "score": -0.086,
-    "base": -0.086,
+    "score": -0.046,
+    "base": -0.046,
     "overlay": 0.0,
     "stance": "NEUTRAL",
-    "why": "Stagflation (27%) hurts"
+    "why": "Goldilocks (29%) helps"
    }
   ],
   "risks": [
@@ -5762,16 +5767,16 @@
    "Rate cuts alone may not be enough in a real downturn."
   ],
   "watch": [
-   "Core capital goods orders, YoY (+1.32σ, pushing growth up)",
+   "Core capital goods orders, YoY (+1.0σ, pushing growth up)",
    "Building permits, YoY (-0.85σ, pushing growth down)",
-   "10Y breakeven, 6m change (-0.47σ, pushing inflation down)",
-   "Core PCE 3m annualised minus YoY (+0.46σ, pushing inflation up)"
+   "10Y breakeven, 6m change (-0.46σ, pushing inflation down)",
+   "Core PCE 3m annualised minus YoY (+0.37σ, pushing inflation up)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-22",
+  "engine_as_of": "2026-12-23",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5781,15 +5786,15 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.09",
-    "dalio": "Flat now (+0.06σ over 6m) · 50% odds of rising in 6m",
+    "engine": "Sluggish · composite momentum -0.08",
+    "dalio": "Flat now (+0.08σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
    {
     "topic": "Inflation direction",
     "engine": "Stable",
-    "dalio": "Rising (+0.30pp over 6m) · 53% odds of rising in 6m",
-    "agree": false
+    "dalio": "Flat (+0.12pp over 6m) · 42% odds of rising in 6m",
+    "agree": true
    },
    {
     "topic": "Downside risk",
@@ -5810,8 +5815,8 @@
     "agree": null
    }
   ],
-  "agree_count": 1,
-  "disagree_count": 2,
+  "agree_count": 2,
+  "disagree_count": 1,
   "note": "The engine answers 'how likely is a recession in the next year'. The Dalio lens answers 'which growth-and-inflation environment is coming, and how much room is left in the debt cycle'. Disagreement is information, not an error."
  }
 }

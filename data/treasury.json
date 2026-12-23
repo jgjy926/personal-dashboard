@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T14:17:51+00:00",
+    "generated_at": "2026-12-23T13:59:04+00:00",
     "sources": {
       "auctions": "TreasuryDirect (upcoming auctions)",
       "results": "TreasuryDirect (auction results)",
@@ -64,9 +64,37 @@
       "indirect_accepted": null,
       "direct_accepted": null,
       "dealer_accepted": null
+    },
+    {
+      "auction_date": "",
+      "issue_date": "2026-12-28",
+      "security_type": "Bond",
+      "term": "19-Year 11-Month",
+      "cusip": "912810UZ9",
+      "stop_rate": 5.44,
+      "investment_rate": null,
+      "coupon": 5.375,
+      "median_rate": null,
+      "bid_to_cover": 2.8,
+      "allotted_at_high": null,
+      "tendered": null,
+      "accepted": null,
+      "indirect_accepted": null,
+      "direct_accepted": null,
+      "dealer_accepted": null
     }
   ],
   "recent_buybacks": [
+    {
+      "operation_date": "2026-12-22",
+      "settlement_date": "2026-12-23",
+      "operation_type": "Liquidity Support",
+      "security_type": "Nominal Coupons",
+      "maturity_bucket": "10Y to 20Y",
+      "par_offered": 74103000000.0,
+      "par_accepted": 6000000000.0,
+      "par_cap": 6000000000.0
+    },
     {
       "operation_date": "2026-12-17",
       "settlement_date": "2026-12-18",
@@ -116,16 +144,6 @@
       "par_offered": 75775000000.0,
       "par_accepted": 6000000000.0,
       "par_cap": 6000000000.0
-    },
-    {
-      "operation_date": "2026-11-19",
-      "settlement_date": "2026-11-20",
-      "operation_type": "Liquidity Support",
-      "security_type": "Nominal Coupons",
-      "maturity_bucket": "7Y to 10Y",
-      "par_offered": 3078000000.0,
-      "par_accepted": 254000000.0,
-      "par_cap": 4000000000.0
     }
   ]
 }

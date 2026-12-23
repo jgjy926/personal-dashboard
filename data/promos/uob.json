@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "campaign",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-22T00:00:00+00:00",
-    "today": "2026-12-22",
-    "new_today": 0,
-    "count": 4,
+    "generated_at": "2026-12-23T00:00:00+00:00",
+    "today": "2026-12-23",
+    "new_today": 1,
+    "count": 5,
     "note": "UOB's featured card campaigns. tnc_summary is written from the banner + T&C by summarize_campaign.py or the Console."
   },
   "promotions": [
@@ -55,6 +55,20 @@
       "tnc_summary": "Poster is a banner image with no visible offer, minimum spend or campaign period, so no details are stated. Refer to the linked terms and conditions for the offer.",
       "summary_source": "",
       "end_date": ""
+    },
+    {
+      "id": "c8f7904861",
+      "bank": "uob",
+      "title": "Win the latest phone and 50% cashback daily",
+      "desc": "Enrol now and spend with your UOB Card for daily chances to win an iPhone Duo or Samsung Galaxy Z Fold8 Ultra, plus 50% cashback.",
+      "link": "https://www.uob.com.my/personal/promotions/festive-spendsation-campaign.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/festive-spendsation-campaign/1920x600.png",
+      "category": "Cashback",
+      "period": "1 December 2026 till 31 March 2027",
+      "first_seen": "2026-12-23",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/festive-spendsation-campaign/festive-spendsation-final.pdf",
+      "tnc_summary": "",
+      "end_date": "2027-03-31"
     },
     {
       "id": "eae2e23e5e",

@@ -4,13 +4,28 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-22T00:00:00+00:00",
-    "today": "2026-12-22",
-    "new_today": 0,
-    "count": 343,
+    "generated_at": "2026-12-23T00:00:00+00:00",
+    "today": "2026-12-23",
+    "new_today": 2,
+    "count": 344,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
+    {
+      "id": "a9e613cc78",
+      "bank": "uob",
+      "title": "Bacio Italian Kitchen",
+      "link": "https://www.uob.com.my/personal/promotions/bacio-italian-kitchen.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/bacio-italian-kitchen/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "1 January 2027 to 30 June 2027",
+      "first_seen": "2026-12-23",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/bacio-italian-kitchen.page",
+      "tnc_summary": "15% off total bill with a minimum spend of RM300 (capped at RM100)",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
+    },
     {
       "id": "f307970cd7",
       "bank": "uob",
@@ -1692,21 +1707,6 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "c512954849",
-      "bank": "uob",
-      "title": "Corks Out",
-      "link": "https://uob.com.my/personal/promotions/corks-out.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/corks-out/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Western",
-      "period": "1 July 2026 to 31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://uob.com.my/personal/promotions/corks-out.page",
-      "tnc_summary": "10% off total à la carte bill (Card type: UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · 5% off total à la carte bill (Card type: All other UOB Credit and Debit Cards)",
-      "summary_source": "bank",
-      "end_date": "2026-12-31"
-    },
-    {
       "id": "c76e17af3f",
       "bank": "uob",
       "title": "Chi Hao",
@@ -1717,6 +1717,21 @@
       "period": "1 July 2026 to 31 December 2026",
       "first_seen": "2026-10-11",
       "tnc_link": "https://uob.com.my/personal/promotions/chi-hao.page",
+      "tnc_summary": "10% off total à la carte bill (Card type: UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · 5% off total à la carte bill (Card type: All other UOB Credit and Debit Cards)",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "c512954849",
+      "bank": "uob",
+      "title": "COAL by Corks Out",
+      "link": "https://uob.com.my/personal/promotions/corks-out.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/corks-out/360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Western",
+      "period": "1 July 2026 to 31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://uob.com.my/personal/promotions/corks-out.page",
       "tnc_summary": "10% off total à la carte bill (Card type: UOB Zenith, Visa Infinite, PRVI Miles Elite and Lady's Solitaire Cards) · 5% off total à la carte bill (Card type: All other UOB Credit and Debit Cards)",
       "summary_source": "bank",
       "end_date": "2026-12-31"
@@ -2350,6 +2365,21 @@
       "tnc_summary": "10% off with a minimum spend of RM100",
       "summary_source": "bank",
       "end_date": "2026-12-31"
+    },
+    {
+      "id": "83b07c5172",
+      "bank": "uob",
+      "title": "Robotique",
+      "link": "https://www.uob.com.my/personal/promotions/robotique.page",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/robotique/360x240.jpg",
+      "category": "Shopping",
+      "subcategory": "In Store",
+      "period": "1 January 2027 to 30 June 2027",
+      "first_seen": "2026-12-23",
+      "tnc_link": "https://www.uob.com.my/personal/promotions/robotique.page",
+      "tnc_summary": "RM30 off with a minimum spend of RM500",
+      "summary_source": "bank",
+      "end_date": "2027-06-30"
     },
     {
       "id": "4ebab6c509",
@@ -4390,21 +4420,6 @@
       "tnc_summary": "15% off Best Available Rates (Promo code: UOB15) · 15% off food bill (Pinang Restaurant and Bar, Spice Market Café, Lobby Lounge, Rasa Deli) · 15% off spa Treatments",
       "summary_source": "bank",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "04bb9d38db",
-      "bank": "uob",
-      "title": "Traveloka",
-      "link": "https://www.uob.com.my/personal/promotions/traveloka.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/traveloka/360x240.gif",
-      "category": "Travel",
-      "subcategory": "Services",
-      "period": "31 March 2026 to 22 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/traveloka.page",
-      "tnc_summary": "Up to RM100 off on Traveloka · 3% off flights with a minimum spend of RM1,000 (capped at RM100) · 8% off hotels with a minimum spend of RM600 (capped at RM50) · Promo code: UOBTUE",
-      "summary_source": "bank",
-      "end_date": "2026-12-22"
     },
     {
       "id": "39c0eed07f",
