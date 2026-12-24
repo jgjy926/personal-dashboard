@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T14:02:19+00:00",
+  "generated_at": "2026-12-24T14:05:03+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -1807,8 +1807,8 @@
     "p_up": 0.5,
     "as_of": "2026-11",
     "method": "persistence",
-    "p_model": 0.428,
-    "lead": -0.04,
+    "p_model": 0.434,
+    "lead": -0.03,
     "momentum": 0.081,
     "skill": {
      "n": 317,
@@ -1840,7 +1840,7 @@
      },
      {
       "date": "2016-09",
-      "p": 0.487,
+      "p": 0.488,
       "actual": 1
      },
      {
@@ -1920,7 +1920,7 @@
      },
      {
       "date": "2018-01",
-      "p": 0.529,
+      "p": 0.53,
       "actual": 0
      },
      {
@@ -2692,7 +2692,7 @@
      },
      {
       "date": "2020-07",
-      "p": 0.612,
+      "p": 0.611,
       "actual": 1
      },
      {
@@ -3060,8 +3060,8 @@
      "sid": "PERMIT",
      "label": "Building permits, YoY",
      "date": "2026-11",
-     "value": -15.77,
-     "z": -0.85,
+     "value": -14.14,
+     "z": -0.77,
      "pushing": "down"
     },
     {
@@ -3069,15 +3069,15 @@
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
      "value": 0.59,
-     "z": -0.75,
+     "z": -0.76,
      "pushing": "down"
     },
     {
      "sid": "ICSA",
      "label": "Initial jobless claims, YoY (inverted)",
      "date": "2026-12",
-     "value": -14.25,
-     "z": 0.23,
+     "value": -15.32,
+     "z": 0.24,
      "pushing": "flat"
     },
     {
@@ -3094,8 +3094,8 @@
      "sid": "T10YIE",
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
-     "value": -0.17,
-     "z": -0.46,
+     "value": -0.16,
+     "z": -0.45,
      "pushing": "down"
     },
     {
@@ -3110,8 +3110,8 @@
      "sid": "DCOILWTICO",
      "label": "WTI oil, 6m % change",
      "date": "2026-12",
-     "value": -1.88,
-     "z": -0.29,
+     "value": -1.7,
+     "z": -0.28,
      "pushing": "down"
     },
     {
@@ -3150,7 +3150,7 @@
    "deficit_pct_gdp": 5.75,
    "deficit_year": "2025",
    "primary_balance_pct_gdp": -1.81,
-   "debt_stabilising_primary": -3.15,
+   "debt_stabilising_primary": -3.14,
    "foreign_share": 23.6,
    "foreign_share_5y_change": -2.8,
    "household_debt_service": 11.1
@@ -5694,8 +5694,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 4.07,
   "gold_as_of": "2026-12",
-  "gold_12m": -17.13,
-  "gold": 3597.0,
+  "gold_12m": -15.71,
+  "gold": 3659.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
@@ -5768,15 +5768,15 @@
   ],
   "watch": [
    "Core capital goods orders, YoY (+1.0σ, pushing growth up)",
-   "Building permits, YoY (-0.85σ, pushing growth down)",
-   "10Y breakeven, 6m change (-0.46σ, pushing inflation down)",
+   "Building permits, YoY (-0.77σ, pushing growth down)",
+   "10Y breakeven, 6m change (-0.45σ, pushing inflation down)",
    "Core PCE 3m annualised minus YoY (+0.37σ, pushing inflation up)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-23",
+  "engine_as_of": "2026-12-24",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5786,7 +5786,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.08",
+    "engine": "Sluggish · composite momentum -0.09",
     "dalio": "Flat now (+0.08σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
