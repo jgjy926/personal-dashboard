@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "campaign",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-24T00:00:00+00:00",
-    "today": "2026-12-24",
+    "generated_at": "2026-12-25T00:00:00+00:00",
+    "today": "2026-12-25",
     "new_today": 0,
-    "count": 5,
+    "count": 4,
     "note": "UOB's featured card campaigns. tnc_summary is written from the banner + T&C by summarize_campaign.py or the Console."
   },
   "promotions": [
@@ -70,21 +70,6 @@
       "tnc_summary": "",
       "summary_source": "",
       "end_date": "2027-03-31"
-    },
-    {
-      "id": "eae2e23e5e",
-      "bank": "uob",
-      "title": "Travel further with daily cashback",
-      "desc": "Earn up to RM100 cashback daily when you spend overseas with UOB Cards.",
-      "link": "https://www.uob.com.my/personal/promotions/overseas-spend.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/overseas-spend/kv-1440x450.png",
-      "category": "Travel",
-      "period": "till 30 Nov 2027",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/overseas-spend/jul-oct-overseas-spend-campaign-tnc.pdf",
-      "tnc_summary": "UOB overseas-spend campaign ('Travel further with daily cashback'). The poster image shows a travel scene only, with no visible cashback rate, minimum spend, eligible cards or campaign period.",
-      "summary_source": "",
-      "end_date": "2027-11-30"
     }
   ]
 }
