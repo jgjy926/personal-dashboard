@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T13:59:18+00:00",
+    "generated_at": "2026-12-26T13:23:37+00:00",
     "sample": false,
     "source": "FRED (keyless CSV) + Yahoo Finance + Japan MoF + NY Fed",
     "data_note": "Live data. Freshness shows the DATA date, not the fetch date. FRED supplies each series' settled history; the US Treasury's own daily curve extends the nominal and TIPS yields, and Yahoo Finance extends the market-traded series, over the days FRED has not published yet (FRED batches the curve series, the Fed's H.10 dollar release is weekly, the EIA crude series are batched). Every card names the source behind its latest point, and the ones with no faster publisher carry their release cadence instead.",
     "disclaimer": "For monitoring context only. The regime flag is a heuristic, not a signal.",
     "missing_series": [],
-    "latest_observation": "2026-12-25"
+    "latest_observation": "2026-12-24"
   },
   "snapshot": [
     {
@@ -137,13 +137,12 @@
     {
       "id": "USDJPY",
       "label": "USD/JPY",
-      "value": 161.8,
+      "value": 161.81,
       "unit": "¥",
-      "change": -0.01,
-      "as_of": "2026-12-25",
+      "change": 0.2,
+      "as_of": "2026-12-24",
       "freq": "daily",
-      "source": "FRED DEXJPUS + Yahoo JPY=X",
-      "provisional": true
+      "source": "FRED DEXJPUS + Yahoo JPY=X"
     },
     {
       "id": "CSUSHPISA",
@@ -771,7 +770,7 @@
         157.25,
         157.47,
         159.74,
-        161.8
+        161.81
       ]
     },
     "unit": "JPY per USD",
