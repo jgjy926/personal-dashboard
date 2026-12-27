@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T13:23:37+00:00",
+    "generated_at": "2026-12-27T13:34:06+00:00",
     "sample": false,
     "source": "FRED (keyless CSV) + Yahoo Finance + Japan MoF + NY Fed",
     "data_note": "Live data. Freshness shows the DATA date, not the fetch date. FRED supplies each series' settled history; the US Treasury's own daily curve extends the nominal and TIPS yields, and Yahoo Finance extends the market-traded series, over the days FRED has not published yet (FRED batches the curve series, the Fed's H.10 dollar release is weekly, the EIA crude series are batched). Every card names the source behind its latest point, and the ones with no faster publisher carry their release cadence instead.",
@@ -72,9 +72,9 @@
     {
       "id": "GOLD",
       "label": "Gold (LBMA)",
-      "value": 3646.7,
+      "value": 3651.5,
       "unit": "$",
-      "change": 28.1,
+      "change": 32.9,
       "as_of": "2026-12-24",
       "freq": "daily",
       "source": "Yahoo GC=F"
@@ -82,9 +82,9 @@
     {
       "id": "BRENT",
       "label": "Brent Crude",
-      "value": 90.8,
+      "value": 87.94,
       "unit": "$",
-      "change": 0.15,
+      "change": -2.71,
       "as_of": "2026-12-24",
       "freq": "daily",
       "source": "FRED DCOILBRENTEU + Yahoo BZ=F"
@@ -92,9 +92,9 @@
     {
       "id": "WTI",
       "label": "WTI Crude",
-      "value": 80.93,
+      "value": 80.63,
       "unit": "$",
-      "change": -0.36,
+      "change": -0.66,
       "as_of": "2026-12-24",
       "freq": "daily",
       "source": "FRED DCOILWTICO + Yahoo CL=F"
@@ -387,7 +387,7 @@
         4202.3,
         3898.9,
         3665.8,
-        3646.7
+        3651.5
       ],
       "sp500": [
         4515.6,
@@ -578,7 +578,7 @@
         115.91,
         120.15,
         99.13,
-        90.8
+        87.94
       ],
       "wti": [
         89.16,
@@ -640,7 +640,7 @@
         97.18,
         107.56,
         82.77,
-        80.93
+        80.63
       ]
     },
     "unit": "$/bbl",
