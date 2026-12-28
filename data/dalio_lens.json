@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T13:37:39+00:00",
+  "generated_at": "2026-12-28T16:57:12+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -5694,8 +5694,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 4.07,
   "gold_as_of": "2026-12",
-  "gold_12m": -15.89,
-  "gold": 3652.0,
+  "gold_12m": -17.05,
+  "gold": 3601.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
@@ -5776,7 +5776,7 @@
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-27",
+  "engine_as_of": "2026-12-28",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5786,7 +5786,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.09",
+    "engine": "Sluggish · composite momentum -0.08",
     "dalio": "Flat now (+0.08σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
