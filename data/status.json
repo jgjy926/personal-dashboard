@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-28T16:57:12+00:00",
+  "generated_at": "2026-12-29T15:14:50+00:00",
   "run": {
     "trigger": "schedule",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/52341545424"
+    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/52549276228"
   },
   "sources": {
     "apims": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
-      "note": "[fetch_apims] 68/68 stations reporting, as of 2026-12-29T00:00:00+08:00 -> data/apims.json"
+      "note": "[fetch_apims] 68/68 stations reporting, as of 2026-12-29T23:00:00+08:00 -> data/apims.json"
     },
     "aqforecast": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
-      "note": "[aq_forecast] run 20261227_12: 68/68 stations, 3 days, 108 maps -> data/aq_forecast.json"
+      "note": "[aq_forecast] O3_d02_20261231_06LST.png: The read operation timed out"
     },
     "dalio": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
       "note": "[dalio] wrote /home/runner/work/personal-dashboard/personal-dashboard/data/dalio_lens.json - 35/35 series; quadrant=reflation -> goldilocks; debt stage=Deleveraging via nominal growth pressure=0.523"
     },
     "engine": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
-      "note": "[ingest] 84/84 series OK, 5 new obs, 1 revisions"
+      "note": "[ingest] 84/84 series OK, 27 new obs, 11 revisions"
     },
     "hlb": {
       "result": "fail",
-      "at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
       "last_ok_at": "2026-12-18T13:02:45+00:00",
-      "fail_streak": 10,
+      "fail_streak": 11,
       "error": "requests.exceptions.HTTPError: 567 Server Error: Unknown Status for url: https://www.hlb.com.my/bin/hlb/PromotionTeaserUtil?locale=en&targetedSection=%2Fcontent%2Fhlb%2Fmy%2Fen%2Fpersonal-banking%2Fpromotions&targetedCategory=all&targetedPillar=%2Fcontent%2Fsite-configuration%2Fhlb-site%2Fmy%2Fdialo"
     },
     "macro": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
-      "note": "[fetch_macro] NYFED_SRF: 373 days (latest 2026-12-28, $0.0bn); alert=normal (peak $0.002bn on 2026-12-21)"
+      "note": "[fetch_macro] NYFED_SRF: 373 days (latest 2026-12-29, $0.0bn); alert=normal (peak $0.002bn on 2026-12-22)"
     },
     "pbb": {
       "result": "fail",
-      "at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
       "last_ok_at": "2026-12-17T13:26:46+00:00",
-      "fail_streak": 11,
+      "fail_streak": 12,
       "error": "requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "summarize": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
       "note": "[summarize] 7 promo(s) need a summary but no ANTHROPIC_API_KEY is set - skipping. Use the Card Promos Console, or --apply a summary map."
     },
     "treasury": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
       "note": "[fetch_treasury] upcoming auctions: 0"
     },
     "uob": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
       "note": "[uob] 4 campaigns -> data/promos/uob.draft.json. Next: python tools/merge_campaign.py"
     },
     "uob-deals": {
       "result": "ok",
-      "at": "2026-12-28T16:57:12+00:00",
-      "last_ok_at": "2026-12-28T16:57:12+00:00",
+      "at": "2026-12-29T15:14:50+00:00",
+      "last_ok_at": "2026-12-29T15:14:50+00:00",
       "fail_streak": 0,
       "note": "[uob] 344 deals -> data/promos/uob-deals.draft.json. Next: python tools/merge_campaign.py"
     }

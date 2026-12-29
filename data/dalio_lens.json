@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T16:57:12+00:00",
+  "generated_at": "2026-12-29T15:14:49+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3095,7 +3095,7 @@
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
      "value": -0.16,
-     "z": -0.45,
+     "z": -0.44,
      "pushing": "down"
     },
     {
@@ -3145,7 +3145,7 @@
    "interest_to_receipts_percentile": 0.796,
    "interest_pct_gdp": 4.02,
    "effective_rate": 3.31,
-   "ten_year_q": 5.02,
+   "ten_year_q": 5.03,
    "r_minus_g": -2.75,
    "deficit_pct_gdp": 5.75,
    "deficit_year": "2025",
@@ -3230,7 +3230,7 @@
    "stage": "Mid — steady",
    "detail": "Credit is growing and policy is steady.",
    "fed_funds_12m_change": 0.0,
-   "bank_credit_yoy": 6.84,
+   "bank_credit_yoy": 6.81,
    "bank_credit_yoy_6m_ago": 6.56,
    "in_recession": false
   },
@@ -5401,7 +5401,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.47,
-  "ten_year": 4.97,
+  "ten_year": 4.98,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5692,10 +5692,10 @@
  "external": {
   "available": true,
   "usd_as_of": "2026-12",
-  "usd_12m": 4.07,
+  "usd_12m": 4.17,
   "gold_as_of": "2026-12",
-  "gold_12m": -17.05,
-  "gold": 3601.0,
+  "gold_12m": -17.36,
+  "gold": 3588.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
@@ -5769,14 +5769,14 @@
   "watch": [
    "Core capital goods orders, YoY (+1.0σ, pushing growth up)",
    "Building permits, YoY (-0.77σ, pushing growth down)",
-   "10Y breakeven, 6m change (-0.45σ, pushing inflation down)",
+   "10Y breakeven, 6m change (-0.44σ, pushing inflation down)",
    "Core PCE 3m annualised minus YoY (+0.37σ, pushing inflation up)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-28",
+  "engine_as_of": "2026-12-29",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5786,7 +5786,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.08",
+    "engine": "Sluggish · composite momentum -0.09",
     "dalio": "Flat now (+0.08σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
