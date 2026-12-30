@@ -6,7 +6,7 @@ redone every run).
 
 Flow (all $0, no paid API):
     python tools/scrape_campaign.py   # Public Bank -> data/promos/pbb.draft.json
-    python tools/scrape_hlb.py        # HLB         -> data/promos/hlb.draft.json
+    /update-hlb (Claude Code)         # HLB, by hand -> data/promos/hlb.draft.json
     python tools/scrape_uob.py        # UOB         -> data/promos/uob(.deals).draft.json
     python tools/merge_campaign.py    # every draft -> its data/promos/<feed>.json
 

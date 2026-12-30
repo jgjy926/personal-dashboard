@@ -75,6 +75,16 @@ class TestUpdate(unittest.TestCase):
         self.assertNotIn("error", rec)
 
 
+class TestLocalRun(unittest.TestCase):
+    def test_only_a_local_run_is_marked(self):
+        now = "2026-12-30T10:00:00+00:00"
+        self.assertEqual(ws.update({}, "ok", [], now, "local")["via"], "local")
+        self.assertEqual(ws.update({}, "fail", [], now, "local")["via"], "local")
+        self.assertNotIn("via", ws.update({"via": "local"}, "ok", [], now, "schedule"))
+        prior = {"result": "ok", "via": "local"}
+        self.assertEqual(ws.update(prior, None, [], now, "schedule"), prior)
+
+
 class TestIngestGrade(unittest.TestCase):
     """The engine exits 0 however little it ingested, so its log decides the grade."""
     NOW = "2026-10-31T18:20:00+00:00"

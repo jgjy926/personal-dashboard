@@ -1,8 +1,9 @@
 name: Refresh feeds & deploy
 
-# Runs the data fetchers on GitHub's runners (clean egress — FRED/Public Bank work
-# here even where a local sandbox is blocked), commits the refreshed public feeds,
-# and publishes the static dashboard to GitHub Pages. Entirely on free tiers.
+# Runs the data fetchers on GitHub's runners (clean egress — FRED works here even
+# where a local sandbox is blocked; Public Bank does not, see tools/refresh_local.py),
+# commits the refreshed public feeds, and publishes the static dashboard to GitHub
+# Pages. Entirely on free tiers.
 #
 # The Macro tab is driven by the sibling macro forecasting engine, which is
 # checked out alongside this repo and run here daily. Two things make that cheap:
@@ -153,9 +154,11 @@ jobs:
         continue-on-error: true
         # One feed per source in data/promos/. Each scraper writes only its own
         # draft, so one bank's outage or redesign leaves the others untouched.
-        # Public Bank: --max bounds only the promos still WITHOUT a summary, per
-        # listing (credit, debit and the combined hub each; the hub runs ~140).
-        # Any promo already summarised stays in the feed while the bank lists it.
+        # Public Bank is not here: since 2026-12-18 pbebank.com drops every
+        # connection from GitHub's runners, so tools/refresh_local.py scrapes it
+        # from a home PC and pushes the feed, which deploys through the fast path.
+        # Nor is HLB: its firewall refuses every script since 2026-12-19, so that
+        # feed is updated by hand (.claude/skills/update-hlb).
         # Each bank's exit code goes to scrape-outcomes for write_status.py.
         run: |
           scrape() {
@@ -164,8 +167,6 @@ jobs:
             echo "$key=$rc" >> "$RUNNER_TEMP/scrape-outcomes"
             [ "$rc" -eq 0 ] || echo "::warning::$key promo scrape failed (exit $rc)"
           }
-          scrape pbb python tools/scrape_campaign.py --max 15
-          scrape hlb python tools/scrape_hlb.py
           scrape uob python tools/scrape_uob.py --only campaigns
           scrape uob-deals python tools/scrape_uob.py --only deals
           python tools/merge_campaign.py

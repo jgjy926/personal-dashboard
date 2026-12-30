@@ -5,7 +5,7 @@ promo_feed.py — what every card-promo scraper and tool shares.
 The Card Promos tab reads one feed per SOURCE, not one big file:
 
     data/promos/pbb.json         Public Bank card campaigns      (scrape_campaign.py)
-    data/promos/hlb.json         Hong Leong Bank "Cards" promos  (scrape_hlb.py)
+    data/promos/hlb.json         Hong Leong Bank "Cards" promos  (by hand: /update-hlb)
     data/promos/uob.json         UOB featured card campaigns     (scrape_uob.py)
     data/promos/uob-deals.json   UOB card merchant deals         (scrape_uob.py)
 

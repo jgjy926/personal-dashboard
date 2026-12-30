@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Unit tests for the HLB / UOB scrapers and the shared promo helpers — no network.
+"""Unit tests for the UOB scraper and the shared promo helpers — no network.
 
     python -m unittest discover -s tools -p 'test_*.py'
 
 The HTML parsers need BeautifulSoup; CI's test job installs no scraper deps, so
 those tests skip there and run wherever bs4 is installed. The fixtures are trimmed
-copies of what the banks' pages returned in October 2026.
+copies of what the bank's pages returned in October 2026.
 """
 from __future__ import annotations
 
@@ -30,11 +30,7 @@ for mod in ("requests", "bs4"):
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import promo_feed as pf  # noqa: E402
-import scrape_hlb as hlb  # noqa: E402
 import scrape_uob as uob  # noqa: E402
-
-CARDS = hlb.CARDS_CATEGORY
-DEPOSIT = CARDS.replace("/66", "/2")
 
 
 class TestFindPeriod(unittest.TestCase):
@@ -48,37 +44,6 @@ class TestFindPeriod(unittest.TestCase):
 
     def test_nothing_printed(self):
         self.assertEqual(pf.find_period("Terms and conditions apply."), "")
-
-
-class TestHlbListing(unittest.TestCase):
-    def test_keeps_only_cards_and_strips_tracking(self):
-        doc = {"latest": {"listing": [
-            {"catogory": CARDS, "title": "Win  RM2,000", "desc": "Apply now",
-             "link": "/en/personal-banking/promotions/cards-acquisition-promotion.html",
-             "image": "/content/dam/x.jpg"},
-            {"catogory": DEPOSIT, "title": "3.88% p.a.", "link": "/en/personal-banking/promotions/dp.html"},
-            {"catogory": CARDS, "title": "iPhone",
-             "link": "/en/personal-banking/promotions/iphone.html?icp=hlb-en-promo-landing-cards-iphone18"},
-        ]}, "ending_soon": {"listing": [
-            {"catogory": CARDS, "title": "iPhone", "link": "/en/personal-banking/promotions/iphone.html"},
-        ]}}
-        got = hlb.card_items(doc)
-        self.assertEqual([g["title"] for g in got], ["Win RM2,000", "iPhone"])
-        self.assertEqual(got[1]["link"], "https://www.hlb.com.my/en/personal-banking/promotions/iphone.html")
-        self.assertEqual(got[0]["image"], "https://www.hlb.com.my/content/dam/x.jpg")
-
-    @unittest.skipUnless(HAS_BS4, "needs beautifulsoup4")
-    def test_detail_page(self):
-        html = """<header><img src="/content/dam/hlb/logo.svg"></header>
-        <img src="/content/dam/hlb/my/images/Promotions/2026/x/x-social-sharing.jpg">
-        <img src="/content/dam/hlb/my/images/Promotions/2026/x/header-banner.jpg">
-        <p>*From 18 August to 31 December 2026</p>
-        <a href="/content/dam/hlb/my/images/Promotions/2026/x/guide.pdf">Guide</a>
-        <a href="/content/dam/hlb/my/images/Promotions/2026/x/offer-tnc.pdf">T&amp;C</a>"""
-        got = hlb.parse_detail(html)
-        self.assertTrue(got["image"].endswith("/header-banner.jpg"))
-        self.assertTrue(got["tnc_link"].endswith("/offer-tnc.pdf"))
-        self.assertEqual(got["period"], "18 August to 31 December 2026")
 
 
 @unittest.skipUnless(HAS_BS4, "needs beautifulsoup4")

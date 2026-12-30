@@ -56,7 +56,7 @@ filters them by **bank** and category:
 | Feed | Scraper | What it holds |
 |---|---|---|
 | `pbb.json` | `tools/scrape_campaign.py` | Public Bank credit + debit card campaigns |
-| `hlb.json` | `tools/scrape_hlb.py` | HLB promos tagged **Cards** (read from the JSON servlet behind hlb.com.my's promotions page) |
+| `hlb.json` | `/update-hlb` (by hand) | HLB promos tagged **Cards** — the bank blocks scripts, see below |
 | `uob.json` | `tools/scrape_uob.py` | UOB's featured card campaigns |
 | `uob-deals.json` | `tools/scrape_uob.py` | UOB card merchant deals (Dining / Shopping / Travel / Lifestyle / Others) — shown under **Merchant deals** |
 
@@ -72,7 +72,6 @@ and the scrape step in `refresh.yml`.
 
 ```bash
 python tools/scrape_campaign.py --max 15   # Public Bank (details below)
-python tools/scrape_hlb.py
 python tools/scrape_uob.py
 python tools/merge_campaign.py
 ```
@@ -135,6 +134,26 @@ in the workflow if you've set `ANTHROPIC_API_KEY`, otherwise the Console. Amount
 easy to get wrong from OCR or PDF text alone, so the automatic path is deliberately
 allowed to decline: told to flag rather than guess, it leaves the summary blank and
 names the promo in the job log, and the card falls back to the 📄 Official T&C link.
+
+#### Public Bank refreshes from your PC (`tools/refresh_local.py`)
+Since 2026-12-18 pbebank.com closes the connection on every GitHub Actions run but still
+answers a home connection, so the daily workflow no longer scrapes it. Run this instead:
+
+```bash
+python tools/refresh_local.py             # scrape, merge, push; the site redeploys itself
+python tools/refresh_local.py --dry-run   # the same without the push
+```
+
+It works in a temporary worktree of `origin/main`, so your checkout is left alone, and
+records the result on the Status tab as a *local run*. **Worker refresh** does not cover
+Public Bank. If it hasn't run for 3 days the card turns Down ("Not rebuilt for 3 days").
+
+**HLB** has no scraper: since 2026-12-19 its firewall answers every script, from any
+connection, with a "Restricted Access" page (HTTP 567), so the old one was removed rather
+than disguised as a browser. Ask Claude Code to update the feed instead (`/update-hlb`): it
+reads the promotions page in a browser like any visitor and updates `hlb.json`. HLB's list
+changes about once a month; the Status tab asks for an update after 30 days, and promos
+past their end date hide themselves meanwhile.
 
 #### Publishing from the Console (`worker/promo-sync`)
 
@@ -372,7 +391,7 @@ serves `/api/*` or writes a `macro.json` in this shape. **You** register the FRE
 and deploy (`wrangler`).
 
 ### Campaign
-Done — `.github/workflows/refresh.yml` runs the three scrapers (each best-effort) →
+Done — `.github/workflows/refresh.yml` runs the UOB scraper (best-effort; Public Bank runs from your PC, HLB is updated by hand) →
 `merge_campaign.py` → `summarize_campaign.py` daily and commits `data/promos/`. The scrape and merge stay
 $0; only the optional auto-summary step costs anything (cents per *new* promo, and only
 when `ANTHROPIC_API_KEY` is set). Without that secret the pipeline is still fully

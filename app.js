@@ -1960,14 +1960,15 @@ MODS.status = function initStatus() {
     if (why) r.reasons.push({ level, why });
   };
   function gradeCI(r, rec) {
+    const who = rec && rec.via === 'local' ? 'local' : 'CI';   // tools/refresh_local.py, or GitHub Actions
     if (!rec) { r.facts.push(['Last CI run', '<span class="muted">none recorded yet</span>']); return; }
     const chip = { ok: '<span class="chip ok">ok</span>', degraded: '<span class="chip warn">degraded</span>' }[rec.result] || '<span class="chip bad">failed</span>';
-    r.facts.push(['Last CI run', `${chip} ${when(rec.at)}`]);
+    r.facts.push([`Last ${who} run`, `${chip} ${when(rec.at)}`]);
     if (rec.result !== 'ok') {
-      r.facts.push(['Last CI success', when(rec.last_ok_at)]);
+      r.facts.push([`Last ${who} success`, when(rec.last_ok_at)]);
       const verb = rec.result === 'degraded' ? 'degraded' : 'failed';
       raise(r, rec.fail_streak >= FAIL_DOWN ? 'down' : 'warn',
-        `CI ${rec.fail_streak > 1 ? `${verb} ${rec.fail_streak} runs in a row` : `${verb} on its last run`} — ${rec.result === 'degraded' ? 'the feed was rebuilt on stale data' : 'the page is serving the previous feed'}. ${rec.error || ''}`);
+        `${who === 'local' ? 'The local run' : 'CI'} ${rec.fail_streak > 1 ? `${verb} ${rec.fail_streak} runs in a row` : `${verb} on its last run`} — ${rec.result === 'degraded' ? 'the feed was rebuilt on stale data' : 'the page is serving the previous feed'}. ${rec.error || ''}`);
     }
     if (rec.note) r.facts.push(['Last run said', `<code class="st-note">${esc(rec.note)}</code>`]);
   }
@@ -2028,10 +2029,10 @@ MODS.status = function initStatus() {
       r.facts.push(['Rows', `${n('upcoming_auctions')} upcoming · ${n('recent_results')} results · ${n('recent_buybacks')} buybacks`]);
       if (!n('upcoming_auctions') && !n('recent_results')) raise(r, 'down', 'No auctions or results in the feed.');
     } },
-    ...[['pbb', 'Public Bank promos', 'pbb', 'tools/scrape_campaign.py'],
-        ['hlb', 'Hong Leong Bank promos', 'hlb', 'tools/scrape_hlb.py'],
+    ...[['pbb', 'Public Bank promos', 'pbb', 'tools/refresh_local.py (run on your PC)'],
+        ['hlb', 'Hong Leong Bank promos', 'hlb', 'updated by hand (/update-hlb)', 30],   // days before a reminder
         ['uob', 'UOB campaigns', 'uob', 'tools/scrape_uob.py'],
-        ['uob-deals', 'UOB merchant deals', 'uob-deals', 'tools/scrape_uob.py']].map(([feed, name, ci, via]) => ({
+        ['uob-deals', 'UOB merchant deals', 'uob-deals', 'tools/scrape_uob.py']].map(([feed, name, ci, via, remindDays]) => ({
       key: feed, name, tab: 'campaign', ci, via, async grade(r, rec) {
         gradeCI(r, rec);
         const d = await fetchJSON(`data/promos/${feed}.json`);
@@ -2041,6 +2042,10 @@ MODS.status = function initStatus() {
         const days = d.meta.today ? Math.round((Date.parse(today) - Date.parse(d.meta.today)) / 864e5) : null;
         r.facts.push(['Feed date', d.meta.today ? `${esc(d.meta.today)}${days ? ` <span class="muted">· ${days}d ago</span>` : ''}` : '—']);
         if (days == null) raise(r, 'warn', 'Feed carries no date.');
+        else if (remindDays) {
+          // The bank blocks scripts, so a person updates this feed: old is a reminder, not an outage.
+          if (days > remindDays) raise(r, 'warn', `Last updated ${days} days ago — time for the next one: /update-hlb in Claude Code.`);
+        }
         else if (days >= 3) raise(r, 'down', `Not rebuilt for ${days} days.`);
         else if (days >= 2) raise(r, 'warn', `Not rebuilt for ${days} days — the last daily run did not refresh it.`);
         if (!ps.length) { raise(r, 'down', 'Feed is empty — the scraper found no promos.'); return; }
@@ -2148,7 +2153,7 @@ MODS.status = function initStatus() {
       <div class="st-head">
         <span class="st-sum"><span class="chip ok">${n('ok')} OK</span> <span class="chip warn">${n('warn')} need attention</span> <span class="chip bad">${n('down')} down</span></span>
         <span class="muted">Checked ${esc(mytTime(new Date().toISOString(), true))} MYT · ${st
-          ? `last CI run ${esc(agoMin(st.generated_at))} (${esc(st.run.trigger || '?')})${st.run.url ? ` · <a href="${esc(st.run.url)}" target="_blank" rel="noopener">log</a>` : ''}`
+          ? `last run ${esc(agoMin(st.generated_at))} (${esc(st.run.trigger || '?')})${st.run.url ? ` · <a href="${esc(st.run.url)}" target="_blank" rel="noopener">log</a>` : ''}`
           : 'no CI status recorded yet (local build, or before the first run)'}</span>
       </div>
       ${order.map(i => cardHTML(SOURCES[i], graded[i])).join('')}

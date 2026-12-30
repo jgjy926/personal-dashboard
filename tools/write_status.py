@@ -18,6 +18,7 @@ just with 31 promos missing. So each run writes down, per source:
   note         the step's own one-line summary, e.g. "136 cards listed" (ok only)
   last_ok_at   the last run it fully succeeded, carried across runs
   fail_streak  consecutive failed or degraded runs, carried across runs
+  via          "local" when the run was tools/refresh_local.py on a PC, not CI
 
 A source the run skipped (the push-triggered fast path skips the promo scrape
 and the engine) keeps its previous record untouched, so the page always shows
@@ -116,7 +117,7 @@ def degraded_error(summary: re.Match | None, lines: list[str]) -> str:
     return f"only {good}/{total} series ingested" + (f": {cause}" if cause else "")
 
 
-def update(prior: dict, result: str | None, lines: list[str], now: str) -> dict:
+def update(prior: dict, result: str | None, lines: list[str], now: str, trigger: str = "") -> dict:
     """The new record for one source. A skipped source keeps its prior record."""
     if result is None:
         return prior
@@ -127,6 +128,8 @@ def update(prior: dict, result: str | None, lines: list[str], now: str) -> dict:
     rec = {"result": result, "at": now,
            "last_ok_at": now if result == "ok" else prior.get("last_ok_at", ""),
            "fail_streak": 0 if result == "ok" else int(prior.get("fail_streak", 0)) + 1}
+    if trigger == "local":
+        rec["via"] = "local"
     if result == "fail":
         rec["error"] = error_line(lines) or "step failed (no log captured)"
     elif degraded:
@@ -182,7 +185,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--step", action="append", default=[], help="key=outcome (repeatable)")
     ap.add_argument("--outcomes", help="file of key=exitcode lines")
     ap.add_argument("--logdir", help="directory holding log-<key>.txt files")
-    ap.add_argument("--trigger", default="", help="github.event_name")
+    ap.add_argument("--trigger", default="", help="github.event_name, or `local`")
     ap.add_argument("--out", default=STATUS)
     ap.add_argument("--merge-driver", nargs=2, metavar=("OURS", "THEIRS"),
                     help="act as a git merge driver for status.json instead")
@@ -210,7 +213,7 @@ def main(argv: list[str] | None = None) -> int:
         if normalise(outcome) is None and key not in sources:
             continue   # skipped, and never run before: nothing to record yet
         sources[key] = update(sources.get(key) or {}, normalise(outcome),
-                              read_log(args.logdir, key), now)
+                              read_log(args.logdir, key), now, args.trigger)
 
     server, repo, run_id = (os.environ.get(k, "") for k in
                             ("GITHUB_SERVER_URL", "GITHUB_REPOSITORY", "GITHUB_RUN_ID"))
