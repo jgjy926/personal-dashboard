@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T15:11:12+00:00",
+    "generated_at": "2026-12-30T11:01:55+00:00",
     "sources": {
       "auctions": "TreasuryDirect (upcoming auctions)",
       "results": "TreasuryDirect (auction results)",
@@ -13,15 +13,15 @@
   "recent_results": [
     {
       "auction_date": "",
-      "issue_date": "2026-12-15",
+      "issue_date": "2026-12-31",
       "security_type": "Note",
-      "term": "9-Year 11-Month",
-      "cusip": "91282CRX1",
-      "stop_rate": 4.977,
+      "term": "7-Year",
+      "cusip": "91282CSE2",
+      "stop_rate": 4.985,
       "investment_rate": null,
-      "coupon": 5.0,
+      "coupon": 4.875,
       "median_rate": null,
-      "bid_to_cover": 2.64,
+      "bid_to_cover": 2.3,
       "allotted_at_high": null,
       "tendered": null,
       "accepted": null,

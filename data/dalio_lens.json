@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T15:14:49+00:00",
+  "generated_at": "2026-12-30T11:02:06+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3095,7 +3095,7 @@
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
      "value": -0.16,
-     "z": -0.44,
+     "z": -0.43,
      "pushing": "down"
     },
     {
@@ -5694,8 +5694,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 4.17,
   "gold_as_of": "2026-12",
-  "gold_12m": -17.36,
-  "gold": 3588.0,
+  "gold_12m": -18.06,
+  "gold": 3557.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
@@ -5769,7 +5769,7 @@
   "watch": [
    "Core capital goods orders, YoY (+1.0σ, pushing growth up)",
    "Building permits, YoY (-0.77σ, pushing growth down)",
-   "10Y breakeven, 6m change (-0.44σ, pushing inflation down)",
+   "10Y breakeven, 6m change (-0.43σ, pushing inflation down)",
    "Core PCE 3m annualised minus YoY (+0.37σ, pushing inflation up)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."

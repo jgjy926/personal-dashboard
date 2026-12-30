@@ -1,82 +1,81 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T15:11:12+00:00",
+    "generated_at": "2026-12-30T11:01:54+00:00",
     "sample": false,
     "source": "FRED (keyless CSV) + Yahoo Finance + Japan MoF + NY Fed",
     "data_note": "Live data. Freshness shows the DATA date, not the fetch date. FRED supplies each series' settled history; the US Treasury's own daily curve extends the nominal and TIPS yields, and Yahoo Finance extends the market-traded series, over the days FRED has not published yet (FRED batches the curve series, the Fed's H.10 dollar release is weekly, the EIA crude series are batched). Every card names the source behind its latest point, and the ones with no faster publisher carry their release cadence instead.",
     "disclaimer": "For monitoring context only. The regime flag is a heuristic, not a signal.",
     "missing_series": [],
-    "latest_observation": "2026-12-29"
+    "latest_observation": "2026-12-30"
   },
   "snapshot": [
     {
       "id": "DGS10",
       "label": "10Y Nominal Yield",
-      "value": 5.04,
+      "value": 5.07,
       "unit": "%",
-      "change": 0.0,
-      "as_of": "2026-12-28",
+      "change": 0.03,
+      "as_of": "2026-12-29",
       "freq": "daily",
       "source": "FRED DGS10 + US Treasury"
     },
     {
       "id": "DGS30",
       "label": "30Y Nominal Yield",
-      "value": 5.44,
+      "value": 5.46,
       "unit": "%",
-      "change": 0.01,
-      "as_of": "2026-12-28",
+      "change": 0.02,
+      "as_of": "2026-12-29",
       "freq": "daily",
       "source": "FRED DGS30 + US Treasury"
     },
     {
       "id": "DFII10",
       "label": "Real 10Y Yield (TIPS)",
-      "value": 2.87,
+      "value": 2.89,
       "unit": "%",
-      "change": 0.0,
-      "as_of": "2026-12-28",
+      "change": 0.02,
+      "as_of": "2026-12-29",
       "freq": "daily",
       "source": "FRED DFII10 + US Treasury"
     },
     {
       "id": "DFII30",
       "label": "Real 30Y Yield (TIPS)",
-      "value": 3.27,
+      "value": 3.29,
       "unit": "%",
-      "change": 0.0,
-      "as_of": "2026-12-28",
+      "change": 0.02,
+      "as_of": "2026-12-29",
       "freq": "daily",
       "source": "FRED DFII30 + US Treasury"
     },
     {
       "id": "T10YIE",
       "label": "Breakeven Inflation",
-      "value": 2.17,
+      "value": 2.18,
       "unit": "%",
-      "change": 0.0,
-      "as_of": "2026-12-28",
+      "change": 0.01,
+      "as_of": "2026-12-29",
       "freq": "daily",
       "source": "FRED T10YIE"
     },
     {
       "id": "SP500",
       "label": "S&P 500",
-      "value": 7407.25,
+      "value": 7393.4,
       "unit": "",
-      "change": -11.72,
+      "change": -25.57,
       "as_of": "2026-12-29",
       "freq": "daily",
-      "source": "FRED SP500 + Yahoo ^GSPC",
-      "provisional": true
+      "source": "FRED SP500"
     },
     {
       "id": "GOLD",
       "label": "Gold (LBMA)",
-      "value": 3586.9,
+      "value": 3557.2,
       "unit": "$",
-      "change": -16.2,
-      "as_of": "2026-12-29",
+      "change": -7.0,
+      "as_of": "2026-12-30",
       "freq": "daily",
       "source": "Yahoo GC=F",
       "provisional": true
@@ -84,10 +83,10 @@
     {
       "id": "BRENT",
       "label": "Brent Crude",
-      "value": 88.38,
+      "value": 85.45,
       "unit": "$",
-      "change": -1.77,
-      "as_of": "2026-12-29",
+      "change": -3.92,
+      "as_of": "2026-12-30",
       "freq": "daily",
       "source": "FRED DCOILBRENTEU + Yahoo BZ=F",
       "provisional": true
@@ -95,10 +94,10 @@
     {
       "id": "WTI",
       "label": "WTI Crude",
-      "value": 80.04,
+      "value": 77.27,
       "unit": "$",
-      "change": 0.15,
-      "as_of": "2026-12-29",
+      "change": -1.66,
+      "as_of": "2026-12-30",
       "freq": "daily",
       "source": "FRED DCOILWTICO + Yahoo CL=F",
       "provisional": true
@@ -130,10 +129,10 @@
     {
       "id": "DXY",
       "label": "Dollar Index (ICE DXY)",
-      "value": 106.44,
+      "value": 106.91,
       "unit": "",
-      "change": 0.04,
-      "as_of": "2026-12-29",
+      "change": 0.1,
+      "as_of": "2026-12-30",
       "freq": "daily",
       "source": "Yahoo DX-Y.NYB",
       "provisional": true,
@@ -142,10 +141,10 @@
     {
       "id": "USDJPY",
       "label": "USD/JPY",
-      "value": 162.71,
+      "value": 162.46,
       "unit": "¥",
-      "change": 0.8,
-      "as_of": "2026-12-29",
+      "change": -0.12,
+      "as_of": "2026-12-30",
       "freq": "daily",
       "source": "FRED DEXJPUS + Yahoo JPY=X",
       "provisional": true
@@ -153,10 +152,10 @@
     {
       "id": "CSUSHPISA",
       "label": "Home Price Index",
-      "value": 334.82,
+      "value": 335.16,
       "unit": "",
-      "change": 0.59,
-      "as_of": "2026-09-01",
+      "change": 0.46,
+      "as_of": "2026-10-01",
       "freq": "monthly",
       "source": "FRED CSUSHPISA",
       "release": "Case-Shiller, reports M-2",
@@ -331,7 +330,7 @@
         2.93,
         2.6,
         2.78,
-        2.87
+        2.89
       ],
       "gold": [
         1795.0,
@@ -393,7 +392,7 @@
         4202.3,
         3898.9,
         3665.8,
-        3586.9
+        3557.2
       ],
       "sp500": [
         4515.6,
@@ -455,7 +454,7 @@
         7651.5,
         7580.1,
         7344.7,
-        7407.2
+        7393.4
       ]
     },
     "note": "Real yield / gold / S&P 500 each scaled to its own 0–100 range so co-movement is comparable (min→max of the window, not indexed to the first point — robust to a series like real yield opening the window near/below zero)."
@@ -584,7 +583,7 @@
         115.91,
         120.15,
         99.13,
-        88.38
+        85.45
       ],
       "wti": [
         89.16,
@@ -646,7 +645,7 @@
         97.18,
         107.56,
         82.77,
-        80.04
+        77.27
       ]
     },
     "unit": "$/bbl",
@@ -776,7 +775,7 @@
         157.25,
         157.47,
         159.74,
-        162.71
+        162.46
       ]
     },
     "unit": "JPY per USD",
@@ -2504,7 +2503,7 @@
         4.0,
         4.0,
         4.0,
-        null
+        4.0
       ]
     },
     "alert": {
