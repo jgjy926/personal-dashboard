@@ -4,11 +4,11 @@
     "bank_name": "Hong Leong Bank",
     "kind": "campaign",
     "source": "https://www.hlb.com.my/en/personal-banking/promotions.html",
-    "generated_at": "2026-12-18T00:00:00+00:00",
-    "today": "2026-12-18",
-    "new_today": 0,
+    "generated_at": "2026-12-30T00:00:00+00:00",
+    "today": "2026-12-30",
+    "new_today": 1,
     "count": 7,
-    "note": "HLB promotions tagged 'Cards'. `desc` is the bank's listing line; tnc_summary is written from the banner + T&C PDF by summarize_campaign.py or the Console."
+    "note": "HLB's current card promotions, read from its promotions page by hand (/update-hlb) since the bank blocks scripts. `desc` is the bank's listing line; tnc_summary is written from the promo page."
   },
   "promotions": [
     {
@@ -22,7 +22,7 @@
       "period": "14 December 2026-13 January 2027",
       "first_seen": "2026-10-11",
       "tnc_link": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2026/cards-acqui-fy2627/hlb-offline-offer-tnc.pdf",
-      "tnc_summary": "HLB Credit Card 'Tap & Pay your way to win' campaign. Tap & Pay spend can win a prize of your choice: RM2,000 cashback, 20,000 Enrich Points, or a RM2,000 Watsons in-store e-voucher. Alternatively, earn up to RM188 cashback. The poster doesn't show minimum spend or a campaign period.",
+      "tnc_summary": "For new HLB principal credit cards applied for online. Within 60 days of approval, get RM50 cashback for one contactless payment, or up to RM99.90 for paying a ChatGPT Plus, Claude Pro or Google AI Pro subscription plus one mobile wallet payment; no minimum spend. One tap also enters the monthly draw for an iPhone Duo, but winners don't get the cashback. First-year annual fee waived.",
       "summary_source": "",
       "end_date": "2027-01-13"
     },
@@ -37,24 +37,23 @@
       "period": "05 December 2026-30 April 2027",
       "first_seen": "2026-12-08",
       "tnc_link": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/Wise-Card/hlb-hello-kitty-debit-cards-tnc-en.pdf",
-      "tnc_summary": "",
+      "tnc_summary": "Limited-edition Hello Kitty designs on HLB debit, junior debit and WISE credit cards, subject to availability. Applying for the WISE credit card comes with up to 15% cashback and a first-year annual fee waiver; the page does not state the cashback conditions or caps, so check the credit card T&C.",
       "summary_source": "",
       "end_date": "2027-04-30"
     },
     {
-      "id": "57a3ad95c8",
+      "id": "7a54c7f869",
       "bank": "hlb",
-      "title": "Enjoy affordable interest rates today",
-      "desc": "Apply for Quick Cash, Balance Transfer or Flexi Payment Plan",
-      "link": "https://www.hlb.com.my/en/personal-banking/promotions/cards-portfolio-sales-campaign.html",
-      "image": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2025/cards-portfolio-sales-campaign/ps-oct-header.jpg",
+      "title": "HLB Cards RM1 Million Experience",
+      "desc": "You're just 3 swipes away from winning the RM1 MILLION EXPERIENCE with HLB Visa Cards",
+      "link": "https://www.hlb.com.my/en/personal-banking/promotions/hlb-visa-cards-rm1-million-experience-promotion.html",
+      "image": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2025/cards-rm1-million-experience-promotion/hlb-cc-1mil-campaign-body1.jpg",
       "category": "Credit Card",
-      "period": "01 December 2026-31 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2026/cards-portfolio-sales-campaign/hlb-portfolio-sales-balance-transfer-tnc.pdf",
-      "tnc_summary": "HLB credit card cash-flow offer covering Balance Transfer, Quick Cash or Flexi Payment Plan at lower interest rates. The poster doesn't show specific rates, tenures, minimum amounts or a campaign period.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
+      "period": "23 November 2026-28 February 2027",
+      "first_seen": "2026-12-30",
+      "tnc_link": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2025/cards-rm1-million-experience-promotion/hlb-cards-year-end-campaign-2026-tnc.pdf",
+      "tnc_summary": "Prize draw for HLB Visa cards: spend at least RM50 per swipe, 3 swipes in a day for 3 entries or 5 for 10 on a credit card (debit: 3 entries per 3 swipes). Credit card entries double with Apple, Google or Samsung Pay and triple for overseas in-store spend or on listed special days. Top prize is the RM1 Million Experience (a car, a trip and cash); each day 80 credit cardholders win RM150 cashback and 20 debit cardholders win RM50.",
+      "end_date": "2027-02-28"
     },
     {
       "id": "62db33aac2",
@@ -72,19 +71,34 @@
       "end_date": "2027-01-31"
     },
     {
-      "id": "21b9f33353",
+      "id": "8e34080acb",
       "bank": "hlb",
-      "title": "HLB Frenzy Fridays with Traveloka",
-      "desc": "Book & save up to RM100 every Friday with HLB Cards",
-      "link": "https://www.hlb.com.my/en/personal-banking/promotions/cards-traveloka-frenzy-friday-promotion.html",
-      "image": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2025/cards-traveloka-frenzy-friday-promotion/header-banner-june-2026.jpg",
-      "category": "Travel",
-      "period": "27 March 2026-25 December 2026",
+      "title": "Treat yourself to our exclusive Partners' offers",
+      "desc": "Exclusive offers valid for HLB Credit and Debit Cardholders",
+      "link": "https://www.hlb.com.my/en/personal-banking/promotions/cards-hlb-card-offers.html",
+      "image": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2025/cards-rm1-million-experience-promotion/hlb-cc-1mil-campaign-header-banner.gif",
+      "category": "Credit Card",
+      "period": "05 May 2021-31 December 2035",
       "first_seen": "2026-10-11",
-      "tnc_link": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2025/hlb-card-offers/tnc/traveloka-frf.pdf",
-      "tnc_summary": "HLB Frenzy Fridays with Traveloka for HLB Credit & Debit Cards. Get up to RM100 off travel bookings every Friday. The poster doesn't show minimum spend, promo codes, quotas or the final campaign date.",
+      "tnc_link": "",
+      "tnc_summary": "General HLB Credit & Debit Cards partner-offers banner ('Unlock a world of perks with HLB Cards'). The poster doesn't show specific merchants, discounts, minimum spend or a campaign period.",
       "summary_source": "",
-      "end_date": "2026-12-25"
+      "end_date": "2035-12-31"
+    },
+    {
+      "id": "57a3ad95c8",
+      "bank": "hlb",
+      "title": "Enjoy affordable interest rates today",
+      "desc": "Apply for Quick Cash, Balance Transfer or Flexi Payment Plan",
+      "link": "https://www.hlb.com.my/en/personal-banking/promotions/cards-portfolio-sales-campaign.html",
+      "image": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2025/cards-portfolio-sales-campaign/ps-oct-header.jpg",
+      "category": "Credit Card",
+      "period": "01 December 2026-31 December 2026",
+      "first_seen": "2026-10-11",
+      "tnc_link": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2026/cards-portfolio-sales-campaign/hlb-portfolio-sales-balance-transfer-tnc.pdf",
+      "tnc_summary": "HLB credit card cash-flow offer covering Balance Transfer, Quick Cash or Flexi Payment Plan at lower interest rates. The poster doesn't show specific rates, tenures, minimum amounts or a campaign period.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
     },
     {
       "id": "5945a14685",
@@ -100,21 +114,6 @@
       "tnc_summary": "'Vitality in Every Move' rehabilitation and physiotherapy care offer, exclusively for HLB Credit & Debit Cards. The poster doesn't show the discount, partner terms, minimum spend or a campaign period.",
       "summary_source": "",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "8e34080acb",
-      "bank": "hlb",
-      "title": "Treat yourself to our exclusive Partners' offers",
-      "desc": "Exclusive offers valid for HLB Credit and Debit Cardholders",
-      "link": "https://www.hlb.com.my/en/personal-banking/promotions/cards-hlb-card-offers.html",
-      "image": "https://www.hlb.com.my/content/dam/hlb/my/images/Promotions/2025/cards-rm1-million-experience-promotion/hlb-cc-1mil-campaign-header-banner.gif",
-      "category": "Credit Card",
-      "period": "05 May 2021-31 December 2035",
-      "first_seen": "2026-10-11",
-      "tnc_link": "",
-      "tnc_summary": "General HLB Credit & Debit Cards partner-offers banner ('Unlock a world of perks with HLB Cards'). The poster doesn't show specific merchants, discounts, minimum spend or a campaign period.",
-      "summary_source": "",
-      "end_date": "2035-12-31"
     }
   ]
 }
