@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T15:14:50+00:00",
+  "generated_at": "2026-12-30T11:01:08+00:00",
   "run": {
-    "trigger": "schedule",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/52549276228"
+    "trigger": "local",
+    "url": ""
   },
   "sources": {
     "apims": {
@@ -48,11 +48,11 @@
       "note": "[fetch_macro] NYFED_SRF: 373 days (latest 2026-12-29, $0.0bn); alert=normal (peak $0.002bn on 2026-12-22)"
     },
     "pbb": {
-      "result": "fail",
-      "at": "2026-12-29T15:14:50+00:00",
-      "last_ok_at": "2026-12-17T13:26:46+00:00",
-      "fail_streak": 12,
-      "error": "requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "result": "ok",
+      "at": "2026-12-30T11:01:08+00:00",
+      "last_ok_at": "2026-12-30T11:01:08+00:00",
+      "fail_streak": 0,
+      "note": "[scrape] 151 cards listed; keeping 68 (top 15 of each listing + 33 already summarised further down), fetching detail pages…"
     },
     "summarize": {
       "result": "ok",
