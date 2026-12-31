@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T01:07:57+00:00",
+  "generated_at": "2026-12-31T04:01:12+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -5694,8 +5694,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 4.17,
   "gold_as_of": "2026-12",
-  "gold_12m": -18.68,
-  "gold": 3530.0,
+  "gold_12m": -17.53,
+  "gold": 3580.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
