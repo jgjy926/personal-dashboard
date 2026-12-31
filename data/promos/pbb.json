@@ -4,10 +4,10 @@
     "bank_name": "Public Bank",
     "kind": "campaign",
     "source": "https://www.pbebank.com/en/promotions/credit-cards-promotions/",
-    "generated_at": "2026-12-30T00:00:00+00:00",
-    "today": "2026-12-30",
-    "new_today": 2,
-    "count": 68,
+    "generated_at": "2026-12-31T00:00:00+00:00",
+    "today": "2026-12-31",
+    "new_today": 5,
+    "count": 72,
     "note": "Each promo's `image` is the bank's full campaign poster (offer, minimum spend and period are printed on it); tnc_summary/period are read from it and the T&C by summarize_campaign.py or the Console. tnc_link is the authoritative terms."
   },
   "promotions": [
@@ -36,6 +36,7 @@
       "first_seen": "2026-12-30",
       "tnc_link": "https://www.pbebank.com/media/2mbdbsvf/ewallet-top-ups_pb-mastercard_tc.pdf",
       "tnc_summary": "RM40 cash back for a single eWallet top-up of at least RM2,000 plus 2 retail transactions in a month, or RM100 for a single top-up of at least RM4,000 plus 4 retail transactions, with a PB Mastercard Credit Card (Boost, GrabPay, Lazada, ShopeePay or Touch 'n Go; auto top-ups excluded). Capped at RM100 per month and RM600 overall, first come first served. Register once via PBe (keyword PBB) or SMS PBB to 68333.",
+      "summary_source": "",
       "end_date": "2027-06-30"
     },
     {
@@ -47,7 +48,7 @@
       "category": "Credit Card",
       "period": "",
       "first_seen": "2026-10-16",
-      "tnc_link": "https://www.pbebank.com/media/2crlxklm/tc-mass-acquisition-2026v2.pdf",
+      "tnc_link": "https://www.pbebank.com/media/2llh1dsz/tc_sign-up-reward2027.pdf",
       "tnc_summary": "Sign-up rewards for new PB and PIB credit cards. The poster only shows card designs (Visa Infinite, World Mastercard, Visa Signature, Platinum and PIB cards); no offer, criteria or period is printed. Refer to the T&C document for details.",
       "summary_source": "",
       "end_date": ""
@@ -91,6 +92,7 @@
       "first_seen": "2026-12-30",
       "tnc_link": "https://www.pbebank.com/media/ou3d4ulz/pb-visa-cny2027_tc.pdf",
       "tnc_summary": "RM72 ang pow for an accumulated RM1,888 spent on dining in a month with a PB Visa Credit Card, or RM200 for RM3,388. Maximum RM200 per cardmember each month, first come first served from a pool of RM84,000 a month. Register via PBe (keyword PBCB) or SMS PBCB to 68333; spend counts from the month you register.",
+      "summary_source": "",
       "end_date": "2027-02-28"
     },
     {
@@ -206,6 +208,19 @@
       "end_date": "2027-06-30"
     },
     {
+      "title": "15% Cash Back on Overseas Transactions with PB Mastercard Debit Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/15-cash-back-on-overseas-transactions-with-pb-mastercard-debit-card-1/",
+      "image": "https://www.pbebank.com/media/gmjdv4q3/15-cashback-overseas_wb.jpg",
+      "id": "dfb1d54281",
+      "bank": "pbb",
+      "category": "Travel",
+      "period": "",
+      "first_seen": "2026-12-31",
+      "tnc_link": "https://www.pbebank.com/media/pkfbxi4n/tc_15-cashback-overseas.pdf",
+      "tnc_summary": "",
+      "end_date": ""
+    },
+    {
       "title": "0% Balance Transfer with PB Visa Credit Cards",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/0-balance-transfer-with-pb-visa-credit-cards-3/",
       "image": "https://www.pbebank.com/media/izxp4ju0/visa-balance-transfer-0626_wb.jpg",
@@ -216,20 +231,6 @@
       "first_seen": "2026-10-16",
       "tnc_link": "https://www.pbebank.com/media/4xrhbgvc/appform_visa-balance-transfer-0626.pdf",
       "tnc_summary": "0% balance transfer for 6 months with PB Visa Credit Cards, minimum transfer amount RM3,000. Apply via www.pbebank.com (Apply > Balance Transfer > select card), call 03-2170 8000 or email custsvc@publicbank.com.my.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
-      "title": "GrabUnlimited with PB Mastercard Credit Card",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/grabunlimited-with-pb-mastercard-credit-card/",
-      "image": "https://www.pbebank.com/media/dzheaug3/grab-unlimited-mastercard_wb.jpg",
-      "id": "a2449feb32",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "1 August - 31 December 2026",
-      "first_seen": "2026-12-16",
-      "tnc_link": "https://specials.priceless.com/en-my/offers/Grab_Malaysia?Oid=202607150001&issuerId=&productId=",
-      "tnc_summary": "Free 1-month GrabUnlimited membership when you link a PB Mastercard Credit Card to Grab for the first time and spend at least RM30 on a GrabFood order. One redemption per user per device.",
       "summary_source": "",
       "end_date": "2026-12-31"
     },
@@ -248,18 +249,17 @@
       "end_date": "2027-06-30"
     },
     {
-      "title": "Lazada with PB Mastercard Credit Card",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/lazada-with-pb-mastercard-credit-card/",
-      "image": "https://www.pbebank.com/media/nx4i11nq/lazada-mastercard_wb.jpg",
-      "id": "4f672fb098",
+      "title": "Get up to RM50 Cash Back on e-Wallet Top Up with PB Mastercard Debit Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/get-up-to-rm50-cash-back-on-e-wallet-top-up-with-pb-mastercard-debit-card/",
+      "image": "https://www.pbebank.com/media/c0hlhc0k/pb-rm50-cashback_wb.jpg",
+      "id": "ff3604ba63",
       "bank": "pbb",
-      "category": "Online",
-      "period": "1 August 2026 - 31 January 2027",
-      "first_seen": "2026-12-16",
-      "tnc_link": "https://specials.priceless.com/en-my/offers/Lazada?Oid=202607230001&issuerId=&productId=",
-      "tnc_summary": "RM10 off a single Lazada purchase of at least RM100 when you save and pay with a PB Mastercard Credit Card. First-time Mastercard credit card users on Lazada only, once per user, on selected items; limited quota, first come first served. You may need to collect or select the voucher at checkout.",
-      "summary_source": "",
-      "end_date": "2027-01-31"
+      "category": "Cashback",
+      "period": "",
+      "first_seen": "2026-12-31",
+      "tnc_link": "https://www.pbebank.com/media/f0mnfac5/tc_pb-rm50-cashback.pdf",
+      "tnc_summary": "",
+      "end_date": ""
     },
     {
       "title": "Top-up using PB Debit Cards with RM0 Reload Fees!",
@@ -276,6 +276,73 @@
       "end_date": ""
     },
     {
+      "title": "PB Supplementary Credit Card Acquisition Campaign",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-supplementary-credit-card-acquisition-campaign/",
+      "image": "https://www.pbebank.com/media/c05a13kz/68-supplementary-cc_campaign_wb.jpg",
+      "id": "a354c35e34",
+      "bank": "pbb",
+      "category": "Debit Card",
+      "period": "",
+      "first_seen": "2026-12-31",
+      "tnc_link": "https://www.pbebank.com/media/eiclcncf/tc_form_68-supplementary-cc_campaign.pdf",
+      "tnc_summary": "",
+      "end_date": ""
+    },
+    {
+      "title": "Get RM100 Cash Back on Online Transactions with PB Visa Debit Card!",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/get-rm100-cash-back-on-online-transactions-with-pb-visa-debit-card/",
+      "image": "https://www.pbebank.com/media/xrwfeflq/rm100-cash-back-online-transactions_wb.jpg",
+      "id": "7c34c9b386",
+      "bank": "pbb",
+      "category": "Cashback",
+      "period": "",
+      "first_seen": "2026-12-31",
+      "tnc_link": "https://www.pbebank.com/media/pahbx5ab/tc_get-rm100-cash-back-online-transactions.pdf",
+      "tnc_summary": "",
+      "end_date": ""
+    },
+    {
+      "title": "RCB Priority Invitation - PB & PIB Credit Card/-i Acquisition Campaign",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/rcb-priority-invitation-pb-pib-credit-card-i-acquisition-campaign-1/",
+      "image": "https://www.pbebank.com/media/2r5gcp4f/rcb-acquisition0127_wb.jpg",
+      "id": "4d83b25330",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "",
+      "first_seen": "2026-12-31",
+      "tnc_link": "https://www.pbebank.com/media/1hvfai4z/tc_rcb-acquisition0127.pdf",
+      "tnc_summary": "",
+      "end_date": ""
+    },
+    {
+      "title": "GrabUnlimited with PB Mastercard Credit Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/grabunlimited-with-pb-mastercard-credit-card/",
+      "image": "https://www.pbebank.com/media/dzheaug3/grab-unlimited-mastercard_wb.jpg",
+      "id": "a2449feb32",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "1 August - 31 December 2026",
+      "first_seen": "2026-12-16",
+      "tnc_link": "https://specials.priceless.com/en-my/offers/Grab_Malaysia?Oid=202607150001&issuerId=&productId=",
+      "tnc_summary": "Free 1-month GrabUnlimited membership when you link a PB Mastercard Credit Card to Grab for the first time and spend at least RM30 on a GrabFood order. One redemption per user per device.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
+    },
+    {
+      "title": "Lazada with PB Mastercard Credit Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/lazada-with-pb-mastercard-credit-card/",
+      "image": "https://www.pbebank.com/media/nx4i11nq/lazada-mastercard_wb.jpg",
+      "id": "4f672fb098",
+      "bank": "pbb",
+      "category": "Online",
+      "period": "1 August 2026 - 31 January 2027",
+      "first_seen": "2026-12-16",
+      "tnc_link": "https://specials.priceless.com/en-my/offers/Lazada?Oid=202607230001&issuerId=&productId=",
+      "tnc_summary": "RM10 off a single Lazada purchase of at least RM100 when you save and pay with a PB Mastercard Credit Card. First-time Mastercard credit card users on Lazada only, once per user, on selected items; limited quota, first come first served. You may need to collect or select the voucher at checkout.",
+      "summary_source": "",
+      "end_date": "2027-01-31"
+    },
+    {
       "title": "Apple Pay Visa Campaign",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/apple-pay-visa-campaign/",
       "image": "https://www.pbebank.com/media/xl5nfega/apple-pay-visa-wb.jpg",
@@ -288,20 +355,6 @@
       "tnc_summary": "Apple Pay spending promotion for PB and PIB Visa cards. Each month, the five highest spenders, with a minimum spend of RM3,000, win Apple Watches, 20 in total. The top 600 Apple Pay users, on transactions of at least RM100 each, receive RM80 cashback. Participants must register through PBe using keyword PBSW, or by SMS PBSW to 68333.",
       "summary_source": "",
       "end_date": "2027-03-31"
-    },
-    {
-      "title": "Zakat Akhir Tahun Campaign",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/zakat-akhir-tahun-campaign/",
-      "image": "https://www.pbebank.com/media/25foc3a2/zakat-akhir-tahun_wb.jpg",
-      "id": "bcf06dd441",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "15 December to 31 December 2026",
-      "first_seen": "2026-12-16",
-      "tnc_link": "https://www.pbebank.com/media/ctnppepv/tc_zakat-akhir-tahun-bm.pdf",
-      "tnc_summary": "Pay Zakat Harta (wealth zakat) to Zakat Selangor through Public Bank for a chance to win a share of RM10,000 in a lucky draw: RM3,000, RM2,000, RM1,000 and 40 consolation prizes of RM100. Payers also enter Zakat Selangor's \"Kerana Zakat, Kita Peduli\" campaign automatically. Run by Zakat Selangor, not the bank.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
     },
     {
       "title": "PB Visa Credit Card Acquisition Campaign at ChargEV Sites",
@@ -344,6 +397,20 @@
       "tnc_summary": "Overseas spending on PB Visa Debit cards earns cash back: RM58 for 5 overseas transactions, or RM88 for 8, each transaction minimum RM60. Top 3 spenders with minimum cumulative spend of RM3,000 during the campaign period win an iPhone 18 Pro. Register via PBe (keyword PBPE) or SMS PBPE to 68333.",
       "summary_source": "",
       "end_date": "2027-03-31"
+    },
+    {
+      "title": "Zakat Akhir Tahun Campaign",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/zakat-akhir-tahun-campaign/",
+      "image": "https://www.pbebank.com/media/25foc3a2/zakat-akhir-tahun_wb.jpg",
+      "id": "bcf06dd441",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "15 December to 31 December 2026",
+      "first_seen": "2026-12-16",
+      "tnc_link": "https://www.pbebank.com/media/ctnppepv/tc_zakat-akhir-tahun-bm.pdf",
+      "tnc_summary": "Pay Zakat Harta (wealth zakat) to Zakat Selangor through Public Bank for a chance to win a share of RM10,000 in a lucky draw: RM3,000, RM2,000, RM1,000 and 40 consolation prizes of RM100. Payers also enter Zakat Selangor's \"Kerana Zakat, Kita Peduli\" campaign automatically. Run by Zakat Selangor, not the bank.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
     },
     {
       "title": "Buy 1 Get 1 Air Ticket with PB Mastercard Credit Card",
@@ -389,20 +456,6 @@
     },
     {
       "title": "Spend & Be Rewarded at vivo",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-be-rewarded-at-vivo-7/",
-      "image": "https://www.pbebank.com/media/4tqmpgjw/vivo-x500-xfold6_wb.jpg",
-      "id": "21b6aac38c",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "31 October 2026 - 28 February 2027",
-      "first_seen": "2026-11-01",
-      "tnc_link": "https://www.pbebank.com/media/i3wj4g1d/tc_vivo-x500-xfold6.pdf",
-      "tnc_summary": "Up to RM200 instant rebate on vivo X500 Series and vivo X Fold6 with PB card on a 24-month Zero Interest/Profit Instalment Plan. PB prices from RM4,599 (X500 12GB+256GB, RM191.63/mo) to RM8,499 (X Fold6 12GB+512GB, RM354.13/mo).",
-      "summary_source": "",
-      "end_date": "2027-02-28"
-    },
-    {
-      "title": "Spend & Be Rewarded at vivo",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-be-rewarded-at-vivo-8/",
       "image": "https://www.pbebank.com/media/nrpl2txu/vivo-v80-series_wb.jpg",
       "id": "2759885db2",
@@ -416,46 +469,18 @@
       "end_date": "2027-02-28"
     },
     {
-      "title": "Tan Chong Ekspres Auto Servis",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/tan-chong-ekspres-auto-servis/",
-      "image": "https://www.pbebank.com/media/m3upphot/tan-chong-express_wb.jpg",
-      "id": "27c7aaea0c",
+      "title": "Spend & Be Rewarded at vivo",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/spend-be-rewarded-at-vivo-7/",
+      "image": "https://www.pbebank.com/media/4tqmpgjw/vivo-x500-xfold6_wb.jpg",
+      "id": "21b6aac38c",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "15 October 2026 - 31 March 2027",
-      "first_seen": "2026-10-15",
-      "tnc_link": "https://www.pbebank.com/media/ctfd3bv5/tc_tan-chong-express.pdf",
-      "tnc_summary": "Car service package at all Tan Chong Ekspres Auto Servis (TCEAS) centres with PB cards: Enduro Semi Synthetic 10W40 (4L) at RM109 (normally RM190) or Fully Synthetic 5W30 (4L) at RM129 (normally RM240). Includes engine oil, oil filter, oil pan washer, multi-point inspection and labour. Call 1800-88-2447 to book.",
+      "period": "31 October 2026 - 28 February 2027",
+      "first_seen": "2026-11-01",
+      "tnc_link": "https://www.pbebank.com/media/i3wj4g1d/tc_vivo-x500-xfold6.pdf",
+      "tnc_summary": "Up to RM200 instant rebate on vivo X500 Series and vivo X Fold6 with PB card on a 24-month Zero Interest/Profit Instalment Plan. PB prices from RM4,599 (X500 12GB+256GB, RM191.63/mo) to RM8,499 (X Fold6 12GB+512GB, RM354.13/mo).",
       "summary_source": "",
-      "end_date": "2027-03-31"
-    },
-    {
-      "title": "PB Privileges @ Advance Vision Eye Specialist Centre",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-advance-vision-eye-specialist-centre/",
-      "image": "https://www.pbebank.com/media/52hhmnwq/advance-vision-eye-specialist_wb.jpg",
-      "id": "8d511da6c8",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "15 October 2026 - 31 December 2027",
-      "first_seen": "2026-10-14",
-      "tnc_link": "https://www.pbebank.com/media/vinhcjho/tc_advance-vision-eye-specialist.pdf",
-      "tnc_summary": "RM600 off the High Power TransPRK package at Advance Vision Eye Specialist Centre, Damansara Utama: PB price RM4,988 (normally RM5,588), with 0% instalments up to 12 months (ZIIP/ZPIP). Includes pre-op screening, post-op medicine, 5 follow-ups and lifetime power warranty.",
-      "summary_source": "",
-      "end_date": "2027-12-31"
-    },
-    {
-      "title": "Kia Sportage Program",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/kia-sportage-program/",
-      "image": "https://www.pbebank.com/media/3wgh0clv/kia-sportage_wb.jpg",
-      "id": "ef45a00f67",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "Now till 31 December 2026",
-      "first_seen": "2026-11-26",
-      "tnc_link": "https://www.pbebank.com/media/yl0jzkxc/tc_kia-sportage-program.pdf",
-      "tnc_summary": "Public Bank exclusive offer on the All-New Kia Sportage Turbo-Hybrid with a monthly instalment from as low as RM800. Promotion runs now till 31 December 2026. Terms and conditions apply. Contact or visit the nearest PB HP Centre or HP Hub for more information.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
+      "end_date": "2027-02-28"
     },
     {
       "title": "Turns Everyday Spending Into Extra Rewards (By Invitation Only)",
@@ -472,32 +497,18 @@
       "end_date": "2027-03-14"
     },
     {
-      "title": "PB Privileges @ UTAR Hospital",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-utar-hospital/",
-      "image": "https://www.pbebank.com/media/qhjfny15/utar-hospital_wb.jpg",
-      "id": "59e5f40e86",
+      "title": "Tan Chong Ekspres Auto Servis",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/tan-chong-ekspres-auto-servis/",
+      "image": "https://www.pbebank.com/media/m3upphot/tan-chong-express_wb.jpg",
+      "id": "27c7aaea0c",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "5 October 2026 - 30 September 2027",
-      "first_seen": "2026-10-09",
-      "tnc_link": "https://www.pbebank.com/media/qnrbosx0/tc_utar-hospital.pdf",
-      "tnc_summary": "20% off Preventive Health Screening and Restorative T&CM Wellness at UTAR Hospital, Kampar. PB Premium Wellness (PB Visa Infinite, World Mastercard, Visa Signature credit cards, Red Carpet Banking Mastercard Elite/Gold Debit): RM888 male, RM927 female. PB Signature Wellness (other PB cardmembers): RM468 male, RM488 female. Book via WhatsApp 012-968 3761 or contact@utarhospital.org.my.",
+      "period": "15 October 2026 - 31 March 2027",
+      "first_seen": "2026-10-15",
+      "tnc_link": "https://www.pbebank.com/media/ctfd3bv5/tc_tan-chong-express.pdf",
+      "tnc_summary": "Car service package at all Tan Chong Ekspres Auto Servis (TCEAS) centres with PB cards: Enduro Semi Synthetic 10W40 (4L) at RM109 (normally RM190) or Fully Synthetic 5W30 (4L) at RM129 (normally RM240). Includes engine oil, oil filter, oil pan washer, multi-point inspection and labour. Call 1800-88-2447 to book.",
       "summary_source": "",
-      "end_date": "2027-09-30"
-    },
-    {
-      "title": "U Mobile’s 2026 Banking Prepaid Plan Campaign",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/u-mobile-s-2026-banking-prepaid-plan-campaign/",
-      "image": "https://www.pbebank.com/media/4pvhjbcu/umobile-prepaid_wb.jpg",
-      "id": "a873139e6e",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "Valid from 23 Nov 2026 – 28 Feb 2027",
-      "first_seen": "2026-11-23",
-      "tnc_link": "https://www.pbebank.com/media/k0ffbuo0/tc_umobile-prepaid-bm.pdf",
-      "tnc_summary": "Public Bank and U Mobile promo: subscribe to a U Mobile Prepaid Plan of RM35 and above via participating banks to enter. Prizes are 3 grand prizes of iPhone 18 Pro and 1,500 monthly prizes of RM50 petrol vouchers. Campaign runs 23 Nov 2026 to 28 Feb 2027. Terms and conditions apply.",
-      "summary_source": "",
-      "end_date": "2027-02-28"
+      "end_date": "2027-03-31"
     },
     {
       "title": "Activate & Spend Today (By Invitation Only)",
@@ -514,32 +525,32 @@
       "end_date": "2027-03-14"
     },
     {
-      "title": "PB Privileges @ 100glasses",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-100glasses/",
-      "image": "https://www.pbebank.com/media/bpegrtos/100glasses_wb.jpg",
-      "id": "54f0b27f99",
+      "title": "PB Privileges @ Advance Vision Eye Specialist Centre",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-advance-vision-eye-specialist-centre/",
+      "image": "https://www.pbebank.com/media/52hhmnwq/advance-vision-eye-specialist_wb.jpg",
+      "id": "8d511da6c8",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "1 October 2026 to 31 March 2027",
-      "first_seen": "2026-10-01",
-      "tnc_link": "https://www.pbebank.com/media/xubn3pef/tc_pb-privileges-100glasses.pdf",
-      "tnc_summary": "30% off glasses at 100glasses.my with PB cards, with a minimum spend of RM99. Use promo code PBB30; scan the poster QR code to shop. Terms and conditions apply.",
+      "period": "15 October 2026 - 31 December 2027",
+      "first_seen": "2026-10-14",
+      "tnc_link": "https://www.pbebank.com/media/vinhcjho/tc_advance-vision-eye-specialist.pdf",
+      "tnc_summary": "RM600 off the High Power TransPRK package at Advance Vision Eye Specialist Centre, Damansara Utama: PB price RM4,988 (normally RM5,588), with 0% instalments up to 12 months (ZIIP/ZPIP). Includes pre-op screening, post-op medicine, 5 follow-ups and lifetime power warranty.",
       "summary_source": "",
-      "end_date": "2027-03-31"
+      "end_date": "2027-12-31"
     },
     {
-      "title": "PB Privileges at Braun Buffel",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-braun-buffel-1/",
-      "image": "https://www.pbebank.com/media/yenpev44/braun-buffel-10off_wb.jpg",
-      "id": "96163afaa4",
+      "title": "PB Privileges @ UTAR Hospital",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-utar-hospital/",
+      "image": "https://www.pbebank.com/media/qhjfny15/utar-hospital_wb.jpg",
+      "id": "59e5f40e86",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "Now till 31 July 2027",
-      "first_seen": "2026-09-22",
-      "tnc_link": "https://www.pbebank.com/media/r4apwglz/tc_braun-buffel-10off.pdf",
-      "tnc_summary": "Enjoy 10% off normal-priced items at all Braun Buffel boutiques when paying with a Public Bank or Public Islamic Bank card. No minimum spend is stated on the poster. Terms and conditions apply.",
+      "period": "5 October 2026 - 30 September 2027",
+      "first_seen": "2026-10-09",
+      "tnc_link": "https://www.pbebank.com/media/qnrbosx0/tc_utar-hospital.pdf",
+      "tnc_summary": "20% off Preventive Health Screening and Restorative T&CM Wellness at UTAR Hospital, Kampar. PB Premium Wellness (PB Visa Infinite, World Mastercard, Visa Signature credit cards, Red Carpet Banking Mastercard Elite/Gold Debit): RM888 male, RM927 female. PB Signature Wellness (other PB cardmembers): RM468 male, RM488 female. Book via WhatsApp 012-968 3761 or contact@utarhospital.org.my.",
       "summary_source": "",
-      "end_date": "2027-07-31"
+      "end_date": "2027-09-30"
     },
     {
       "title": "Electrify Your Cash Back with PB Visa Credit Card",
@@ -556,18 +567,32 @@
       "end_date": "2027-10-31"
     },
     {
-      "title": "PB Privileges @ Pak Nik Burger",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-pak-nik-burger/",
-      "image": "https://www.pbebank.com/media/3dxbhnrf/pak-nik-burger_wb.jpg",
-      "id": "a0b1005d46",
+      "title": "PB Privileges @ 100glasses",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-100glasses/",
+      "image": "https://www.pbebank.com/media/bpegrtos/100glasses_wb.jpg",
+      "id": "54f0b27f99",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "15 September 2026 to 14 September 2027",
-      "first_seen": "2026-09-17",
-      "tnc_link": "https://www.pbebank.com/media/0kyjpm1p/tc_pak-nik-burger.pdf",
-      "tnc_summary": "PB Cards holders enjoy 20% off every Specialty Combo Burger Set (Camden, Sizzle Pepper, Beef Meatball) at Pak Nik Burger, Level 4 (L4-48), Selera Street, Sunway Putra Mall. Offer applicable at the Sunway Putra Mall outlet only; general terms and conditions apply as per the bank's promo policy.",
+      "period": "1 October 2026 to 31 March 2027",
+      "first_seen": "2026-10-01",
+      "tnc_link": "https://www.pbebank.com/media/xubn3pef/tc_pb-privileges-100glasses.pdf",
+      "tnc_summary": "30% off glasses at 100glasses.my with PB cards, with a minimum spend of RM99. Use promo code PBB30; scan the poster QR code to shop. Terms and conditions apply.",
       "summary_source": "",
-      "end_date": "2027-09-14"
+      "end_date": "2027-03-31"
+    },
+    {
+      "title": "Kia Sportage Program",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/kia-sportage-program/",
+      "image": "https://www.pbebank.com/media/3wgh0clv/kia-sportage_wb.jpg",
+      "id": "ef45a00f67",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "Now till 31 December 2026",
+      "first_seen": "2026-11-26",
+      "tnc_link": "https://www.pbebank.com/media/yl0jzkxc/tc_kia-sportage-program.pdf",
+      "tnc_summary": "Public Bank exclusive offer on the All-New Kia Sportage Turbo-Hybrid with a monthly instalment from as low as RM800. Promotion runs now till 31 December 2026. Terms and conditions apply. Contact or visit the nearest PB HP Centre or HP Hub for more information.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
     },
     {
       "title": "Enrich Your Travels with PB Visa Credit Card",
@@ -584,6 +609,34 @@
       "end_date": "2027-01-31"
     },
     {
+      "title": "PB Privileges at Braun Buffel",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-braun-buffel-1/",
+      "image": "https://www.pbebank.com/media/yenpev44/braun-buffel-10off_wb.jpg",
+      "id": "96163afaa4",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "Now till 31 July 2027",
+      "first_seen": "2026-09-22",
+      "tnc_link": "https://www.pbebank.com/media/r4apwglz/tc_braun-buffel-10off.pdf",
+      "tnc_summary": "Enjoy 10% off normal-priced items at all Braun Buffel boutiques when paying with a Public Bank or Public Islamic Bank card. No minimum spend is stated on the poster. Terms and conditions apply.",
+      "summary_source": "",
+      "end_date": "2027-07-31"
+    },
+    {
+      "title": "U Mobile’s 2026 Banking Prepaid Plan Campaign",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/u-mobile-s-2026-banking-prepaid-plan-campaign/",
+      "image": "https://www.pbebank.com/media/4pvhjbcu/umobile-prepaid_wb.jpg",
+      "id": "a873139e6e",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "Valid from 23 Nov 2026 – 28 Feb 2027",
+      "first_seen": "2026-11-23",
+      "tnc_link": "https://www.pbebank.com/media/k0ffbuo0/tc_umobile-prepaid-bm.pdf",
+      "tnc_summary": "Public Bank and U Mobile promo: subscribe to a U Mobile Prepaid Plan of RM35 and above via participating banks to enter. Prizes are 3 grand prizes of iPhone 18 Pro and 1,500 monthly prizes of RM50 petrol vouchers. Campaign runs 23 Nov 2026 to 28 Feb 2027. Terms and conditions apply.",
+      "summary_source": "",
+      "end_date": "2027-02-28"
+    },
+    {
       "title": "RM30 OFF at Lazada with PB Mastercard Credit Card",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/rm30-off-at-lazada-with-pb-mastercard-credit-card/",
       "image": "https://www.pbebank.com/media/ag4d0u3c/rm30-lazada_wb.jpg",
@@ -598,6 +651,20 @@
       "end_date": "2026-12-31"
     },
     {
+      "title": "PB Privileges @ Pak Nik Burger",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-pak-nik-burger/",
+      "image": "https://www.pbebank.com/media/3dxbhnrf/pak-nik-burger_wb.jpg",
+      "id": "a0b1005d46",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "15 September 2026 to 14 September 2027",
+      "first_seen": "2026-09-17",
+      "tnc_link": "https://www.pbebank.com/media/0kyjpm1p/tc_pak-nik-burger.pdf",
+      "tnc_summary": "PB Cards holders enjoy 20% off every Specialty Combo Burger Set (Camden, Sizzle Pepper, Beef Meatball) at Pak Nik Burger, Level 4 (L4-48), Selera Street, Sunway Putra Mall. Offer applicable at the Sunway Putra Mall outlet only; general terms and conditions apply as per the bank's promo policy.",
+      "summary_source": "",
+      "end_date": "2027-09-14"
+    },
+    {
       "title": "PB UnionPay SplendorPlus Privileges: Enjoy 1% Cash Back in Mainland China",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-unionpay-splendorplus-privileges-enjoy-1-cash-back-in-mainland-china/",
       "image": "https://www.pbebank.com/media/x4leevz2/unionpay-splendorplus-china_wb.jpg",
@@ -610,6 +677,20 @@
       "tnc_summary": "Enjoy 1% cash back on every purchase made in mainland China with a PB UnionPay SplendorPlus Debit Card. Cash back is capped at RM300 per month. Scan the QR code on the poster for additional merchant offers. Terms and conditions apply.",
       "summary_source": "",
       "end_date": "2026-12-31"
+    },
+    {
+      "title": "Apply & Enjoy EXTRA 1% Cash Back on ALL Transactions with PB Visa Commercial/Business Card (New-to-Bank Cardmembers Only)",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/apply-enjoy-extra-1-cash-back-on-all-transactions-with-pb-visa-commercialbusiness-card-new-to-bank-cardmembers-only-3/",
+      "image": "https://www.pbebank.com/media/gu5ildm0/apply-enjoy-cashback1_wb.jpg",
+      "id": "f0b56db6fb",
+      "bank": "pbb",
+      "category": "Cashback",
+      "period": "1 November 2026 - 30 June 2027",
+      "first_seen": "2026-11-01",
+      "tnc_link": "https://www.pbebank.com/media/r3nfmfil/tc_apply-enjoy-cashback1.pdf",
+      "tnc_summary": "Extra 1% cash back, up to RM300 per month, on top of existing benefits for new-to-bank PB Visa Commercial/Business cardmembers (cards approved from 1 November 2026). Base benefits: Commercial Card unlimited 0.5% on all transactions; Business Card unlimited 0.8% overseas and 0.3% domestic.",
+      "summary_source": "",
+      "end_date": "2027-06-30"
     },
     {
       "title": "PB Privileges @ Artaflow",
@@ -640,20 +721,6 @@
       "end_date": "2027-08-31"
     },
     {
-      "title": "Apply & Enjoy EXTRA 1% Cash Back on ALL Transactions with PB Visa Commercial/Business Card (New-to-Bank Cardmembers Only)",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/apply-enjoy-extra-1-cash-back-on-all-transactions-with-pb-visa-commercialbusiness-card-new-to-bank-cardmembers-only-3/",
-      "image": "https://www.pbebank.com/media/gu5ildm0/apply-enjoy-cashback1_wb.jpg",
-      "id": "f0b56db6fb",
-      "bank": "pbb",
-      "category": "Cashback",
-      "period": "1 November 2026 - 30 June 2027",
-      "first_seen": "2026-11-01",
-      "tnc_link": "https://www.pbebank.com/media/r3nfmfil/tc_apply-enjoy-cashback1.pdf",
-      "tnc_summary": "Extra 1% cash back, up to RM300 per month, on top of existing benefits for new-to-bank PB Visa Commercial/Business cardmembers (cards approved from 1 November 2026). Base benefits: Commercial Card unlimited 0.5% on all transactions; Business Card unlimited 0.8% overseas and 0.3% domestic.",
-      "summary_source": "",
-      "end_date": "2027-06-30"
-    },
-    {
       "title": "JOM RASA PENANG with PB Cards",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/jom-rasa-penang-with-pb-cards/",
       "image": "https://www.pbebank.com/media/h41p35mm/jom-rasa-penang_wb.jpg",
@@ -664,48 +731,6 @@
       "first_seen": "2026-09-11",
       "tnc_link": "",
       "tnc_summary": "PB Cards dining promo across Penang outlets: 20%/15% off at G Hotel Gurney & Kelawai (to 30 Dec 2026); 10-15% off at Sood by Chef Ton, Hut Dining Buffet, Yakiniku Tenshin, Christoph's, Wagyu and Rice, Tsukiji Sushi, Norm, Peninsula House, The Pinn, Sifu Nyonya Cuisine; some require minimum spend (RM80-RM800) or complimentary items; validity periods vary by outlet.",
-      "summary_source": "",
-      "end_date": "2027-06-30"
-    },
-    {
-      "title": "PB Privileges @ Just Pets Megastore",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-just-pets-megastore-1/",
-      "image": "https://www.pbebank.com/media/jhdpo3ni/megastore-pets_wb.jpg",
-      "id": "b628abf67f",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "10 September - 31 December 2026",
-      "first_seen": "2026-09-09",
-      "tnc_link": "https://www.pbebank.com/media/av4hqra5/tc_megastore-pets.pdf",
-      "tnc_summary": "20% off entrance ticket to Just Pets Megastore (Just Farm, Just Cats, Just Dogs) using promo code PBJP20 for PB cardholders. Book via shop.justpets.asia. Terms and conditions apply; full details not accessible from linked PDF.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
-      "title": "RewardPLUS Campaign",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/rewardplus-campaign/",
-      "image": "https://www.pbebank.com/media/c2je4ovs/reward-plus_wb.jpg",
-      "id": "f3c5659a12",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "1 November 2026 to 28 February 2027",
-      "first_seen": "2026-11-01",
-      "tnc_link": "https://www.pbebank.com/media/5qvp5wx0/tc_reward-plus-bm.pdf",
-      "tnc_summary": "PB PLUS Savings Account deposit campaign: earmark deposits for 6 months to receive a bonus gift — RM88,000 for La gourmet 6L pressure cooker, RM188,000 for Apple Watch Series 12 GPS 42mm, RM288,000 for Blueair 2-in-1 dehumidifier+purifier. Deposits also earn Diamond Entries to win a BMW i5 and more prizes.",
-      "summary_source": "",
-      "end_date": "2027-02-28"
-    },
-    {
-      "title": "PB Privileges at Grand Millennium Kuala Lumpur",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-grand-millennium-kuala-lumpur/",
-      "image": "https://www.pbebank.com/media/4ejcwked/gmkl_wb.jpg",
-      "id": "cb5bc1fa40",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "Now until 30 June 2027",
-      "first_seen": "2026-09-07",
-      "tnc_link": "https://www.pbebank.com/media/omzhvulz/tc_gmkl.pdf",
-      "tnc_summary": "15% off food only at Grand Millennium Kuala Lumpur, valid at three participating outlets: The Mill Café, Lai Ching Yuen, and Bistro 160.",
       "summary_source": "",
       "end_date": "2027-06-30"
     },
@@ -724,6 +749,48 @@
       "end_date": "2026-12-31"
     },
     {
+      "title": "PB Privileges @ Just Pets Megastore",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-just-pets-megastore-1/",
+      "image": "https://www.pbebank.com/media/jhdpo3ni/megastore-pets_wb.jpg",
+      "id": "b628abf67f",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "10 September - 31 December 2026",
+      "first_seen": "2026-09-09",
+      "tnc_link": "https://www.pbebank.com/media/av4hqra5/tc_megastore-pets.pdf",
+      "tnc_summary": "20% off entrance ticket to Just Pets Megastore (Just Farm, Just Cats, Just Dogs) using promo code PBJP20 for PB cardholders. Book via shop.justpets.asia. Terms and conditions apply; full details not accessible from linked PDF.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
+    },
+    {
+      "title": "PB Privileges at Grand Millennium Kuala Lumpur",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-grand-millennium-kuala-lumpur/",
+      "image": "https://www.pbebank.com/media/4ejcwked/gmkl_wb.jpg",
+      "id": "cb5bc1fa40",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "Now until 30 June 2027",
+      "first_seen": "2026-09-07",
+      "tnc_link": "https://www.pbebank.com/media/omzhvulz/tc_gmkl.pdf",
+      "tnc_summary": "15% off food only at Grand Millennium Kuala Lumpur, valid at three participating outlets: The Mill Café, Lai Ching Yuen, and Bistro 160.",
+      "summary_source": "",
+      "end_date": "2027-06-30"
+    },
+    {
+      "title": "RewardPLUS Campaign",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/rewardplus-campaign/",
+      "image": "https://www.pbebank.com/media/c2je4ovs/reward-plus_wb.jpg",
+      "id": "f3c5659a12",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "1 November 2026 to 28 February 2027",
+      "first_seen": "2026-11-01",
+      "tnc_link": "https://www.pbebank.com/media/5qvp5wx0/tc_reward-plus-bm.pdf",
+      "tnc_summary": "PB PLUS Savings Account deposit campaign: earmark deposits for 6 months to receive a bonus gift — RM88,000 for La gourmet 6L pressure cooker, RM188,000 for Apple Watch Series 12 GPS 42mm, RM288,000 for Blueair 2-in-1 dehumidifier+purifier. Deposits also earn Diamond Entries to win a BMW i5 and more prizes.",
+      "summary_source": "",
+      "end_date": "2027-02-28"
+    },
+    {
       "title": "PB Privileges @ 52 Pilates",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-52-pilates/",
       "image": "https://www.pbebank.com/media/yxmj1lsp/52-pilates_wb.jpg",
@@ -738,20 +805,6 @@
       "end_date": "2027-01-31"
     },
     {
-      "title": "PB Privileges at Bateriku",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-bateriku/",
-      "image": "https://www.pbebank.com/media/ry1lgeb2/bateriku_wb.jpg",
-      "id": "4fb12e4059",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "15 August 2026 - 14 August 2027",
-      "first_seen": "2026-09-22",
-      "tnc_link": "https://www.pbebank.com/media/mpbfkht3/tc_bateriku.pdf",
-      "tnc_summary": "Get RM50 off at Bateriku (Astra batteries featured) with PB cards using code PB50. Redeem by walking in to the nearest Bateriku Pitstop, calling the call-out hotline at 011 1600 6008, or booking a battery replacement via the Bateriku Mobile App. Terms and conditions apply.",
-      "summary_source": "",
-      "end_date": "2027-08-14"
-    },
-    {
       "title": "PB Visa Privileges: 15% OFF on Selected Concert Tickets at Malaysian Philharmonic Orchestra",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-visa-privileges-15-off-on-selected-concert-tickets-at-malaysian-philharmonic-orchestra/",
       "image": "https://www.pbebank.com/media/1ptpxzk2/malaysian-philharmonic-orchestra_wb.jpg",
@@ -764,6 +817,20 @@
       "tnc_summary": "15% off selected Malaysian Philharmonic Orchestra concert tickets with PB Visa Infinite or PB Visa Signature Credit Card. Use promo code MVISA15 at www.dfp.com.my. Terms and conditions apply.",
       "summary_source": "",
       "end_date": "2026-12-31"
+    },
+    {
+      "title": "PB Privileges at Bateriku",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-bateriku/",
+      "image": "https://www.pbebank.com/media/ry1lgeb2/bateriku_wb.jpg",
+      "id": "4fb12e4059",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "15 August 2026 - 14 August 2027",
+      "first_seen": "2026-09-22",
+      "tnc_link": "https://www.pbebank.com/media/mpbfkht3/tc_bateriku.pdf",
+      "tnc_summary": "Get RM50 off at Bateriku (Astra batteries featured) with PB cards using code PB50. Redeem by walking in to the nearest Bateriku Pitstop, calling the call-out hotline at 011 1600 6008, or booking a battery replacement via the Bateriku Mobile App. Terms and conditions apply.",
+      "summary_source": "",
+      "end_date": "2027-08-14"
     },
     {
       "title": "Get RM35 When you Register & Activate your PB SecureSign today!",
@@ -878,20 +945,6 @@
       "end_date": "2027-02-28"
     },
     {
-      "title": "Discover Amazing Thailand with PB Visa Card",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/discover-amazing-thailand-with-pb-visa-card/",
-      "image": "https://www.pbebank.com/media/julktg2z/thailand-visa26_wb.jpg",
-      "id": "448e08b2df",
-      "bank": "pbb",
-      "category": "Credit Card",
-      "period": "Now - 31 December 2026",
-      "first_seen": "2026-10-16",
-      "tnc_link": "https://destinations.visa.com/thailand/#/discover",
-      "tnc_summary": "PB Visa offers in Thailand: 30% off Grab, 20% off TAGTHAi Pass, complimentary Airportels luggage delivery, and dining discounts at Hyatt, Westin and Courtyard hotels. Shopping vouchers at Central, Siam Paragon/Emporium/EmQuartier and ICONSIAM/Siam Center (minimum spend THB4,000). Spa discounts at Oasis, Health Land and Cenvaree. Scan the QR code to unlock offers.",
-      "summary_source": "",
-      "end_date": "2026-12-31"
-    },
-    {
       "title": "Exclusive Dining Privileges with PB Visa Credit Card",
       "link": "https://www.pbebank.com/en/promotions/latest-promotions/exclusive-dining-privileges-with-pb-visa-credit-card-1/",
       "image": "https://www.pbebank.com/media/ot2jzi43/dining-privileges_wb.jpg",
@@ -902,6 +955,20 @@
       "first_seen": "2026-09-03",
       "tnc_link": "https://www.pbebank.com/media/hbadovvv/tc_exclusive-dining-privileges-with-pb-visa-credit-card.pdf",
       "tnc_summary": "RM50 cashback with spending of RM688 in a single receipt at participating restaurants (Fish Market, Hee Lai Ton, Oriental Group, Grand Imperial Group, and others). Register via PBe (keyword PBCB) or SMS PBCB to 68333.",
+      "summary_source": "",
+      "end_date": "2026-12-31"
+    },
+    {
+      "title": "Discover Amazing Thailand with PB Visa Card",
+      "link": "https://www.pbebank.com/en/promotions/latest-promotions/discover-amazing-thailand-with-pb-visa-card/",
+      "image": "https://www.pbebank.com/media/julktg2z/thailand-visa26_wb.jpg",
+      "id": "448e08b2df",
+      "bank": "pbb",
+      "category": "Credit Card",
+      "period": "Now - 31 December 2026",
+      "first_seen": "2026-10-16",
+      "tnc_link": "https://destinations.visa.com/thailand/#/discover",
+      "tnc_summary": "PB Visa offers in Thailand: 30% off Grab, 20% off TAGTHAi Pass, complimentary Airportels luggage delivery, and dining discounts at Hyatt, Westin and Courtyard hotels. Shopping vouchers at Central, Siam Paragon/Emporium/EmQuartier and ICONSIAM/Siam Center (minimum spend THB4,000). Spa discounts at Oasis, Health Land and Cenvaree. Scan the QR code to unlock offers.",
       "summary_source": "",
       "end_date": "2026-12-31"
     },
@@ -932,20 +999,6 @@
       "tnc_summary": "PB Mastercard on Alipay in Mainland China. New users: RMB30 coupon after linking the card and spending at least RMB300. Existing users: RMB30 instant discount with a minimum spend of RMB1,000.",
       "summary_source": "",
       "end_date": "2026-12-31"
-    },
-    {
-      "title": "PB Privileges at Sunway Resort Hotel, Sunway Pyramid Hotel & Sunway Lagoon Hotel",
-      "link": "https://www.pbebank.com/en/promotions/latest-promotions/pb-privileges-at-sunway-resort-hotel-sunway-pyramid-hotel-sunway-lagoon-hotel/",
-      "image": "https://www.pbebank.com/media/muzlopa1/sunway-hotels-resorts_wb.jpg",
-      "id": "e0b1eda6a5",
-      "bank": "pbb",
-      "category": "Travel",
-      "period": "Now till 30 December 2026",
-      "first_seen": "2026-10-16",
-      "tnc_link": "https://www.pbebank.com/media/xx5hueyp/tc_sunway-hotels-resorts.pdf",
-      "tnc_summary": "15% off the best available rate for PB World Mastercard, Infinite and Signature cards (code PBB15); 10% off for other PB cards (PBB10). Applies at Sunway Resort, Pyramid and Lagoon Hotels. Also 15% off food and non-alcoholic beverages at Sunset Terrace and Cafe West. Enquiries: 03 7492 8000.",
-      "summary_source": "",
-      "end_date": "2026-12-30"
     },
     {
       "title": "PB Mastercard Privileges: Agoda's Year Round Offer",
