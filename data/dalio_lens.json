@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T04:01:12+00:00",
+  "generated_at": "2026-12-31T14:45:06+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3076,7 +3076,7 @@
      "sid": "ICSA",
      "label": "Initial jobless claims, YoY (inverted)",
      "date": "2026-12",
-     "value": -15.32,
+     "value": -15.05,
      "z": 0.24,
      "pushing": "flat"
     },
@@ -5694,8 +5694,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 4.17,
   "gold_as_of": "2026-12",
-  "gold_12m": -17.53,
-  "gold": 3580.0,
+  "gold_12m": -17.45,
+  "gold": 3584.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
@@ -5776,7 +5776,7 @@
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-30",
+  "engine_as_of": "2026-12-31",
   "rows": [
    {
     "topic": "Cycle position",

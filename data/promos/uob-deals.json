@@ -4,10 +4,10 @@
     "bank_name": "UOB",
     "kind": "deal",
     "source": "https://www.uob.com.my/personal/promotions/index.page",
-    "generated_at": "2026-12-30T00:00:00+00:00",
-    "today": "2026-12-30",
+    "generated_at": "2026-12-31T00:00:00+00:00",
+    "today": "2026-12-31",
     "new_today": 0,
-    "count": 344,
+    "count": 341,
     "note": "UOB card merchant deals. tnc_summary is the bank's own offer text from the deal card (summary_source 'bank'), not an AI summary."
   },
   "promotions": [
@@ -1197,21 +1197,6 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "bead159fce",
-      "bank": "uob",
-      "title": "Sticks & Baron",
-      "link": "https://www.uob.com.my/personal/promotions/sticks-and-baron.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/sticks-and-baron/360x240.jpg",
-      "category": "Dining",
-      "subcategory": "Western",
-      "period": "1 August 2026 to 30 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/sticks-and-baron.page",
-      "tnc_summary": "RM79 nett per set",
-      "summary_source": "bank",
-      "end_date": "2026-12-30"
-    },
-    {
       "id": "204b4041cb",
       "bank": "uob",
       "title": "Saujana KL",
@@ -2067,36 +2052,6 @@
       "end_date": "2027-03-31"
     },
     {
-      "id": "fec63df60b",
-      "bank": "uob",
-      "title": "Pavilion Hotel Kuala Lumpur",
-      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/pavilion-hotel-kl/tnc.pdf",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/pavilion-hotel-kl/main-360x240.gif",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 April 2026 to 30 December 2026",
-      "first_seen": "2026-11-29",
-      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/pavilion-hotel-kl/tnc.pdf",
-      "tnc_summary": "Room 15% off Best Available Rate with daily breakfast for 2 persons · F&B 15% off dining · Jade Pavilion, Pavilion Hotel Kuala Lumpur · The Courtyard, Pavilion Hotel Kuala Lumpur · The Cove, Pavilion Hotel Kuala Lumpur · Gallery 15% off body care products, garments and ceramic ware",
-      "summary_source": "bank",
-      "end_date": "2026-12-30"
-    },
-    {
-      "id": "65927c125e",
-      "bank": "uob",
-      "title": "Banyan Tree",
-      "link": "https://www.uob.com.my/personal/promotions/banyan-tree.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/banyan-tree/360x240.gif",
-      "category": "Dining",
-      "subcategory": "Hotel Dining",
-      "period": "1 April 2026 to 30 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/banyan-tree.page",
-      "tnc_summary": "Rooms 15% off Best Available Rate with daily breakfast for 2 persons. · F&B 15% off dining ala carte food bill · Torito, Banyan Tree Kuala Lumpur · Bake, Banyan Tree Kuala Lumpur · Horizon Grill, Banyan Tree Kuala Lumpur · Vertigo, Banyan Tree Kuala Lumpur · Spa 15% off all spa treatments. · Gallery 15% off body care, garments, bags, pouches and ceramic ware.",
-      "summary_source": "bank",
-      "end_date": "2026-12-30"
-    },
-    {
       "id": "090b974202",
       "bank": "uob",
       "title": "Pyro",
@@ -2108,6 +2063,21 @@
       "first_seen": "2026-10-11",
       "tnc_link": "https://www.uob.com.my/personal/promotions/pyro.page",
       "tnc_summary": "1-for-1 Oysters with a minimum spend of RM150",
+      "summary_source": "bank",
+      "end_date": "2026-12-31"
+    },
+    {
+      "id": "fec63df60b",
+      "bank": "uob",
+      "title": "Starbucks",
+      "link": "https://www.uob.com.my/assets/web-resources/personal/promotions/starbucks-airport/tnc.pdf",
+      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/starbucks-airport/main-360x240.jpg",
+      "category": "Dining",
+      "subcategory": "Cafe/Dessert",
+      "period": "1 March 2026 to 31 December 2026",
+      "first_seen": "2026-11-29",
+      "tnc_link": "https://www.uob.com.my/assets/web-resources/personal/promotions/starbucks-airport/tnc.pdf",
+      "tnc_summary": "Complimentary Tall-sized Caffè Americano or freshly brewed tea with a minimum spend of RM30 at Kuala Lumpur International Airport",
       "summary_source": "bank",
       "end_date": "2026-12-31"
     },
@@ -3040,21 +3010,6 @@
       "tnc_summary": "Complimentary Hard Rock Classic T-Shirt with a min. purchase of RM500.",
       "summary_source": "bank",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "f61bf8adfe",
-      "bank": "uob",
-      "title": "ITSU",
-      "link": "https://www.uob.com.my/personal/promotions/itsu.page",
-      "image": "https://www.uob.com.my/assets/web-resources/personal/promotions/itsu/360x240.jpg",
-      "category": "Shopping",
-      "subcategory": "In Store",
-      "period": "1 August 2026 to 30 December 2026",
-      "first_seen": "2026-10-11",
-      "tnc_link": "https://www.uob.com.my/personal/promotions/itsu.page",
-      "tnc_summary": "1. RM200 off ITSU AuraWave 2. Complimentary ITSU iCare toothbrush worth RM280 with 15 minutes experience of ITSU AuraWave",
-      "summary_source": "bank",
-      "end_date": "2026-12-30"
     },
     {
       "id": "4a7c11a054",
