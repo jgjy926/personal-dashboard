@@ -214,11 +214,11 @@
       "id": "dfb1d54281",
       "bank": "pbb",
       "category": "Travel",
-      "period": "",
+      "period": "1 January 2027 - 30 June 2027",
       "first_seen": "2026-12-31",
       "tnc_link": "https://www.pbebank.com/media/pkfbxi4n/tc_15-cashback-overseas.pdf",
-      "tnc_summary": "",
-      "end_date": ""
+      "tnc_summary": "15% cash back when you spend an accumulated RM500 or more in a month on overseas (foreign currency) transactions with a PB Mastercard Debit Card. Capped at RM200 per cardmember each month, first come first served from a pool of RM30,000 a month. Register once via PBe (keyword PBJW) or SMS PBJW to 68333; spend counts from the month you register.",
+      "end_date": "2027-06-30"
     },
     {
       "title": "0% Balance Transfer with PB Visa Credit Cards",
@@ -255,11 +255,11 @@
       "id": "ff3604ba63",
       "bank": "pbb",
       "category": "Cashback",
-      "period": "",
+      "period": "1 January 2027 - 30 June 2027",
       "first_seen": "2026-12-31",
       "tnc_link": "https://www.pbebank.com/media/f0mnfac5/tc_pb-rm50-cashback.pdf",
-      "tnc_summary": "",
-      "end_date": ""
+      "tnc_summary": "RM10 cash back for each e-wallet top-up of at least RM800 with a PB Mastercard Debit Card (Boost, GrabPay, Lazada, ShopeePay or Touch 'n Go). Capped at RM50 a month and RM300 overall, first come first served from a pool of RM30,000 a month. Register once via PBe (keyword PBCL) or SMS PBCL to 68333; top-ups count from the month you register.",
+      "end_date": "2027-06-30"
     },
     {
       "title": "Top-up using PB Debit Cards with RM0 Reload Fees!",
@@ -282,11 +282,11 @@
       "id": "a354c35e34",
       "bank": "pbb",
       "category": "Debit Card",
-      "period": "",
+      "period": "1 January 2027 - 30 June 2027",
       "first_seen": "2026-12-31",
       "tnc_link": "https://www.pbebank.com/media/eiclcncf/tc_form_68-supplementary-cc_campaign.pdf",
-      "tnc_summary": "",
-      "end_date": ""
+      "tnc_summary": "RM68 cash back for PB or PIB principal credit cardmembers who take out their first supplementary card and use it at least 3 times, any amount, within 60 days of approval. One reward per principal cardmember; apply with the campaign's supplementary card form. Register via PBe (keyword PBSM) or SMS PBSM to 68333 within the same 60 days. The new supplementary cardholder must not already hold a PB card.",
+      "end_date": "2027-06-30"
     },
     {
       "title": "Get RM100 Cash Back on Online Transactions with PB Visa Debit Card!",
@@ -295,11 +295,11 @@
       "id": "7c34c9b386",
       "bank": "pbb",
       "category": "Cashback",
-      "period": "",
+      "period": "1 January - 30 April 2027",
       "first_seen": "2026-12-31",
       "tnc_link": "https://www.pbebank.com/media/pahbx5ab/tc_get-rm100-cash-back-online-transactions.pdf",
-      "tnc_summary": "",
-      "end_date": ""
+      "tnc_summary": "RM100 cash back when you spend an accumulated RM700 in a month online with a PB Visa Debit Card. Once per cardmember each month, first come first served from a pool of RM25,000 a month. E-wallet top-ups, bills and insurance don't count, and only 8 transactions a month at the same merchant do. Register once via PBe (keyword PBPW) or SMS PBPW to 68333.",
+      "end_date": "2027-04-30"
     },
     {
       "title": "RCB Priority Invitation - PB & PIB Credit Card/-i Acquisition Campaign",
@@ -308,11 +308,11 @@
       "id": "4d83b25330",
       "bank": "pbb",
       "category": "Credit Card",
-      "period": "",
+      "period": "1 January - 30 June 2027",
       "first_seen": "2026-12-31",
       "tnc_link": "https://www.pbebank.com/media/1hvfai4z/tc_rcb-acquisition0127.pdf",
-      "tnc_summary": "",
-      "end_date": ""
+      "tnc_summary": "For Red Carpet Banking customers taking their first PB or PIB credit card with the RCB Priority Invitation form: a Barry Smith 4-in-1 luggage set for spending RM1,000 within 60 days of approval (while stocks last), plus RM300 cash back for spending RM15,000 within 120 days. Also RM25 cash back per card after activation and one retail transaction within 60 days.",
+      "end_date": "2027-06-30"
     },
     {
       "title": "GrabUnlimited with PB Mastercard Credit Card",
