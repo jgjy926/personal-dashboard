@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T14:33:34+00:00",
+  "generated_at": "2026-12-31T01:01:25+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3110,8 +3110,8 @@
      "sid": "DCOILWTICO",
      "label": "WTI oil, 6m % change",
      "date": "2026-12",
-     "value": -1.7,
-     "z": -0.28,
+     "value": -1.87,
+     "z": -0.29,
      "pushing": "down"
     },
     {
@@ -5401,7 +5401,7 @@
   "fed_funds": 3.88,
   "fed_funds_12m_change": 0.0,
   "real_rate": 0.47,
-  "ten_year": 4.98,
+  "ten_year": 4.99,
   "fed_balance_sheet_pct_gdp": 20.4,
   "median_cut": 5.75,
   "room_ratio": 0.67,
@@ -5694,8 +5694,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 4.17,
   "gold_as_of": "2026-12",
-  "gold_12m": -18.1,
-  "gold": 3555.0,
+  "gold_12m": -18.68,
+  "gold": 3530.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
