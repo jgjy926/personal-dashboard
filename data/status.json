@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T14:45:07+00:00",
+  "generated_at": "2027-01-01T04:00:37+00:00",
   "run": {
-    "trigger": "schedule",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/52983760197"
+    "trigger": "local",
+    "url": ""
   },
   "sources": {
     "apims": {
@@ -50,11 +50,11 @@
     },
     "pbb": {
       "result": "ok",
-      "at": "2026-12-31T04:00:32+00:00",
-      "last_ok_at": "2026-12-31T04:00:32+00:00",
+      "at": "2027-01-01T04:00:37+00:00",
+      "last_ok_at": "2027-01-01T04:00:37+00:00",
       "fail_streak": 0,
       "via": "local",
-      "note": "[scrape] 148 cards listed; keeping 72 (top 15 of each listing + 40 already summarised further down), fetching detail pages…"
+      "note": "[scrape] 93 cards listed; keeping 59 (top 15 of each listing + 30 already summarised further down), fetching detail pages…"
     },
     "summarize": {
       "result": "ok",
