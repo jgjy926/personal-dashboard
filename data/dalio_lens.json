@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T14:45:06+00:00",
+  "generated_at": "2027-01-01T04:01:12+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -3068,8 +3068,8 @@
      "sid": "T10Y3M",
      "label": "Yield curve (10Y-3M) level",
      "date": "2026-12",
-     "value": 0.59,
-     "z": -0.76,
+     "value": 0.6,
+     "z": -0.75,
      "pushing": "down"
     },
     {
@@ -3094,8 +3094,8 @@
      "sid": "T10YIE",
      "label": "10Y breakeven, 6m change",
      "date": "2026-12",
-     "value": -0.16,
-     "z": -0.43,
+     "value": -0.15,
+     "z": -0.42,
      "pushing": "down"
     },
     {
@@ -3230,7 +3230,7 @@
    "stage": "Mid — steady",
    "detail": "Credit is growing and policy is steady.",
    "fed_funds_12m_change": 0.0,
-   "bank_credit_yoy": 6.81,
+   "bank_credit_yoy": 6.83,
    "bank_credit_yoy_6m_ago": 6.56,
    "in_recession": false
   },
@@ -5694,8 +5694,8 @@
   "usd_as_of": "2026-12",
   "usd_12m": 4.17,
   "gold_as_of": "2026-12",
-  "gold_12m": -17.45,
-  "gold": 3584.0,
+  "gold_12m": -17.33,
+  "gold": 3589.0,
   "foreign_share": 23.6,
   "foreign_share_5y_change": -2.8,
   "read": "Foreigners hold a shrinking share of US federal debt."
@@ -5769,7 +5769,7 @@
   "watch": [
    "Core capital goods orders, YoY (+1.0σ, pushing growth up)",
    "Building permits, YoY (-0.77σ, pushing growth down)",
-   "10Y breakeven, 6m change (-0.43σ, pushing inflation down)",
+   "10Y breakeven, 6m change (-0.42σ, pushing inflation down)",
    "Core PCE 3m annualised minus YoY (+0.37σ, pushing inflation up)"
   ],
   "disclaimer": "Asset stances come from a fixed All-Weather-style map weighted by the quadrant probabilities, plus a debt-pressure overlay. They are illustrative, not investment advice and not a return forecast."

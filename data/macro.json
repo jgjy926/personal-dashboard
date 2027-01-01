@@ -1,81 +1,80 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T14:41:50+00:00",
+    "generated_at": "2027-01-01T04:01:00+00:00",
     "sample": false,
     "source": "FRED (keyless CSV) + Yahoo Finance + Japan MoF + NY Fed",
     "data_note": "Live data. Freshness shows the DATA date, not the fetch date. FRED supplies each series' settled history; the US Treasury's own daily curve extends the nominal and TIPS yields, and Yahoo Finance extends the market-traded series, over the days FRED has not published yet (FRED batches the curve series, the Fed's H.10 dollar release is weekly, the EIA crude series are batched). Every card names the source behind its latest point, and the ones with no faster publisher carry their release cadence instead.",
     "disclaimer": "For monitoring context only. The regime flag is a heuristic, not a signal.",
     "missing_series": [],
-    "latest_observation": "2026-12-31"
+    "latest_observation": "2027-01-01"
   },
   "snapshot": [
     {
       "id": "DGS10",
       "label": "10Y Nominal Yield",
-      "value": 5.06,
+      "value": 5.21,
       "unit": "%",
-      "change": -0.01,
-      "as_of": "2026-12-30",
+      "change": 0.15,
+      "as_of": "2026-12-31",
       "freq": "daily",
       "source": "FRED DGS10 + US Treasury"
     },
     {
       "id": "DGS30",
       "label": "30Y Nominal Yield",
-      "value": 5.47,
+      "value": 5.59,
       "unit": "%",
-      "change": 0.01,
-      "as_of": "2026-12-30",
+      "change": 0.12,
+      "as_of": "2026-12-31",
       "freq": "daily",
       "source": "FRED DGS30 + US Treasury"
     },
     {
       "id": "DFII10",
       "label": "Real 10Y Yield (TIPS)",
-      "value": 2.9,
+      "value": 3.01,
       "unit": "%",
-      "change": 0.01,
-      "as_of": "2026-12-30",
+      "change": 0.11,
+      "as_of": "2026-12-31",
       "freq": "daily",
       "source": "FRED DFII10 + US Treasury"
     },
     {
       "id": "DFII30",
       "label": "Real 30Y Yield (TIPS)",
-      "value": 3.31,
+      "value": 3.4,
       "unit": "%",
-      "change": 0.02,
-      "as_of": "2026-12-30",
+      "change": 0.09,
+      "as_of": "2026-12-31",
       "freq": "daily",
       "source": "FRED DFII30 + US Treasury"
     },
     {
       "id": "T10YIE",
       "label": "Breakeven Inflation",
-      "value": 2.16,
+      "value": 2.2,
       "unit": "%",
-      "change": -0.02,
-      "as_of": "2026-12-30",
+      "change": 0.04,
+      "as_of": "2026-12-31",
       "freq": "daily",
       "source": "FRED T10YIE"
     },
     {
       "id": "SP500",
       "label": "S&P 500",
-      "value": 7286.82,
+      "value": 7265.61,
       "unit": "",
-      "change": -44.62,
+      "change": -65.83,
       "as_of": "2026-12-31",
       "freq": "daily",
-      "source": "FRED SP500 + Yahoo ^GSPC",
-      "provisional": true
+      "source": "FRED SP500 + Yahoo ^GSPC"
     },
     {
       "id": "GOLD",
       "label": "Gold (LBMA)",
-      "value": 3583.6,
+      "value": 3588.9,
       "unit": "$",
-      "change": 50.0,
+      "change": 55.3,
       "as_of": "2026-12-31",
       "freq": "daily",
       "source": "Yahoo GC=F",
@@ -84,9 +83,9 @@
     {
       "id": "BRENT",
       "label": "Brent Crude",
-      "value": 88.99,
+      "value": 90.26,
       "unit": "$",
-      "change": 1.96,
+      "change": 3.23,
       "as_of": "2026-12-31",
       "freq": "daily",
       "source": "FRED DCOILBRENTEU + Yahoo BZ=F",
@@ -95,9 +94,9 @@
     {
       "id": "WTI",
       "label": "WTI Crude",
-      "value": 80.39,
+      "value": 80.64,
       "unit": "$",
-      "change": 4.03,
+      "change": 4.28,
       "as_of": "2026-12-31",
       "freq": "daily",
       "source": "FRED DCOILWTICO + Yahoo CL=F",
@@ -130,9 +129,9 @@
     {
       "id": "DXY",
       "label": "Dollar Index (ICE DXY)",
-      "value": 107.21,
+      "value": 107.45,
       "unit": "",
-      "change": 0.21,
+      "change": 0.45,
       "as_of": "2026-12-31",
       "freq": "daily",
       "source": "Yahoo DX-Y.NYB",
@@ -142,10 +141,10 @@
     {
       "id": "USDJPY",
       "label": "USD/JPY",
-      "value": 162.75,
+      "value": 162.86,
       "unit": "¥",
-      "change": 0.02,
-      "as_of": "2026-12-31",
+      "change": 0.44,
+      "as_of": "2027-01-01",
       "freq": "daily",
       "source": "FRED DEXJPUS + Yahoo JPY=X",
       "provisional": true
@@ -209,7 +208,6 @@
   ],
   "overlay": {
     "dates": [
-      "2022-01",
       "2022-02",
       "2022-03",
       "2022-04",
@@ -268,11 +266,11 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12"
+      "2026-12",
+      "2027-01"
     ],
     "series": {
       "real_yield": [
-        -0.65,
         -0.79,
         -0.52,
         0.01,
@@ -331,10 +329,10 @@
         2.93,
         2.6,
         2.78,
-        2.9
+        3.01,
+        null
       ],
       "gold": [
-        1795.0,
         1900.7,
         1923.7,
         1911.7,
@@ -393,10 +391,10 @@
         4202.3,
         3898.9,
         3665.8,
-        3583.6
+        3588.9,
+        null
       ],
       "sp500": [
-        4515.6,
         4373.9,
         4530.4,
         4131.9,
@@ -455,14 +453,14 @@
         7651.5,
         7580.1,
         7344.7,
-        7286.8
+        7265.6,
+        null
       ]
     },
     "note": "Real yield / gold / S&P 500 each scaled to its own 0–100 range so co-movement is comparable (min→max of the window, not indexed to the first point — robust to a series like real yield opening the window near/below zero)."
   },
   "oil": {
     "dates": [
-      "2022-01",
       "2022-02",
       "2022-03",
       "2022-04",
@@ -521,11 +519,11 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12"
+      "2026-12",
+      "2027-01"
     ],
     "series": {
       "brent": [
-        92.35,
         103.08,
         107.29,
         108.36,
@@ -584,10 +582,10 @@
         115.91,
         120.15,
         99.13,
-        88.99
+        90.26,
+        null
       ],
       "wti": [
-        89.16,
         96.13,
         100.53,
         104.59,
@@ -646,7 +644,8 @@
         97.18,
         107.56,
         82.77,
-        80.39
+        80.64,
+        null
       ]
     },
     "unit": "$/bbl",
@@ -654,7 +653,6 @@
   },
   "fx": {
     "dates": [
-      "2022-01",
       "2022-02",
       "2022-03",
       "2022-04",
@@ -713,11 +711,11 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12"
+      "2026-12",
+      "2027-01"
     ],
     "series": {
       "usdjpy": [
-        115.22,
         115.11,
         121.44,
         129.84,
@@ -776,7 +774,8 @@
         157.25,
         157.47,
         159.74,
-        162.75
+        162.43,
+        162.86
       ]
     },
     "unit": "JPY per USD",
@@ -785,7 +784,6 @@
   "lag": {
     "lead_months": 15,
     "dates": [
-      "2023-04",
       "2023-05",
       "2023-06",
       "2023-07",
@@ -829,10 +827,10 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12"
+      "2026-12",
+      "2027-01"
     ],
     "unemployment": [
-      3.4,
       3.6,
       3.6,
       3.5,
@@ -876,10 +874,10 @@
       4.2,
       4.1,
       4.0,
+      null,
       null
     ],
     "real_yield_lead": [
-      -0.65,
       -0.79,
       -0.52,
       0.01,
@@ -923,13 +921,14 @@
       1.95,
       1.98,
       1.82,
-      1.8
+      1.8,
+      1.81
     ],
     "note": "Unemployment plotted against the real yield shifted forward 15 months (lagged relationship, not causal)."
   },
   "regime": {
-    "label": "Mixed",
-    "detail": "Real yields and gold not clearly diverging.",
+    "label": "Tightening",
+    "detail": "Real yields rising while gold softens.",
     "caveat": "Heuristic, not a signal."
   },
   "funding": {
@@ -2504,7 +2503,7 @@
         4.0,
         4.0,
         4.0,
-        null
+        4.0
       ]
     },
     "alert": {
