@@ -1,37 +1,37 @@
 {
-  "generated_at": "2027-01-01T12:06:53+00:00",
+  "generated_at": "2027-01-01T15:08:11+00:00",
   "run": {
-    "trigger": "push",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/53136074606"
+    "trigger": "schedule",
+    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/53156191370"
   },
   "sources": {
     "apims": {
       "result": "ok",
-      "at": "2027-01-01T12:06:53+00:00",
-      "last_ok_at": "2027-01-01T12:06:53+00:00",
+      "at": "2027-01-01T15:08:11+00:00",
+      "last_ok_at": "2027-01-01T15:08:11+00:00",
       "fail_streak": 0,
-      "note": "[fetch_apims] 68/68 stations reporting, as of 2027-01-01T20:00:00+08:00 -> data/apims.json"
+      "note": "[fetch_apims] 68/68 stations reporting, as of 2027-01-01T23:00:00+08:00 -> data/apims.json"
     },
     "aqforecast": {
-      "result": "ok",
-      "at": "2026-12-31T14:45:07+00:00",
+      "result": "fail",
+      "at": "2027-01-01T15:08:11+00:00",
       "last_ok_at": "2026-12-31T14:45:07+00:00",
-      "fail_streak": 0,
-      "note": "[aq_forecast] run 20261230_12: 68/68 stations, 5 days, 180 maps -> data/aq_forecast.json"
+      "fail_streak": 1,
+      "error": "[aq_forecast] failed: HTTP Error 404: Not Found"
     },
     "dalio": {
       "result": "ok",
-      "at": "2027-01-01T12:06:53+00:00",
-      "last_ok_at": "2027-01-01T12:06:53+00:00",
+      "at": "2027-01-01T15:08:11+00:00",
+      "last_ok_at": "2027-01-01T15:08:11+00:00",
       "fail_streak": 0,
       "note": "[dalio] wrote /home/runner/work/personal-dashboard/personal-dashboard/data/dalio_lens.json - 35/35 series; quadrant=reflation -> goldilocks; debt stage=Deleveraging via nominal growth pressure=0.523"
     },
     "engine": {
       "result": "ok",
-      "at": "2026-12-31T14:45:07+00:00",
-      "last_ok_at": "2026-12-31T14:45:07+00:00",
+      "at": "2027-01-01T15:08:11+00:00",
+      "last_ok_at": "2027-01-01T15:08:11+00:00",
       "fail_streak": 0,
-      "note": "[ingest] 84/84 series OK, 28 new obs, 12 revisions"
+      "note": "[ingest] 84/84 series OK, 20 new obs, 11 revisions"
     },
     "hlb": {
       "result": "ok",
@@ -43,8 +43,8 @@
     },
     "macro": {
       "result": "ok",
-      "at": "2027-01-01T12:06:53+00:00",
-      "last_ok_at": "2027-01-01T12:06:53+00:00",
+      "at": "2027-01-01T15:08:11+00:00",
+      "last_ok_at": "2027-01-01T15:08:11+00:00",
       "fail_streak": 0,
       "note": "[fetch_macro] NYFED_SRF: 372 days (latest 2026-12-31, $20.5bn); alert=normal (peak $20.5bn on 2026-12-31)"
     },
@@ -58,31 +58,31 @@
     },
     "summarize": {
       "result": "ok",
-      "at": "2026-12-31T14:45:07+00:00",
-      "last_ok_at": "2026-12-31T14:45:07+00:00",
+      "at": "2027-01-01T15:08:11+00:00",
+      "last_ok_at": "2027-01-01T15:08:11+00:00",
       "fail_streak": 0,
       "note": "[summarize] 2 promo(s) need a summary but no ANTHROPIC_API_KEY is set - skipping. Use the Card Promos Console, or --apply a summary map."
     },
     "treasury": {
       "result": "ok",
-      "at": "2027-01-01T12:06:53+00:00",
-      "last_ok_at": "2027-01-01T12:06:53+00:00",
+      "at": "2027-01-01T15:08:11+00:00",
+      "last_ok_at": "2027-01-01T15:08:11+00:00",
       "fail_streak": 0,
       "note": "[fetch_treasury] upcoming auctions: 0"
     },
     "uob": {
       "result": "ok",
-      "at": "2026-12-31T14:45:07+00:00",
-      "last_ok_at": "2026-12-31T14:45:07+00:00",
+      "at": "2027-01-01T15:08:11+00:00",
+      "last_ok_at": "2027-01-01T15:08:11+00:00",
       "fail_streak": 0,
       "note": "[uob] 4 campaigns -> data/promos/uob.draft.json. Next: python tools/merge_campaign.py"
     },
     "uob-deals": {
       "result": "ok",
-      "at": "2026-12-31T14:45:07+00:00",
-      "last_ok_at": "2026-12-31T14:45:07+00:00",
+      "at": "2027-01-01T15:08:11+00:00",
+      "last_ok_at": "2027-01-01T15:08:11+00:00",
       "fail_streak": 0,
-      "note": "[uob] 341 deals -> data/promos/uob-deals.draft.json. Next: python tools/merge_campaign.py"
+      "note": "[uob] 181 deals -> data/promos/uob-deals.draft.json. Next: python tools/merge_campaign.py"
     }
   }
 }

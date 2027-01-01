@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T12:06:52+00:00",
+  "generated_at": "2027-01-01T15:08:11+00:00",
   "as_of": "2026-11",
   "version": "dalio-lens-v1",
   "missing_series": [],
@@ -5776,7 +5776,7 @@
  },
  "engine_compare": {
   "available": true,
-  "engine_as_of": "2026-12-31",
+  "engine_as_of": "2027-01-01",
   "rows": [
    {
     "topic": "Cycle position",
@@ -5786,7 +5786,7 @@
    },
    {
     "topic": "Growth direction",
-    "engine": "Sluggish · composite momentum -0.08",
+    "engine": "Sluggish · composite momentum -0.07",
     "dalio": "Flat now (+0.08σ over 6m) · 50% odds of rising in 6m",
     "agree": true
    },
