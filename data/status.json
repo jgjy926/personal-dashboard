@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T11:48:16+00:00",
+  "generated_at": "2027-01-01T11:53:58+00:00",
   "run": {
-    "trigger": "push",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/53134115146"
+    "trigger": "local",
+    "url": ""
   },
   "sources": {
     "apims": {
@@ -35,11 +35,11 @@
     },
     "hlb": {
       "result": "ok",
-      "at": "2026-12-30T10:58:06+00:00",
-      "last_ok_at": "2026-12-30T10:58:06+00:00",
+      "at": "2027-01-01T11:53:58+00:00",
+      "last_ok_at": "2027-01-01T11:53:58+00:00",
       "fail_streak": 0,
       "via": "local",
-      "note": "[hlb] 7 card promos, read from the bank's page by hand"
+      "note": "[hlb] 6 card promos, read from the bank's page by hand"
     },
     "macro": {
       "result": "ok",
