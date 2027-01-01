@@ -27,7 +27,8 @@ Two modes, both ending with the feeds updated in place:
 
 Safety rails, because these are money amounts read off a decorative poster:
   * Only promos whose tnc_summary is EMPTY are touched. A summary already in the
-    file — hand-written or verified — is never overwritten unless --force.
+    file — hand-written or verified — is never overwritten unless --force. (The daily
+    merge empties it when the bank changes the poster or T&C it was written from.)
   * The model is told to return needs_review=true rather than guess an amount it
     cannot read. Those promos are left empty and listed at the end instead of being
     filled with a plausible-looking wrong number.
@@ -159,6 +160,7 @@ def apply_map(doc, mapping, force=False):
         if not summary:
             continue
         p["tnc_summary"] = summary
+        p.pop("old_summary", None)
         old_period = p.get("period", "")
         if got.get("period"):
             p["period"] = got["period"].strip()

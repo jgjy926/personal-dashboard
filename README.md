@@ -111,6 +111,13 @@ debit listings **each** (the credit one alone lists 130+, so a single window ove
 never reached debit-only promos). A promo you've already summarised stays in the feed for
 as long as the bank still lists it, however far down new promos push it.
 
+**When the bank changes a promo.** Banks reuse a promo's page for the next campaign, so when
+a summarised promo's poster or T&C link differs from yesterday's, the merge clears its
+summary, period and end date and asks for a new summary: the Status tab and the Console list
+it like a new promo, and its card shows the previous text (`old_summary`) marked as outdated.
+A poster that merely went missing from the page for a day is not a change. A file the bank
+replaces without changing its link can't be noticed this way.
+
 Produces `data/campaign_raw/*.txt`, `data/promos/pbb.draft.json`, and
 `data/campaign_prompt.txt`. `tools/merge_campaign.py` folds the draft into
 `data/promos/pbb.json`, preserving any summary already written for an id. For the free
@@ -369,7 +376,7 @@ month, such as October 2025 CPI, which was never published, is interpolated.
   `regime{label,detail,caveat}`. `oil` and `fx` are each single-unit, so the frontend plots them on a
   real axis rather than the 0-100 rescale `overlay` needs; both blocks are optional and the monitor
   omits the chart if absent.
-- **`promos/<feed>.json`** — `meta{bank,bank_name,kind,source,today,count,…}` (`kind` is `campaign` or `deal`), `promotions[]` (`{id,bank,title,image,link,category,subcategory?,desc?,period,end_date,first_seen,tnc_link,tnc_summary,summary_source?}`). `end_date` (YYYY-MM-DD, or empty when unknown) is the last day the offer can be used — written with the summary, or derived from `period` by `merge_campaign.py`. Within 7 days the card shows ⏳ *Ends in N days*; once it has passed, the promo is hidden behind a **Show expired** toggle rather than deleted (only the bank delisting a promo removes it from the feed). `first_seen` = the date a promo first appeared on the page; a promo whose `first_seen` equals `meta.today` is flagged **NEW** and surfaced in the "new today" banner. The Card Promos tab filters by bank and `category`, with campaigns and merchant deals as two views.
+- **`promos/<feed>.json`** — `meta{bank,bank_name,kind,source,today,count,…}` (`kind` is `campaign` or `deal`), `promotions[]` (`{id,bank,title,image,link,category,subcategory?,desc?,old_summary?,period,end_date,first_seen,tnc_link,tnc_summary,summary_source?}`). `end_date` (YYYY-MM-DD, or empty when unknown) is the last day the offer can be used — written with the summary, or derived from `period` by `merge_campaign.py`. Within 7 days the card shows ⏳ *Ends in N days*; once it has passed, the promo is hidden behind a **Show expired** toggle rather than deleted (only the bank delisting a promo removes it from the feed). `first_seen` = the date a promo first appeared on the page; a promo whose `first_seen` equals `meta.today` is flagged **NEW** and surfaced in the "new today" banner. The Card Promos tab filters by bank and `category`, with campaigns and merchant deals as two views.
 - **`treasury.json`** — `meta{sources,note}`, `upcoming_auctions[]`
   (`{auction_date,issue_date,maturity_date,security_type,term,rate,cusip}`),
   `recent_buybacks[]` (`{operation_date,settlement_date,operation_type,maturity_bucket,par_accepted}`).

@@ -773,7 +773,8 @@ MODS.campaign = async function initCampaign() {
   // The poster/banner is the star of a campaign card (the offer is printed on
   // it) and zooms to full size on hover. A written tnc_summary shows when there
   // is one; otherwise the bank's own listing line (`desc`). Deal cards carry the
-  // bank's own offer text as their summary.
+  // bank's own offer text as their summary. old_summary is what merge_campaign.py
+  // leaves when the bank replaced the poster or T&C and no new summary exists yet.
   const cardHTML = p => {
     const deal = feedOf.get(p).kind === 'deal';
     const nu = isNew(p);
@@ -789,7 +790,8 @@ MODS.campaign = async function initCampaign() {
         <h3>${esc(p.title)}</h3>
         ${p.period ? `<div class="period">🗓 Valid: ${esc(p.period)}</div>` : ''}
         ${endNote(p)}
-        ${p.tnc_summary ? `<div class="tnc">${esc(p.tnc_summary)}</div>` : p.desc ? `<div class="desc">${esc(p.desc)}</div>` : ''}
+        ${p.tnc_summary ? `<div class="tnc">${esc(p.tnc_summary)}</div>`
+          : p.old_summary ? `<div class="tnc outdated"><b>⚠ The bank has changed this promo since this was written. Check the poster.</b>${esc(p.old_summary)}</div>` : p.desc ? `<div class="desc">${esc(p.desc)}</div>` : ''}
         ${p.first_seen ? `<div class="seen${nu ? ' new' : ''}">${nu ? '🆕 Added today' : '👁 Listed since'} ${fmtDate(p.first_seen)}</div>` : ''}
         <div class="cta-row">
           ${p.link ? `<a class="cta" href="${esc(p.link)}" target="_blank" rel="noopener">${deal ? 'View deal' : 'View promotion'} ➔</a>` : ''}
@@ -2051,6 +2053,7 @@ MODS.status = function initStatus() {
         if (!ps.length) { raise(r, 'down', 'Feed is empty — the scraper found no promos.'); return; }
         const live = ps.filter(p => !(p.end_date && p.end_date < today));
         const noSum = ps.filter(p => !p.tnc_summary);
+        const changed = noSum.filter(p => p.old_summary).length;
         const noTnc = ps.filter(p => !p.tnc_link);
         const noImg = ps.filter(p => !p.image);
         r.facts.push(['Promos', `${ps.length} <span class="muted">· ${live.length} live · ${ps.length - live.length} expired</span>`]);
@@ -2058,7 +2061,7 @@ MODS.status = function initStatus() {
         r.facts.push(['T&amp;C link / poster', `${ps.length - noTnc.length}/${ps.length} · ${ps.length - noImg.length}/${ps.length}`]);
         // Deals carry the bank's own offer text (summary_source "bank"), which the
         // Console does not edit, so only campaigns are asked to be summarised.
-        if (noSum.length && d.meta.kind !== 'deal') raise(r, 'warn', `${noSum.length} promo${noSum.length > 1 ? 's' : ''} without a summary — read ${noSum.length > 1 ? 'their posters' : 'its poster'} in Card Promos → Console: `
+        if (noSum.length && d.meta.kind !== 'deal') raise(r, 'warn', `${noSum.length} promo${noSum.length > 1 ? 's' : ''} without a summary${changed ? ` (${changed} because the bank changed the poster or T&C)` : ''} — read ${noSum.length > 1 ? 'their posters' : 'its poster'} in Card Promos → Console: `
           + noSum.slice(0, 4).map(p => `“${p.title}”`).join(', ') + (noSum.length > 4 ? ` and ${noSum.length - 4} more` : '') + '.');
         if (noImg.length) raise(r, 'warn', `${noImg.length} promo${noImg.length > 1 ? 's have' : ' has'} no poster image.`);
       } })),

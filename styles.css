@@ -232,6 +232,8 @@ button.toggle[aria-expanded="true"] { background: var(--accent); color: #fff; bo
 .promo .period { font-size: 12px; color: var(--muted); }
 .promo .tnc { font-size: 13px; color: var(--ink); background: var(--bg); border: 1px solid var(--line);
   border-radius: 8px; padding: 10px; white-space: pre-line; }
+.promo .tnc.outdated { color: var(--muted); border-style: dashed; }
+.promo .tnc.outdated b { display: block; margin-bottom: 6px; color: var(--ink); }
 .promo .cta-row { margin-top: auto; display: flex; gap: 8px; }
 
 /* Full-size image preview (tap or hover a thumbnail) — fixed-position so it

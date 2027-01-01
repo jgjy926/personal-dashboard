@@ -188,7 +188,11 @@ def fetch_detail(session, promo: dict) -> tuple[str, str]:
     to for the AUTHORITATIVE legal terms (the poster is marketing copy, not
     the legal document). The poster image itself replaces the small listing
     thumbnail whenever the detail page has one (see _best_poster); og:image is
-    a last-resort fallback only if neither is found."""
+    a last-resort fallback only if neither is found.
+
+    Sets promo["thumb_only"] when no poster was read, so merge_campaign.py doesn't
+    take the listing thumbnail for a new poster (and drops the flag again)."""
+    promo["thumb_only"] = True
     try:
         r = session.get(promo["link"], headers=HEADERS, timeout=20)
         r.raise_for_status()
@@ -199,6 +203,7 @@ def fetch_detail(session, promo: dict) -> tuple[str, str]:
     poster = _best_poster(soup)
     if poster:
         promo["image"] = poster
+        del promo["thumb_only"]
     elif not promo.get("image"):
         og = soup.find("meta", property="og:image")
         if og and og.get("content"):
@@ -236,6 +241,12 @@ def has_real_body(title: str, raw: str) -> bool:
     stripped = _BOILERPLATE_RE.sub("", raw)
     stripped = stripped.replace(title, "", 1).strip()
     return len(stripped) > 60
+
+
+def has_summary(promo: dict) -> bool:
+    """Summarised at some point: a promo sent back for a new summary (old_summary, see
+    merge_campaign.py) must not drop out of the window while it waits."""
+    return bool(promo.get("tnc_summary") or promo.get("old_summary"))
 
 
 def select_promos(listed: list[dict], window: int, summarised_ids: set[str]) -> list[dict]:
@@ -289,7 +300,7 @@ def main() -> int:
     except Exception:
         prior = {}
     prior_first_seen = {pid: p["first_seen"] for pid, p in prior.items() if p.get("first_seen")}
-    summarised_ids = {pid for pid, p in prior.items() if p.get("tnc_summary")}
+    summarised_ids = {pid for pid, p in prior.items() if has_summary(p)}
 
     # Read the WHOLE listing (two page loads, cheap) so a summarised promo that has
     # slid past the window is still recognised as live; the per-promo detail fetch
@@ -347,7 +358,7 @@ def main() -> int:
         p["tnc_summary"] = ""
 
         # OCR only feeds the summary prompt, so skip it for promos that have one.
-        ocr_text = "" if p["id"] in summarised_ids else ocr_poster_text(session, p.get("image", ""))
+        ocr_text = "" if prior.get(p["id"], {}).get("tnc_summary") else ocr_poster_text(session, p.get("image", ""))
         if ocr_text:
             ocr_count += 1
         combined = (raw + "\n\n" + ocr_text).strip() if ocr_text else raw

@@ -72,6 +72,21 @@ class TestSelectPromos(unittest.TestCase):
         self.assertEqual(got, {f"c{i}" for i in range(15)} | {f"d{i}" for i in range(15)})
 
 
+class TestChangedPromo(unittest.TestCase):
+    def test_a_promo_waiting_for_a_new_summary_keeps_its_place(self):
+        self.assertTrue(sc.has_summary({"tnc_summary": "", "old_summary": "s"}))
+        self.assertTrue(sc.has_summary({"tnc_summary": "s"}))
+        self.assertFalse(sc.has_summary({"tnc_summary": ""}))
+
+    def test_a_page_that_cannot_be_read_is_marked_as_having_no_poster(self):
+        class Down:
+            def get(self, *a, **k):
+                raise OSError("connection closed")
+        promo = {"link": "https://x/p/", "image": "crop_s.jpg"}
+        sc.fetch_detail(Down(), promo)
+        self.assertEqual(promo, {"link": "https://x/p/", "image": "crop_s.jpg", "thumb_only": True})
+
+
 class TestListingsLookMoved(unittest.TestCase):
     """2026-10-16: the bank cut its credit/debit listings to ~25 cards and moved the
     rest to a hub page; one run dropped 27 of 34 summarised promos. The guard stops

@@ -15,6 +15,11 @@ today leaves that bank's feed exactly as it was. For each scraped promo: carry
 forward tnc_summary + period from the live feed when the id is already known;
 brand-new promos arrive with today's first_seen and (for campaigns) an empty
 summary, which summarize_campaign.py or the Console fills.
+
+A known promo whose poster or T&C link changed is sent back for a new summary: banks
+reuse a promo's page for the next campaign, and carrying everything forward then shows
+last campaign's offer, or hides a renewed one as expired (Public Bank's SecureSign
+RM35, 2027-01-01). See _outdated().
 """
 from __future__ import annotations
 
@@ -82,6 +87,16 @@ def end_date_from_period(period: str) -> str:
 _CARRY = ("tnc_summary", "tnc_link", "summary_source")
 
 
+def _outdated(old: dict, new: dict) -> bool:
+    """True when `old`'s summary was read from a poster or T&C the bank has since
+    replaced. Only a link that differs counts: one missing from today's scrape means
+    the page couldn't be read, not that it changed. A draft that brings its own
+    summary (deals, the hand-made HLB draft) is already up to date."""
+    if new.get("tnc_summary") or not old.get("tnc_summary"):
+        return False
+    return any(old.get(k) and new.get(k) and old[k] != new[k] for k in ("image", "tnc_link"))
+
+
 def merge_file(draft_path: str, live_path: str) -> dict:
     """Merge one draft into one live feed and write it. Returns the new feed."""
     draft = load(draft_path) or {}
@@ -93,10 +108,22 @@ def merge_file(draft_path: str, live_path: str) -> dict:
     merged = []
     for p in draft.get("promotions", []):
         old = prior.get(p.get("id"))
+        thumb_only = p.pop("thumb_only", False)
         if old:
+            # No poster read today: keep the one we have, so that it neither vanishes
+            # from the card nor looks like a new poster when it comes back.
+            if old.get("image") and (thumb_only or not p.get("image")):
+                p["image"] = old["image"]
+            if _outdated(old, p):
+                # The period and end date came with the old summary, so they go too.
+                # The text stays as old_summary, for the card to show as outdated.
+                old = {**old, "old_summary": old["tnc_summary"], "tnc_summary": "",
+                       "summary_source": "", "period": "", "end_date": ""}
             scraped_period = p.get("period", "")
             for k in _CARRY:
                 p[k] = p.get(k) or old.get(k, "")
+            if old.get("old_summary") and not p["tnc_summary"]:
+                p["old_summary"] = old["old_summary"]
             p["period"] = scraped_period or old.get("period", "")
             p["first_seen"] = old.get("first_seen") or p.get("first_seen") or today
             # A period the bank changed makes the old end_date describe another
@@ -141,11 +168,15 @@ def main() -> int:
         os.remove(draft)
         promos = out["promotions"]
         pending = sum(1 for p in promos if not p.get("tnc_summary"))
+        changed = [p for p in promos if p.get("old_summary")]
         expired = sum(1 for p in promos if p.get("end_date") and p["end_date"] < today)
         print(f"[merge] {os.path.basename(live)}: {len(promos)} promos, "
               f"{out['meta']['new_today']} new today"
               + (f", {pending} without a summary" if pending and out["meta"]["kind"] == "campaign" else "")
+              + (f" ({len(changed)} because the bank changed the poster or T&C)" if changed else "")
               + (f", {expired} past end_date (hidden behind 'Show expired')" if expired else ""))
+        for p in changed:
+            print(f"   ! {p['id']}  {p.get('title', '')[:60]}  needs a new summary")
     return 0
 
 

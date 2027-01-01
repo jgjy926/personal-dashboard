@@ -51,9 +51,7 @@ class TestEndDateFromPeriod(unittest.TestCase):
             self.check(period, "")
 
 
-class TestMergeFile(unittest.TestCase):
-    """merge_file: one draft folded into its own live feed."""
-
+class MergeCase(unittest.TestCase):
     def merge(self, draft_promos, live_promos, meta=None):
         with tempfile.TemporaryDirectory() as tmp:
             draft = os.path.join(tmp, "x.draft.json")
@@ -62,6 +60,10 @@ class TestMergeFile(unittest.TestCase):
             mc.save(live, {"promotions": live_promos})
             mc.merge_file(draft, live)
             return mc.load(live)
+
+
+class TestMergeFile(MergeCase):
+    """merge_file: one draft folded into its own live feed."""
 
     def test_hand_written_end_date_wins_and_missing_ones_are_derived(self):
         out = self.merge([
@@ -99,6 +101,67 @@ class TestMergeFile(unittest.TestCase):
     def test_a_promo_the_bank_delisted_is_dropped(self):
         out = self.merge([{"id": "a", "period": ""}], [{"id": "a"}, {"id": "gone", "tnc_summary": "s"}])
         self.assertEqual([p["id"] for p in out["promotions"]], ["a"])
+
+
+class TestChangedPromo(MergeCase):
+    """A promo whose poster or T&C the bank replaced goes back for a new summary."""
+
+    LIVE = {"id": "a", "title": "SecureSign", "image": "/m/1/old_wb.jpg", "tnc_link": "/m/2/old.pdf",
+            "period": "15 September to 31 December 2026", "end_date": "2026-12-31",
+            "first_seen": "2026-10-16", "tnc_summary": "RM35 until December", "summary_source": "ai"}
+
+    def scraped(self, **over):
+        return {"id": "a", "title": "SecureSign", "image": self.LIVE["image"],
+                "tnc_link": self.LIVE["tnc_link"], "period": "", "tnc_summary": "", **over}
+
+    def one(self, live=None, **over):
+        return self.merge([self.scraped(**over)], [live or self.LIVE])["promotions"][0]
+
+    def test_a_new_poster_or_new_terms_ask_for_a_new_summary(self):
+        for change in ({"image": "/m/3/new_wb.jpg"}, {"tnc_link": "/m/4/new.pdf"}):
+            with self.subTest(change):
+                p = self.one(**change)
+                self.assertEqual((p["tnc_summary"], p["old_summary"]), ("", "RM35 until December"))
+                # Last campaign's dates would hide the renewed one as expired.
+                self.assertEqual((p["period"], p["end_date"]), ("", ""))
+                self.assertEqual(p["first_seen"], "2026-10-16")
+                self.assertEqual({k: p[k] for k in change}, change)
+
+    def test_an_unchanged_promo_keeps_everything(self):
+        self.assertEqual(self.one(), self.LIVE)
+
+    def test_a_link_missing_from_todays_scrape_is_not_a_change(self):
+        for gap in ({"image": ""}, {"tnc_link": ""}, {"image": "/m/5/crop_s.jpg", "thumb_only": True}):
+            with self.subTest(gap):
+                # Same poster as before, so its return tomorrow isn't a change either.
+                self.assertEqual(self.one(**gap), self.LIVE)
+
+    def test_terms_appearing_for_the_first_time_are_not_a_change(self):
+        p = self.one(live={**self.LIVE, "tnc_link": ""})
+        self.assertEqual(p["tnc_summary"], "RM35 until December")
+
+    def test_it_stays_flagged_until_a_summary_is_written(self):
+        flagged = self.one(image="/m/3/new_wb.jpg")
+        again = self.one(live=flagged, image="/m/3/new_wb.jpg")
+        self.assertEqual(again, flagged)
+        # The publish Worker fills tnc_summary and leaves old_summary to the next merge.
+        done = self.one(live={**again, "tnc_summary": "RM35 until April", "end_date": "2027-04-30"},
+                        image="/m/3/new_wb.jpg")
+        self.assertEqual((done["tnc_summary"], done["end_date"]), ("RM35 until April", "2027-04-30"))
+        self.assertNotIn("old_summary", done)
+
+    def test_a_period_the_bank_prints_survives(self):
+        p = self.one(image="/m/3/new_wb.jpg", period="1 January to 30 April 2027")
+        self.assertEqual((p["period"], p["end_date"]), ("1 January to 30 April 2027", "2027-04-30"))
+
+    def test_a_draft_with_its_own_summary_is_taken_as_is(self):
+        p = self.one(image="/m/3/new_wb.jpg", tnc_summary="written by hand")
+        self.assertEqual(p["tnc_summary"], "written by hand")
+        self.assertNotIn("old_summary", p)
+
+    def test_the_scrapers_marker_never_reaches_the_feed(self):
+        out = self.merge([self.scraped(id="new", thumb_only=True)], [])
+        self.assertNotIn("thumb_only", out["promotions"][0])
 
 
 if __name__ == "__main__":
