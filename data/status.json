@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T04:01:13+00:00",
+  "generated_at": "2027-01-01T11:47:41+00:00",
   "run": {
-    "trigger": "push",
-    "url": "https://github.com/jgjy926/personal-dashboard/actions/runs/53085625922"
+    "trigger": "local",
+    "url": ""
   },
   "sources": {
     "apims": {
@@ -50,8 +50,8 @@
     },
     "pbb": {
       "result": "ok",
-      "at": "2027-01-01T04:00:37+00:00",
-      "last_ok_at": "2027-01-01T04:00:37+00:00",
+      "at": "2027-01-01T11:47:41+00:00",
+      "last_ok_at": "2027-01-01T11:47:41+00:00",
       "fail_streak": 0,
       "via": "local",
       "note": "[scrape] 93 cards listed; keeping 59 (top 15 of each listing + 30 already summarised further down), fetching detail pages…"
