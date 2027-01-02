@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T15:06:27+00:00",
+    "generated_at": "2027-01-02T04:00:56+00:00",
     "sample": false,
     "source": "FRED (keyless CSV) + Yahoo Finance + Japan MoF + NY Fed",
     "data_note": "Live data. Freshness shows the DATA date, not the fetch date. FRED supplies each series' settled history; the US Treasury's own daily curve extends the nominal and TIPS yields, and Yahoo Finance extends the market-traded series, over the days FRED has not published yet (FRED batches the curve series, the Fed's H.10 dollar release is weekly, the EIA crude series are batched). Every card names the source behind its latest point, and the ones with no faster publisher carry their release cadence instead.",
     "disclaimer": "For monitoring context only. The regime flag is a heuristic, not a signal.",
     "missing_series": [],
-    "latest_observation": "2027-01-01"
+    "latest_observation": "2026-12-31"
   },
   "snapshot": [
     {
@@ -141,13 +141,12 @@
     {
       "id": "USDJPY",
       "label": "USD/JPY",
-      "value": 162.55,
+      "value": 162.43,
       "unit": "¥",
-      "change": 0.12,
-      "as_of": "2027-01-01",
+      "change": -0.31,
+      "as_of": "2026-12-31",
       "freq": "daily",
-      "source": "FRED DEXJPUS + Yahoo JPY=X",
-      "provisional": true
+      "source": "FRED DEXJPUS + Yahoo JPY=X"
     },
     {
       "id": "CSUSHPISA",
@@ -208,6 +207,7 @@
   ],
   "overlay": {
     "dates": [
+      "2022-01",
       "2022-02",
       "2022-03",
       "2022-04",
@@ -266,11 +266,11 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12",
-      "2027-01"
+      "2026-12"
     ],
     "series": {
       "real_yield": [
+        -0.65,
         -0.79,
         -0.52,
         0.01,
@@ -329,10 +329,10 @@
         2.93,
         2.6,
         2.78,
-        3.01,
-        null
+        3.01
       ],
       "gold": [
+        1795.0,
         1900.7,
         1923.7,
         1911.7,
@@ -391,10 +391,10 @@
         4202.3,
         3898.9,
         3665.8,
-        3596.7,
-        null
+        3596.7
       ],
       "sp500": [
+        4515.6,
         4373.9,
         4530.4,
         4131.9,
@@ -453,14 +453,14 @@
         7651.5,
         7580.1,
         7344.7,
-        7265.6,
-        null
+        7265.6
       ]
     },
     "note": "Real yield / gold / S&P 500 each scaled to its own 0–100 range so co-movement is comparable (min→max of the window, not indexed to the first point — robust to a series like real yield opening the window near/below zero)."
   },
   "oil": {
     "dates": [
+      "2022-01",
       "2022-02",
       "2022-03",
       "2022-04",
@@ -519,11 +519,11 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12",
-      "2027-01"
+      "2026-12"
     ],
     "series": {
       "brent": [
+        92.35,
         103.08,
         107.29,
         108.36,
@@ -582,10 +582,10 @@
         115.91,
         120.15,
         99.13,
-        90.33,
-        null
+        90.33
       ],
       "wti": [
+        89.16,
         96.13,
         100.53,
         104.59,
@@ -644,8 +644,7 @@
         97.18,
         107.56,
         82.77,
-        80.87,
-        null
+        80.87
       ]
     },
     "unit": "$/bbl",
@@ -653,6 +652,7 @@
   },
   "fx": {
     "dates": [
+      "2022-01",
       "2022-02",
       "2022-03",
       "2022-04",
@@ -711,11 +711,11 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12",
-      "2027-01"
+      "2026-12"
     ],
     "series": {
       "usdjpy": [
+        115.22,
         115.11,
         121.44,
         129.84,
@@ -774,8 +774,7 @@
         157.25,
         157.47,
         159.74,
-        162.43,
-        162.55
+        162.43
       ]
     },
     "unit": "JPY per USD",
@@ -784,6 +783,7 @@
   "lag": {
     "lead_months": 15,
     "dates": [
+      "2023-04",
       "2023-05",
       "2023-06",
       "2023-07",
@@ -827,10 +827,10 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12",
-      "2027-01"
+      "2026-12"
     ],
     "unemployment": [
+      3.4,
       3.6,
       3.6,
       3.5,
@@ -874,10 +874,10 @@
       4.2,
       4.1,
       4.0,
-      null,
       null
     ],
     "real_yield_lead": [
+      -0.65,
       -0.79,
       -0.52,
       0.01,
@@ -921,8 +921,7 @@
       1.95,
       1.98,
       1.82,
-      1.8,
-      1.81
+      1.8
     ],
     "note": "Unemployment plotted against the real yield shifted forward 15 months (lagged relationship, not causal)."
   },
